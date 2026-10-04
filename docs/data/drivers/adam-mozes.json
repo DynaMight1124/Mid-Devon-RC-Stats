@@ -5,7 +5,7 @@
     "name": "Adam Mozes",
     "slug": "adam-mozes",
     "meetings_count": 10,
-    "attendance_pct": 55.6,
+    "attendance_pct": 52.6,
     "total_laps": 1687,
     "a_final_wins": 0,
     "a_final_podiums": 2,
@@ -16,24 +16,13 @@
     "a_finals_by_class": {
       "4WD Buggy": 5,
       "Stadium Trucks": 2,
-      "2WD Buggy": 0,
-      "Vintage / Rear Motor": 0
+      "Vintage / Rear Motor": 0,
+      "2WD Buggy": 0
     },
     "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 9,
-        "attendance_pct": 50.0,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 775,
-        "tqs": 0
-      },
       "Stadium Trucks": {
         "meetings_count": 4,
-        "attendance_pct": 22.2,
+        "attendance_pct": 21.1,
         "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -44,7 +33,7 @@
       },
       "Vintage / Rear Motor": {
         "meetings_count": 2,
-        "attendance_pct": 11.1,
+        "attendance_pct": 10.5,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -53,9 +42,20 @@
         "total_laps": 162,
         "tqs": 0
       },
+      "2WD Buggy": {
+        "meetings_count": 9,
+        "attendance_pct": 47.4,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 775,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 5,
-        "attendance_pct": 27.8,
+        "attendance_pct": 26.3,
         "a_final_appearances": 5,
         "a_final_wins": 0,
         "a_final_podiums": 2,

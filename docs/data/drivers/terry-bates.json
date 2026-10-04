@@ -4,13 +4,13 @@
   "summary": {
     "name": "Terry Bates",
     "slug": "terry-bates",
-    "meetings_count": 12,
-    "attendance_pct": 66.7,
-    "total_laps": 1230,
+    "meetings_count": 13,
+    "attendance_pct": 68.4,
+    "total_laps": 1323,
     "a_final_wins": 0,
     "a_final_podiums": 1,
     "a_final_appearances": 3,
-    "a_final_rate": 25.0,
+    "a_final_rate": 23.1,
     "a_final_podium_rate": 33.3,
     "a_final_avg_pos": 5.0,
     "a_finals_by_class": {
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 12,
-        "attendance_pct": 66.7,
+        "meetings_count": 13,
+        "attendance_pct": 68.4,
         "a_final_appearances": 3,
         "a_final_wins": 0,
         "a_final_podiums": 1,
-        "a_final_rate": 25.0,
+        "a_final_rate": 23.1,
         "a_final_avg_pos": 5.0,
-        "total_laps": 1230,
+        "total_laps": 1323,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 12.05,
-    "metronome": 1.2,
+    "metronome": 1.18,
     "badges_count": 0
   },
   "badges": [],
@@ -67,6 +67,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 2,
+      "laps": 19,
+      "total_seconds": 311.56,
+      "best_lap": 15.46,
+      "average_lap": 16.39,
+      "best10": 15.84
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

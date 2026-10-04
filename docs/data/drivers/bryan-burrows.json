@@ -4,28 +4,28 @@
   "summary": {
     "name": "Bryan Burrows",
     "slug": "bryan-burrows",
-    "meetings_count": 6,
-    "attendance_pct": 33.3,
-    "total_laps": 569,
+    "meetings_count": 7,
+    "attendance_pct": 36.8,
+    "total_laps": 654,
     "a_final_wins": 1,
-    "a_final_podiums": 4,
-    "a_final_appearances": 6,
+    "a_final_podiums": 5,
+    "a_final_appearances": 7,
     "a_final_rate": 100.0,
-    "a_final_podium_rate": 66.7,
-    "a_final_avg_pos": 3.7,
+    "a_final_podium_rate": 71.4,
+    "a_final_avg_pos": 3.6,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 6
+      "Vintage / Rear Motor": 7
     },
     "by_class": {
       "Vintage / Rear Motor": {
-        "meetings_count": 6,
-        "attendance_pct": 33.3,
-        "a_final_appearances": 6,
+        "meetings_count": 7,
+        "attendance_pct": 36.8,
+        "a_final_appearances": 7,
         "a_final_wins": 1,
-        "a_final_podiums": 4,
+        "a_final_podiums": 5,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.7,
-        "total_laps": 569,
+        "a_final_avg_pos": 3.6,
+        "total_laps": 654,
         "tqs": 4
       }
     },
@@ -34,8 +34,8 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 13.13,
-    "metronome": 1.16,
-    "badges_count": 3
+    "metronome": 1.11,
+    "badges_count": 4
   },
   "badges": [
     {
@@ -43,6 +43,12 @@
       "label": "Race Winner",
       "icon": "medal",
       "desc": "Won an A-Final"
+    },
+    {
+      "id": "podium_master",
+      "label": "Podium Regular",
+      "icon": "award",
+      "desc": "5+ A-Final Podiums"
     },
     {
       "id": "pole_king",
@@ -86,6 +92,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 3,
+      "laps": 17,
+      "total_seconds": 303.57,
+      "best_lap": 17.03,
+      "average_lap": 17.85,
+      "best10": 17.23
+    },
     {
       "meeting_id": 18077,
       "date": "07-Dec-2025",

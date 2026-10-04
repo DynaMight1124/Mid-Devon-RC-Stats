@@ -4,28 +4,28 @@
   "summary": {
     "name": "Charlie Anyon",
     "slug": "charlie-anyon",
-    "meetings_count": 2,
-    "attendance_pct": 11.1,
-    "total_laps": 203,
+    "meetings_count": 3,
+    "attendance_pct": 15.8,
+    "total_laps": 301,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
+    "a_final_appearances": 1,
+    "a_final_rate": 33.3,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 7.0,
     "a_finals_by_class": {
-      "2WD Buggy": 0
+      "2WD Buggy": 1
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 2,
-        "attendance_pct": 11.1,
-        "a_final_appearances": 0,
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 203,
+        "a_final_rate": 33.3,
+        "a_final_avg_pos": 7.0,
+        "total_laps": 301,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 12.46,
-    "metronome": 0.88,
+    "metronome": 1.16,
     "badges_count": 0
   },
   "badges": [],
@@ -52,21 +52,35 @@
     },
     "highest_finishes_per_class": {
       "2WD Buggy": {
-        "final": "B Final",
-        "position": 1,
-        "rank": 11,
-        "meeting_date": "01-Mar-2026",
-        "meeting_title": "25/26 Winter Series Round 5"
+        "final": "A Final",
+        "position": 7,
+        "rank": 7,
+        "meeting_date": "04-Oct-2026",
+        "meeting_title": "26/27 Winter Series Round 1"
       }
     },
     "highest_quals_per_class": {
-      "2WD Buggy": 9
+      "2WD Buggy": 2
     },
     "best10_per_class": {
       "2WD Buggy": 12.9
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 7,
+      "laps": 18,
+      "total_seconds": 300.94,
+      "best_lap": 15.0,
+      "average_lap": 16.71,
+      "best10": 15.4
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

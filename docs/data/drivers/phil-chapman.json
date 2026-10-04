@@ -4,13 +4,13 @@
   "summary": {
     "name": "Phil Chapman",
     "slug": "phil-chapman",
-    "meetings_count": 7,
-    "attendance_pct": 38.9,
-    "total_laps": 753,
+    "meetings_count": 8,
+    "attendance_pct": 42.1,
+    "total_laps": 848,
     "a_final_wins": 1,
     "a_final_podiums": 3,
     "a_final_appearances": 4,
-    "a_final_rate": 42.9,
+    "a_final_rate": 37.5,
     "a_final_podium_rate": 75.0,
     "a_final_avg_pos": 2.8,
     "a_finals_by_class": {
@@ -18,20 +18,9 @@
       "2WD Buggy": 2
     },
     "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 6,
-        "attendance_pct": 33.3,
-        "a_final_appearances": 2,
-        "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 33.3,
-        "a_final_avg_pos": 3.5,
-        "total_laps": 571,
-        "tqs": 0
-      },
       "Vintage / Rear Motor": {
         "meetings_count": 2,
-        "attendance_pct": 11.1,
+        "attendance_pct": 10.5,
         "a_final_appearances": 2,
         "a_final_wins": 1,
         "a_final_podiums": 2,
@@ -39,6 +28,17 @@
         "a_final_avg_pos": 2.0,
         "total_laps": 182,
         "tqs": 1
+      },
+      "2WD Buggy": {
+        "meetings_count": 7,
+        "attendance_pct": 36.8,
+        "a_final_appearances": 2,
+        "a_final_wins": 0,
+        "a_final_podiums": 1,
+        "a_final_rate": 28.6,
+        "a_final_avg_pos": 3.5,
+        "total_laps": 666,
+        "tqs": 0
       }
     },
     "tqs": 1,
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 12.38,
-    "metronome": 1.07,
+    "metronome": 1.01,
     "badges_count": 3
   },
   "badges": [
@@ -115,6 +115,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "B Final",
+      "position": 1,
+      "laps": 20,
+      "total_seconds": 314.45,
+      "best_lap": 15.2,
+      "average_lap": 15.72,
+      "best10": 15.5
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

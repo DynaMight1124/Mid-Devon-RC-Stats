@@ -4,47 +4,36 @@
   "summary": {
     "name": "Mark Martin",
     "slug": "mark-martin",
-    "meetings_count": 11,
-    "attendance_pct": 61.1,
-    "total_laps": 941,
+    "meetings_count": 12,
+    "attendance_pct": 63.2,
+    "total_laps": 1013,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 4,
-    "a_final_rate": 36.4,
+    "a_final_appearances": 5,
+    "a_final_rate": 41.7,
     "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 5.0,
+    "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
       "4WD Buggy": 4,
-      "2WD Buggy": 0,
-      "Stadium Trucks": 0,
-      "Vintage / Rear Motor": 0
+      "Stadium Trucks": 1,
+      "Vintage / Rear Motor": 0,
+      "2WD Buggy": 0
     },
     "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 4,
-        "attendance_pct": 22.2,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 289,
-        "tqs": 0
-      },
       "Stadium Trucks": {
-        "meetings_count": 3,
-        "attendance_pct": 16.7,
-        "a_final_appearances": 0,
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 220,
+        "a_final_rate": 25.0,
+        "a_final_avg_pos": 6.0,
+        "total_laps": 292,
         "tqs": 0
       },
       "Vintage / Rear Motor": {
         "meetings_count": 1,
-        "attendance_pct": 5.6,
+        "attendance_pct": 5.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -53,9 +42,20 @@
         "total_laps": 70,
         "tqs": 0
       },
+      "2WD Buggy": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 289,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 5,
-        "attendance_pct": 27.8,
+        "attendance_pct": 26.3,
         "a_final_appearances": 4,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -73,7 +73,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 14.72,
-    "metronome": 3.18,
+    "metronome": 3.07,
     "badges_count": 1
   },
   "badges": [
@@ -140,11 +140,11 @@
         "meeting_title": "24/25 Winter Series Round 7"
       },
       "Stadium Trucks": {
-        "final": "B Final",
-        "position": 3,
-        "rank": 13,
-        "meeting_date": "05-Oct-2025",
-        "meeting_title": "25/26 Winter Series Round 1"
+        "final": "A Final",
+        "position": 6,
+        "rank": 6,
+        "meeting_date": "04-Oct-2026",
+        "meeting_title": "26/27 Winter Series Round 1"
       }
     },
     "highest_quals_per_class": {
@@ -161,6 +161,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 6,
+      "laps": 15,
+      "total_seconds": 309.0,
+      "best_lap": 18.98,
+      "average_lap": 20.6,
+      "best10": 19.66
+    },
     {
       "meeting_id": 18077,
       "date": "07-Dec-2025",

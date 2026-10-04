@@ -4,37 +4,37 @@
   "summary": {
     "name": "Martin Owen",
     "slug": "martin-owen",
-    "meetings_count": 9,
-    "attendance_pct": 50.0,
-    "total_laps": 952,
+    "meetings_count": 10,
+    "attendance_pct": 52.6,
+    "total_laps": 1049,
     "a_final_wins": 4,
     "a_final_podiums": 7,
-    "a_final_appearances": 9,
+    "a_final_appearances": 10,
     "a_final_rate": 100.0,
-    "a_final_podium_rate": 77.8,
-    "a_final_avg_pos": 2.4,
+    "a_final_podium_rate": 70.0,
+    "a_final_avg_pos": 2.8,
     "a_finals_by_class": {
-      "2WD Buggy": 9
+      "2WD Buggy": 10
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 9,
-        "attendance_pct": 50.0,
-        "a_final_appearances": 9,
+        "meetings_count": 10,
+        "attendance_pct": 52.6,
+        "a_final_appearances": 10,
         "a_final_wins": 4,
         "a_final_podiums": 7,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 2.4,
-        "total_laps": 952,
-        "tqs": 2
+        "a_final_avg_pos": 2.8,
+        "total_laps": 1049,
+        "tqs": 3
       }
     },
-    "tqs": 2,
+    "tqs": 3,
     "classes": [
       "2WD Buggy"
     ],
     "best_lap": 11.64,
-    "metronome": 0.77,
+    "metronome": 0.74,
     "badges_count": 4
   },
   "badges": [
@@ -92,6 +92,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 6,
+      "laps": 18,
+      "total_seconds": 278.58,
+      "best_lap": 14.94,
+      "average_lap": 15.47,
+      "best10": 15.34
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

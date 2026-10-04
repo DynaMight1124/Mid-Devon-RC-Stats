@@ -4,13 +4,13 @@
   "summary": {
     "name": "Carl Davis",
     "slug": "carl-davis",
-    "meetings_count": 14,
-    "attendance_pct": 77.8,
-    "total_laps": 1562,
+    "meetings_count": 15,
+    "attendance_pct": 78.9,
+    "total_laps": 1654,
     "a_final_wins": 0,
     "a_final_podiums": 2,
     "a_final_appearances": 5,
-    "a_final_rate": 28.6,
+    "a_final_rate": 26.7,
     "a_final_podium_rate": 40.0,
     "a_final_avg_pos": 4.0,
     "a_finals_by_class": {
@@ -19,19 +19,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 14,
-        "attendance_pct": 77.8,
+        "meetings_count": 15,
+        "attendance_pct": 78.9,
         "a_final_appearances": 3,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 21.4,
+        "a_final_rate": 20.0,
         "a_final_avg_pos": 5.3,
-        "total_laps": 1381,
+        "total_laps": 1473,
         "tqs": 0
       },
       "Stadium Trucks": {
         "meetings_count": 2,
-        "attendance_pct": 11.1,
+        "attendance_pct": 10.5,
         "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 2,
@@ -47,7 +47,7 @@
       "Stadium Trucks"
     ],
     "best_lap": 11.85,
-    "metronome": 1.28,
+    "metronome": 1.29,
     "badges_count": 2
   },
   "badges": [
@@ -55,7 +55,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 77.8% of meetings"
+      "desc": "Attended 78.9% of meetings"
     },
     {
       "id": "multi_class",
@@ -109,6 +109,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 5,
+      "laps": 18,
+      "total_seconds": 302.07,
+      "best_lap": 15.25,
+      "average_lap": 16.78,
+      "best10": 15.66
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

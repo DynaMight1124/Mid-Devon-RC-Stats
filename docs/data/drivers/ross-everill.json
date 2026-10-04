@@ -4,13 +4,13 @@
   "summary": {
     "name": "Ross Everill",
     "slug": "ross-everill",
-    "meetings_count": 4,
-    "attendance_pct": 22.2,
-    "total_laps": 656,
+    "meetings_count": 5,
+    "attendance_pct": 26.3,
+    "total_laps": 733,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 4,
-    "a_final_rate": 100.0,
+    "a_final_rate": 80.0,
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 7.5,
     "a_finals_by_class": {
@@ -19,20 +19,9 @@
       "2WD Buggy": 0
     },
     "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 4,
-        "attendance_pct": 22.2,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 345,
-        "tqs": 0
-      },
       "Vintage / Rear Motor": {
         "meetings_count": 1,
-        "attendance_pct": 5.6,
+        "attendance_pct": 5.3,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -41,9 +30,20 @@
         "total_laps": 59,
         "tqs": 0
       },
+      "2WD Buggy": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 422,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 3,
-        "attendance_pct": 16.7,
+        "attendance_pct": 15.8,
         "a_final_appearances": 3,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -60,7 +60,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 12.09,
-    "metronome": 2.81,
+    "metronome": 2.59,
     "badges_count": 1
   },
   "badges": [
@@ -106,11 +106,11 @@
         "meeting_title": "24/25 Winter Series Round 2"
       },
       "2WD Buggy": {
-        "final": "C Final",
-        "position": 7,
-        "rank": 27,
-        "meeting_date": "03-Nov-2024",
-        "meeting_title": "24/25 Winter Series Round 2"
+        "final": "B Final",
+        "position": 3,
+        "rank": 13,
+        "meeting_date": "04-Oct-2026",
+        "meeting_title": "26/27 Winter Series Round 1"
       },
       "Vintage / Rear Motor": {
         "final": "A Final",
@@ -122,7 +122,7 @@
     },
     "highest_quals_per_class": {
       "4WD Buggy": 6,
-      "2WD Buggy": 22,
+      "2WD Buggy": 16,
       "Vintage / Rear Motor": 7
     },
     "best10_per_class": {
@@ -132,6 +132,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "B Final",
+      "position": 3,
+      "laps": 19,
+      "total_seconds": 307.8,
+      "best_lap": 15.35,
+      "average_lap": 16.2,
+      "best10": 15.57
+    },
     {
       "meeting_id": 14185,
       "date": "05-Jan-2025",

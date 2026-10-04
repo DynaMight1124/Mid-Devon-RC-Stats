@@ -4,13 +4,13 @@
   "summary": {
     "name": "Steve Hawkins",
     "slug": "steve-hawkins",
-    "meetings_count": 5,
-    "attendance_pct": 27.8,
-    "total_laps": 434,
+    "meetings_count": 6,
+    "attendance_pct": 31.6,
+    "total_laps": 509,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 4,
-    "a_final_rate": 80.0,
+    "a_final_rate": 66.7,
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 5.5,
     "a_finals_by_class": {
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "Vintage / Rear Motor": {
-        "meetings_count": 5,
-        "attendance_pct": 27.8,
+        "meetings_count": 6,
+        "attendance_pct": 31.6,
         "a_final_appearances": 4,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 80.0,
+        "a_final_rate": 66.7,
         "a_final_avg_pos": 5.5,
-        "total_laps": 434,
+        "total_laps": 509,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 14.38,
-    "metronome": 1.67,
+    "metronome": 1.66,
     "badges_count": 0
   },
   "badges": [],
@@ -67,6 +67,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 2,
+      "laps": 15,
+      "total_seconds": 303.15,
+      "best_lap": 18.63,
+      "average_lap": 20.21,
+      "best10": 19.32
+    },
     {
       "meeting_id": 18077,
       "date": "07-Dec-2025",

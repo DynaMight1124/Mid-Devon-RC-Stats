@@ -5,7 +5,7 @@
     "name": "Luke Coombs",
     "slug": "luke-coombs",
     "meetings_count": 10,
-    "attendance_pct": 55.6,
+    "attendance_pct": 52.6,
     "total_laps": 845,
     "a_final_wins": 0,
     "a_final_podiums": 1,
@@ -20,7 +20,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 1,
-        "attendance_pct": 5.6,
+        "attendance_pct": 5.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -31,7 +31,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 9,
-        "attendance_pct": 50.0,
+        "attendance_pct": 47.4,
         "a_final_appearances": 7,
         "a_final_wins": 0,
         "a_final_podiums": 1,

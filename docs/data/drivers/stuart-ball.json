@@ -4,40 +4,40 @@
   "summary": {
     "name": "Stuart Ball",
     "slug": "stuart-ball",
-    "meetings_count": 18,
+    "meetings_count": 19,
     "attendance_pct": 100.0,
-    "total_laps": 2144,
+    "total_laps": 2238,
     "a_final_wins": 1,
     "a_final_podiums": 2,
-    "a_final_appearances": 11,
-    "a_final_rate": 55.6,
-    "a_final_podium_rate": 18.2,
-    "a_final_avg_pos": 5.3,
+    "a_final_appearances": 12,
+    "a_final_rate": 57.9,
+    "a_final_podium_rate": 16.7,
+    "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
       "Vintage / Rear Motor": 3,
-      "2WD Buggy": 8
+      "2WD Buggy": 9
     },
     "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 18,
-        "attendance_pct": 100.0,
-        "a_final_appearances": 8,
-        "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 44.4,
-        "a_final_avg_pos": 5.5,
-        "total_laps": 1803,
-        "tqs": 0
-      },
       "Vintage / Rear Motor": {
         "meetings_count": 4,
-        "attendance_pct": 22.2,
+        "attendance_pct": 21.1,
         "a_final_appearances": 3,
         "a_final_wins": 1,
         "a_final_podiums": 1,
         "a_final_rate": 75.0,
         "a_final_avg_pos": 4.7,
         "total_laps": 341,
+        "tqs": 0
+      },
+      "2WD Buggy": {
+        "meetings_count": 19,
+        "attendance_pct": 100.0,
+        "a_final_appearances": 9,
+        "a_final_wins": 0,
+        "a_final_podiums": 1,
+        "a_final_rate": 47.4,
+        "a_final_avg_pos": 5.4,
+        "total_laps": 1897,
         "tqs": 0
       }
     },
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 11.73,
-    "metronome": 1.17,
+    "metronome": 1.16,
     "badges_count": 3
   },
   "badges": [
@@ -115,6 +115,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 5,
+      "laps": 19,
+      "total_seconds": 314.65,
+      "best_lap": 15.46,
+      "average_lap": 16.56,
+      "best10": 15.67
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

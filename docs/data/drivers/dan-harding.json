@@ -4,40 +4,40 @@
   "summary": {
     "name": "Dan Harding",
     "slug": "dan-harding",
-    "meetings_count": 12,
-    "attendance_pct": 66.7,
-    "total_laps": 1224,
+    "meetings_count": 13,
+    "attendance_pct": 68.4,
+    "total_laps": 1390,
     "a_final_wins": 6,
     "a_final_podiums": 10,
-    "a_final_appearances": 12,
+    "a_final_appearances": 14,
     "a_final_rate": 100.0,
-    "a_final_podium_rate": 83.3,
-    "a_final_avg_pos": 2.2,
+    "a_final_podium_rate": 71.4,
+    "a_final_avg_pos": 3.0,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 7,
-      "2WD Buggy": 5
+      "Vintage / Rear Motor": 8,
+      "2WD Buggy": 6
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 5,
-        "attendance_pct": 27.8,
-        "a_final_appearances": 5,
+        "meetings_count": 6,
+        "attendance_pct": 31.6,
+        "a_final_appearances": 6,
         "a_final_wins": 1,
         "a_final_podiums": 3,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.4,
-        "total_laps": 547,
+        "a_final_avg_pos": 4.2,
+        "total_laps": 643,
         "tqs": 1
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 7,
-        "attendance_pct": 38.9,
-        "a_final_appearances": 7,
+        "meetings_count": 8,
+        "attendance_pct": 42.1,
+        "a_final_appearances": 8,
         "a_final_wins": 5,
         "a_final_podiums": 7,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 1.3,
-        "total_laps": 677,
+        "a_final_avg_pos": 2.1,
+        "total_laps": 747,
         "tqs": 3
       }
     },
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 11.81,
-    "metronome": 0.88,
+    "metronome": 0.91,
     "badges_count": 5
   },
   "badges": [
@@ -127,6 +127,34 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 8,
+      "laps": 3,
+      "total_seconds": 52.71,
+      "best_lap": 17.03,
+      "average_lap": 17.57,
+      "best10": null
+    },
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 8,
+      "laps": 18,
+      "total_seconds": 306.13,
+      "best_lap": 15.43,
+      "average_lap": 17.0,
+      "best10": 15.58
+    },
     {
       "meeting_id": 18077,
       "date": "07-Dec-2025",

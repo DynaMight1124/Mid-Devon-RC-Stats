@@ -4,24 +4,25 @@
   "summary": {
     "name": "Dave Mills",
     "slug": "dave-mills",
-    "meetings_count": 5,
-    "attendance_pct": 27.8,
-    "total_laps": 768,
+    "meetings_count": 6,
+    "attendance_pct": 31.6,
+    "total_laps": 910,
     "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 3,
-    "a_final_rate": 60.0,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 5.0,
+    "a_final_podiums": 1,
+    "a_final_appearances": 4,
+    "a_final_rate": 66.7,
+    "a_final_podium_rate": 25.0,
+    "a_final_avg_pos": 4.5,
     "a_finals_by_class": {
-      "4WD Buggy": 3,
+      "4WD Buggy": 4,
       "2WD Buggy": 0,
+      "Stadium Trucks": 0,
       "Vintage / Rear Motor": 0
     },
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 5,
-        "attendance_pct": 27.8,
+        "attendance_pct": 26.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -30,26 +31,37 @@
         "total_laps": 384,
         "tqs": 0
       },
-      "Vintage / Rear Motor": {
-        "meetings_count": 2,
-        "attendance_pct": 11.1,
+      "Stadium Trucks": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 139,
+        "total_laps": 63,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 202,
         "tqs": 0
       },
       "4WD Buggy": {
-        "meetings_count": 3,
-        "attendance_pct": 16.7,
-        "a_final_appearances": 3,
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 4,
         "a_final_wins": 0,
-        "a_final_podiums": 0,
+        "a_final_podiums": 1,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.0,
-        "total_laps": 245,
+        "a_final_avg_pos": 4.5,
+        "total_laps": 261,
         "tqs": 0
       }
     },
@@ -57,10 +69,11 @@
     "classes": [
       "2WD Buggy",
       "4WD Buggy",
+      "Stadium Trucks",
       "Vintage / Rear Motor"
     ],
     "best_lap": 14.85,
-    "metronome": 2.86,
+    "metronome": 2.77,
     "badges_count": 1
   },
   "badges": [
@@ -75,7 +88,8 @@
     "best_laps_per_class": {
       "Vintage / Rear Motor": 18.22,
       "2WD Buggy": 15.27,
-      "4WD Buggy": 14.85
+      "4WD Buggy": 14.85,
+      "Stadium Trucks": 16.81
     },
     "best_runs_per_class": {
       "Vintage / Rear Motor": {
@@ -114,24 +128,54 @@
       },
       "4WD Buggy": {
         "final": "A Final",
-        "position": 4,
-        "rank": 4,
-        "meeting_date": "01-Mar-2026",
-        "meeting_title": "25/26 Winter Series Round 5"
+        "position": 3,
+        "rank": 3,
+        "meeting_date": "04-Oct-2026",
+        "meeting_title": "26/27 Winter Series Round 1"
       }
     },
     "highest_quals_per_class": {
       "Vintage / Rear Motor": 10,
       "2WD Buggy": 35,
-      "4WD Buggy": 4
+      "4WD Buggy": 4,
+      "Stadium Trucks": 8
     },
     "best10_per_class": {
       "Vintage / Rear Motor": 19.5,
       "2WD Buggy": 15.91,
-      "4WD Buggy": 15.44
+      "4WD Buggy": 15.44,
+      "Stadium Trucks": 17.75
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "4WD Buggy",
+      "final": "A Final",
+      "position": 3,
+      "laps": 16,
+      "total_seconds": 314.58,
+      "best_lap": 17.17,
+      "average_lap": 19.66,
+      "best10": 18.01
+    },
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 3,
+      "laps": 14,
+      "total_seconds": 315.85,
+      "best_lap": 20.41,
+      "average_lap": 22.56,
+      "best10": 21.37
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

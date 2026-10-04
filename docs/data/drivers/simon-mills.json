@@ -5,7 +5,7 @@
     "name": "Simon Mills",
     "slug": "simon-mills",
     "meetings_count": 9,
-    "attendance_pct": 50.0,
+    "attendance_pct": 47.4,
     "total_laps": 1382,
     "a_final_wins": 0,
     "a_final_podiums": 4,
@@ -18,20 +18,9 @@
       "2WD Buggy": 0
     },
     "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 9,
-        "attendance_pct": 50.0,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 818,
-        "tqs": 0
-      },
       "Stadium Trucks": {
         "meetings_count": 7,
-        "attendance_pct": 38.9,
+        "attendance_pct": 36.8,
         "a_final_appearances": 7,
         "a_final_wins": 0,
         "a_final_podiums": 4,
@@ -39,6 +28,17 @@
         "a_final_avg_pos": 3.7,
         "total_laps": 564,
         "tqs": 1
+      },
+      "2WD Buggy": {
+        "meetings_count": 9,
+        "attendance_pct": 47.4,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 818,
+        "tqs": 0
       }
     },
     "tqs": 1,

@@ -4,23 +4,23 @@
   "summary": {
     "name": "Barry Norris",
     "slug": "barry-norris",
-    "meetings_count": 15,
-    "attendance_pct": 83.3,
-    "total_laps": 1239,
+    "meetings_count": 16,
+    "attendance_pct": 84.2,
+    "total_laps": 1314,
     "a_final_wins": 0,
     "a_final_podiums": 1,
-    "a_final_appearances": 13,
-    "a_final_rate": 86.7,
-    "a_final_podium_rate": 7.7,
-    "a_final_avg_pos": 5.8,
+    "a_final_appearances": 14,
+    "a_final_rate": 87.5,
+    "a_final_podium_rate": 7.1,
+    "a_final_avg_pos": 5.6,
     "a_finals_by_class": {
-      "Stadium Trucks": 13,
+      "Stadium Trucks": 14,
       "2WD Buggy": 0
     },
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 2,
-        "attendance_pct": 11.1,
+        "attendance_pct": 10.5,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -30,14 +30,14 @@
         "tqs": 0
       },
       "Stadium Trucks": {
-        "meetings_count": 13,
-        "attendance_pct": 72.2,
-        "a_final_appearances": 13,
+        "meetings_count": 14,
+        "attendance_pct": 73.7,
+        "a_final_appearances": 14,
         "a_final_wins": 0,
         "a_final_podiums": 1,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.8,
-        "total_laps": 1065,
+        "a_final_avg_pos": 5.6,
+        "total_laps": 1140,
         "tqs": 0
       }
     },
@@ -47,7 +47,7 @@
       "Stadium Trucks"
     ],
     "best_lap": 13.72,
-    "metronome": 2.24,
+    "metronome": 2.17,
     "badges_count": 2
   },
   "badges": [
@@ -55,7 +55,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 83.3% of meetings"
+      "desc": "Attended 84.2% of meetings"
     },
     {
       "id": "multi_class",
@@ -109,6 +109,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 4,
+      "laps": 16,
+      "total_seconds": 310.18,
+      "best_lap": 18.16,
+      "average_lap": 19.38,
+      "best10": 18.72
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

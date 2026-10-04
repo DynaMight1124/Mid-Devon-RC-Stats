@@ -4,13 +4,13 @@
   "summary": {
     "name": "Daniel Hurrell",
     "slug": "daniel-hurrell",
-    "meetings_count": 13,
-    "attendance_pct": 72.2,
-    "total_laps": 1375,
+    "meetings_count": 14,
+    "attendance_pct": 73.7,
+    "total_laps": 1454,
     "a_final_wins": 1,
     "a_final_podiums": 1,
     "a_final_appearances": 2,
-    "a_final_rate": 15.4,
+    "a_final_rate": 14.3,
     "a_final_podium_rate": 50.0,
     "a_final_avg_pos": 3.5,
     "a_finals_by_class": {
@@ -18,20 +18,9 @@
       "Stadium Trucks": 1
     },
     "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 13,
-        "attendance_pct": 72.2,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 7.7,
-        "a_final_avg_pos": 6.0,
-        "total_laps": 1284,
-        "tqs": 0
-      },
       "Stadium Trucks": {
         "meetings_count": 1,
-        "attendance_pct": 5.6,
+        "attendance_pct": 5.3,
         "a_final_appearances": 1,
         "a_final_wins": 1,
         "a_final_podiums": 1,
@@ -39,6 +28,17 @@
         "a_final_avg_pos": 1.0,
         "total_laps": 91,
         "tqs": 1
+      },
+      "2WD Buggy": {
+        "meetings_count": 14,
+        "attendance_pct": 73.7,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 7.1,
+        "a_final_avg_pos": 6.0,
+        "total_laps": 1363,
+        "tqs": 0
       }
     },
     "tqs": 1,
@@ -47,7 +47,7 @@
       "Stadium Trucks"
     ],
     "best_lap": 12.19,
-    "metronome": 1.4,
+    "metronome": 1.6,
     "badges_count": 4
   },
   "badges": [
@@ -61,7 +61,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 72.2% of meetings"
+      "desc": "Attended 73.7% of meetings"
     },
     {
       "id": "multi_class",
@@ -121,6 +121,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "B Final",
+      "position": 8,
+      "laps": 6,
+      "total_seconds": 119.07,
+      "best_lap": 15.53,
+      "average_lap": 19.84,
+      "best10": null
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

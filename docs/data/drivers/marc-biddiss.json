@@ -4,13 +4,13 @@
   "summary": {
     "name": "Marc Biddiss",
     "slug": "marc-biddiss",
-    "meetings_count": 16,
-    "attendance_pct": 88.9,
-    "total_laps": 2127,
+    "meetings_count": 17,
+    "attendance_pct": 89.5,
+    "total_laps": 2181,
     "a_final_wins": 0,
     "a_final_podiums": 1,
     "a_final_appearances": 15,
-    "a_final_rate": 75.0,
+    "a_final_rate": 70.6,
     "a_final_podium_rate": 6.7,
     "a_final_avg_pos": 5.7,
     "a_finals_by_class": {
@@ -22,7 +22,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 3,
-        "attendance_pct": 16.7,
+        "attendance_pct": 15.8,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -33,7 +33,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 11,
-        "attendance_pct": 61.1,
+        "attendance_pct": 57.9,
         "a_final_appearances": 5,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -43,19 +43,19 @@
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 11,
-        "attendance_pct": 61.1,
+        "meetings_count": 12,
+        "attendance_pct": 63.2,
         "a_final_appearances": 6,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 54.5,
+        "a_final_rate": 50.0,
         "a_final_avg_pos": 6.7,
-        "total_laps": 765,
+        "total_laps": 819,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 4,
-        "attendance_pct": 22.2,
+        "attendance_pct": 21.1,
         "a_final_appearances": 4,
         "a_final_wins": 0,
         "a_final_podiums": 1,
@@ -73,7 +73,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 13.67,
-    "metronome": 2.42,
+    "metronome": 2.47,
     "badges_count": 2
   },
   "badges": [
@@ -81,7 +81,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 88.9% of meetings"
+      "desc": "Attended 89.5% of meetings"
     },
     {
       "id": "multi_class",
@@ -167,6 +167,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 4,
+      "laps": 13,
+      "total_seconds": 314.4,
+      "best_lap": 20.2,
+      "average_lap": 24.18,
+      "best10": 23.0
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

@@ -4,23 +4,23 @@
   "summary": {
     "name": "John Howe",
     "slug": "john-howe",
-    "meetings_count": 18,
+    "meetings_count": 19,
     "attendance_pct": 100.0,
-    "total_laps": 1629,
+    "total_laps": 1700,
     "a_final_wins": 0,
     "a_final_podiums": 3,
-    "a_final_appearances": 9,
-    "a_final_rate": 50.0,
-    "a_final_podium_rate": 33.3,
-    "a_final_avg_pos": 5.1,
+    "a_final_appearances": 10,
+    "a_final_rate": 52.6,
+    "a_final_podium_rate": 30.0,
+    "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 9,
+      "Vintage / Rear Motor": 10,
       "2WD Buggy": 0
     },
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 7,
-        "attendance_pct": 38.9,
+        "attendance_pct": 36.8,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -30,14 +30,14 @@
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 11,
-        "attendance_pct": 61.1,
-        "a_final_appearances": 9,
+        "meetings_count": 12,
+        "attendance_pct": 63.2,
+        "a_final_appearances": 10,
         "a_final_wins": 0,
         "a_final_podiums": 3,
-        "a_final_rate": 81.8,
-        "a_final_avg_pos": 5.1,
-        "total_laps": 935,
+        "a_final_rate": 83.3,
+        "a_final_avg_pos": 5.2,
+        "total_laps": 1006,
         "tqs": 0
       }
     },
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 12.45,
-    "metronome": 1.51,
+    "metronome": 1.49,
     "badges_count": 2
   },
   "badges": [
@@ -109,6 +109,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 6,
+      "laps": 9,
+      "total_seconds": 173.39,
+      "best_lap": 18.27,
+      "average_lap": 19.26,
+      "best10": null
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

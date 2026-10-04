@@ -4,34 +4,35 @@
   "summary": {
     "name": "Simon Freeman",
     "slug": "simon-freeman",
-    "meetings_count": 1,
-    "attendance_pct": 5.6,
-    "total_laps": 124,
+    "meetings_count": 2,
+    "attendance_pct": 10.5,
+    "total_laps": 272,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
+    "a_final_appearances": 1,
+    "a_final_rate": 50.0,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 7.0,
     "a_finals_by_class": {
-      "Stadium Trucks": 0,
+      "Stadium Trucks": 1,
+      "2WD Buggy": 0,
       "Vintage / Rear Motor": 0
     },
     "by_class": {
-      "Stadium Trucks": {
+      "2WD Buggy": {
         "meetings_count": 1,
-        "attendance_pct": 5.6,
+        "attendance_pct": 5.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 58,
+        "total_laps": 75,
         "tqs": 0
       },
       "Vintage / Rear Motor": {
         "meetings_count": 1,
-        "attendance_pct": 5.6,
+        "attendance_pct": 5.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -39,15 +40,27 @@
         "a_final_avg_pos": null,
         "total_laps": 66,
         "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 7.0,
+        "total_laps": 131,
+        "tqs": 0
       }
     },
     "tqs": 0,
     "classes": [
+      "2WD Buggy",
       "Stadium Trucks",
       "Vintage / Rear Motor"
     ],
     "best_lap": 17.92,
-    "metronome": 2.3,
+    "metronome": 2.46,
     "badges_count": 1
   },
   "badges": [
@@ -61,7 +74,8 @@
   "personal_bests": {
     "best_laps_per_class": {
       "Stadium Trucks": 17.92,
-      "Vintage / Rear Motor": 19.69
+      "Vintage / Rear Motor": 19.69,
+      "2WD Buggy": 18.24
     },
     "best_runs_per_class": {
       "Stadium Trucks": {
@@ -75,15 +89,21 @@
         "seconds": 316.08,
         "result_str": "14 / 316.08",
         "meeting_date": "01-Mar-2026"
+      },
+      "2WD Buggy": {
+        "laps": 15,
+        "seconds": 309.53,
+        "result_str": "15 / 309.53",
+        "meeting_date": "04-Oct-2026"
       }
     },
     "highest_finishes_per_class": {
       "Stadium Trucks": {
-        "final": "B Final",
-        "position": 4,
-        "rank": 14,
-        "meeting_date": "01-Mar-2026",
-        "meeting_title": "25/26 Winter Series Round 5"
+        "final": "A Final",
+        "position": 7,
+        "rank": 7,
+        "meeting_date": "04-Oct-2026",
+        "meeting_title": "26/27 Winter Series Round 1"
       },
       "Vintage / Rear Motor": {
         "final": "B Final",
@@ -91,18 +111,55 @@
         "rank": 17,
         "meeting_date": "01-Mar-2026",
         "meeting_title": "25/26 Winter Series Round 5"
+      },
+      "2WD Buggy": {
+        "final": "E Final",
+        "position": 5,
+        "rank": 45,
+        "meeting_date": "04-Oct-2026",
+        "meeting_title": "26/27 Winter Series Round 1"
       }
     },
     "highest_quals_per_class": {
-      "Stadium Trucks": 12,
-      "Vintage / Rear Motor": 16
+      "Stadium Trucks": 10,
+      "Vintage / Rear Motor": 16,
+      "2WD Buggy": 38
     },
     "best10_per_class": {
-      "Stadium Trucks": 19.19,
-      "Vintage / Rear Motor": 21.5
+      "Stadium Trucks": 19.0,
+      "Vintage / Rear Motor": 21.5,
+      "2WD Buggy": 19.33
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 7,
+      "laps": 14,
+      "total_seconds": 307.82,
+      "best_lap": 18.93,
+      "average_lap": 21.98,
+      "best10": 20.2
+    },
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "E Final",
+      "position": 5,
+      "laps": 15,
+      "total_seconds": 309.53,
+      "best_lap": 18.47,
+      "average_lap": 20.63,
+      "best10": 19.42
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

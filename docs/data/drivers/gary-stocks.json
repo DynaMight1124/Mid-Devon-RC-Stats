@@ -4,40 +4,40 @@
   "summary": {
     "name": "Gary Stocks",
     "slug": "gary-stocks",
-    "meetings_count": 15,
-    "attendance_pct": 83.3,
-    "total_laps": 2036,
+    "meetings_count": 16,
+    "attendance_pct": 84.2,
+    "total_laps": 2187,
     "a_final_wins": 0,
-    "a_final_podiums": 4,
-    "a_final_appearances": 16,
-    "a_final_rate": 93.3,
-    "a_final_podium_rate": 25.0,
-    "a_final_avg_pos": 4.2,
+    "a_final_podiums": 5,
+    "a_final_appearances": 18,
+    "a_final_rate": 93.8,
+    "a_final_podium_rate": 27.8,
+    "a_final_avg_pos": 4.1,
     "a_finals_by_class": {
-      "2WD Buggy": 10,
-      "Vintage / Rear Motor": 6
+      "2WD Buggy": 11,
+      "Vintage / Rear Motor": 7
     },
     "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 15,
-        "attendance_pct": 83.3,
-        "a_final_appearances": 10,
+      "Vintage / Rear Motor": {
+        "meetings_count": 7,
+        "attendance_pct": 36.8,
+        "a_final_appearances": 7,
         "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 66.7,
-        "a_final_avg_pos": 4.4,
-        "total_laps": 1509,
+        "a_final_podiums": 4,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 3.7,
+        "total_laps": 582,
         "tqs": 0
       },
-      "Vintage / Rear Motor": {
-        "meetings_count": 6,
-        "attendance_pct": 33.3,
-        "a_final_appearances": 6,
+      "2WD Buggy": {
+        "meetings_count": 16,
+        "attendance_pct": 84.2,
+        "a_final_appearances": 11,
         "a_final_wins": 0,
-        "a_final_podiums": 3,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 4.0,
-        "total_laps": 527,
+        "a_final_podiums": 1,
+        "a_final_rate": 68.8,
+        "a_final_avg_pos": 4.4,
+        "total_laps": 1605,
         "tqs": 0
       }
     },
@@ -47,15 +47,21 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 12.14,
-    "metronome": 1.13,
-    "badges_count": 2
+    "metronome": 1.11,
+    "badges_count": 3
   },
   "badges": [
+    {
+      "id": "podium_master",
+      "label": "Podium Regular",
+      "icon": "award",
+      "desc": "5+ A-Final Podiums"
+    },
     {
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 83.3% of meetings"
+      "desc": "Attended 84.2% of meetings"
     },
     {
       "id": "multi_class",
@@ -101,7 +107,7 @@
     },
     "highest_quals_per_class": {
       "2WD Buggy": 3,
-      "Vintage / Rear Motor": 3
+      "Vintage / Rear Motor": 2
     },
     "best10_per_class": {
       "2WD Buggy": 12.25,
@@ -109,6 +115,34 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 2,
+      "laps": 0,
+      "total_seconds": 0.0,
+      "best_lap": 16.75,
+      "average_lap": 17.76,
+      "best10": 21.24
+    },
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 4,
+      "laps": 20,
+      "total_seconds": 314.83,
+      "best_lap": 15.01,
+      "average_lap": 15.74,
+      "best10": 15.32
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

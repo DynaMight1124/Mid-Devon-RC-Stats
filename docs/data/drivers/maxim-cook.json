@@ -5,7 +5,7 @@
     "name": "Maxim Cook",
     "slug": "maxim-cook",
     "meetings_count": 13,
-    "attendance_pct": 72.2,
+    "attendance_pct": 68.4,
     "total_laps": 1314,
     "a_final_wins": 4,
     "a_final_podiums": 7,
@@ -19,7 +19,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 13,
-        "attendance_pct": 72.2,
+        "attendance_pct": 68.4,
         "a_final_appearances": 13,
         "a_final_wins": 4,
         "a_final_podiums": 7,
@@ -35,7 +35,7 @@
     ],
     "best_lap": 11.47,
     "metronome": 0.8,
-    "badges_count": 5
+    "badges_count": 4
   },
   "badges": [
     {
@@ -55,12 +55,6 @@
       "label": "Pole King",
       "icon": "target",
       "desc": "2+ Top Qualifiers (TQ)"
-    },
-    {
-      "id": "ironman",
-      "label": "Club Veteran",
-      "icon": "shield",
-      "desc": "Attended 72.2% of meetings"
     },
     {
       "id": "clean_sweep",

@@ -1,5 +1,50 @@
 [
   {
+    "id": 21418,
+    "date": "04-Oct-2026",
+    "title": "26/27 Winter Series Round 1",
+    "season": "26/27",
+    "drivers_count": 51,
+    "total_laps": 5025,
+    "races_count": 309,
+    "winners": {
+      "4WD Buggy": {
+        "driver": "Keith Halsey",
+        "laps": 20,
+        "seconds": 312.33,
+        "result": "20 / 312.33"
+      },
+      "Vintage / Rear Motor": {
+        "driver": "Paul Field",
+        "laps": 18,
+        "seconds": 308.17,
+        "result": "18 / 308.17"
+      },
+      "Stadium Trucks": {
+        "driver": "Jordan Newbery",
+        "laps": 18,
+        "seconds": 300.4,
+        "result": "18 / 300.40"
+      },
+      "2WD Buggy": {
+        "driver": "Keith Halsey",
+        "laps": 20,
+        "seconds": 309.99,
+        "result": "20 / 309.99"
+      }
+    },
+    "tqs": {
+      "Vintage / Rear Motor": "Paul Field",
+      "Stadium Trucks": "Keith Halsey",
+      "2WD Buggy": "Martin Owen"
+    },
+    "fastest_lap": {
+      "time": 14.51,
+      "driver": "Keith Halsey",
+      "class": "4WD Buggy"
+    }
+  },
+  {
     "id": 18948,
     "date": "01-Mar-2026",
     "title": "25/26 Winter Series Round 5",

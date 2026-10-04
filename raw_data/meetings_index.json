@@ -89,6 +89,12 @@
       "date": "01-Oct-2023",
       "title": "23/24 Winter Series Round 1",
       "scraped_at": "2026-09-22T13:31:57Z"
+    },
+    "21418": {
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "scraped_at": "2026-10-04T23:07:46Z",
+      "is_complete": true
     }
   },
   "venue_id": 1119

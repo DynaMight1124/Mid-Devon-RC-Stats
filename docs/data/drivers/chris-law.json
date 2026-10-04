@@ -4,40 +4,40 @@
   "summary": {
     "name": "Chris Law",
     "slug": "chris-law",
-    "meetings_count": 14,
-    "attendance_pct": 77.8,
-    "total_laps": 2388,
+    "meetings_count": 15,
+    "attendance_pct": 78.9,
+    "total_laps": 2538,
     "a_final_wins": 0,
     "a_final_podiums": 4,
-    "a_final_appearances": 9,
-    "a_final_rate": 64.3,
-    "a_final_podium_rate": 44.4,
-    "a_final_avg_pos": 3.8,
+    "a_final_appearances": 10,
+    "a_final_rate": 66.7,
+    "a_final_podium_rate": 40.0,
+    "a_final_avg_pos": 4.1,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 9,
+      "Vintage / Rear Motor": 10,
       "2WD Buggy": 0
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 14,
-        "attendance_pct": 77.8,
+        "meetings_count": 15,
+        "attendance_pct": 78.9,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 1311,
+        "total_laps": 1400,
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 14,
-        "attendance_pct": 77.8,
-        "a_final_appearances": 9,
+        "meetings_count": 15,
+        "attendance_pct": 78.9,
+        "a_final_appearances": 10,
         "a_final_wins": 0,
         "a_final_podiums": 4,
-        "a_final_rate": 64.3,
-        "a_final_avg_pos": 3.8,
-        "total_laps": 1077,
+        "a_final_rate": 66.7,
+        "a_final_avg_pos": 4.1,
+        "total_laps": 1138,
         "tqs": 1
       }
     },
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 12.22,
-    "metronome": 1.71,
+    "metronome": 1.69,
     "badges_count": 2
   },
   "badges": [
@@ -55,7 +55,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 77.8% of meetings"
+      "desc": "Attended 78.9% of meetings"
     },
     {
       "id": "multi_class",
@@ -109,6 +109,34 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 7,
+      "laps": 7,
+      "total_seconds": 140.55,
+      "best_lap": 18.08,
+      "average_lap": 20.07,
+      "best10": null
+    },
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "D Final",
+      "position": 3,
+      "laps": 19,
+      "total_seconds": 315.68,
+      "best_lap": 15.71,
+      "average_lap": 16.61,
+      "best10": 15.97
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

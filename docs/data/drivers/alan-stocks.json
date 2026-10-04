@@ -4,13 +4,13 @@
   "summary": {
     "name": "Alan Stocks",
     "slug": "alan-stocks",
-    "meetings_count": 18,
+    "meetings_count": 19,
     "attendance_pct": 100.0,
-    "total_laps": 2633,
+    "total_laps": 2700,
     "a_final_wins": 1,
     "a_final_podiums": 1,
     "a_final_appearances": 11,
-    "a_final_rate": 61.1,
+    "a_final_rate": 57.9,
     "a_final_podium_rate": 9.1,
     "a_final_avg_pos": 5.4,
     "a_finals_by_class": {
@@ -18,26 +18,26 @@
       "2WD Buggy": 0
     },
     "by_class": {
+      "Vintage / Rear Motor": {
+        "meetings_count": 13,
+        "attendance_pct": 68.4,
+        "a_final_appearances": 11,
+        "a_final_wins": 1,
+        "a_final_podiums": 1,
+        "a_final_rate": 84.6,
+        "a_final_avg_pos": 5.4,
+        "total_laps": 1103,
+        "tqs": 0
+      },
       "2WD Buggy": {
         "meetings_count": 18,
-        "attendance_pct": 100.0,
+        "attendance_pct": 94.7,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 1597,
-        "tqs": 0
-      },
-      "Vintage / Rear Motor": {
-        "meetings_count": 12,
-        "attendance_pct": 66.7,
-        "a_final_appearances": 11,
-        "a_final_wins": 1,
-        "a_final_podiums": 1,
-        "a_final_rate": 91.7,
-        "a_final_avg_pos": 5.4,
-        "total_laps": 1036,
         "tqs": 0
       }
     },
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 12.33,
-    "metronome": 2.29,
+    "metronome": 2.24,
     "badges_count": 3
   },
   "badges": [
@@ -115,6 +115,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21418,
+      "date": "04-Oct-2026",
+      "title": "26/27 Winter Series Round 1",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 1,
+      "laps": 16,
+      "total_seconds": 301.95,
+      "best_lap": 17.99,
+      "average_lap": 18.87,
+      "best10": 18.57
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",
