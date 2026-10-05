@@ -14,12 +14,12 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 7.0,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "Stadium Trucks": 1,
-      "Vintage / Rear Motor": 0,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 0
     },
     "by_class": {
-      "Vintage / Rear Motor": {
+      "2WD Buggy": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
         "a_final_appearances": 0,
@@ -27,7 +27,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 66,
+        "total_laps": 75,
         "tqs": 0
       },
       "Stadium Trucks": {
@@ -41,7 +41,7 @@
         "total_laps": 131,
         "tqs": 0
       },
-      "2WD Buggy": {
+      "Vintage / Rear Motor": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
         "a_final_appearances": 0,
@@ -49,7 +49,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 75,
+        "total_laps": 66,
         "tqs": 0
       }
     },
@@ -73,11 +73,17 @@
   ],
   "personal_bests": {
     "best_laps_per_class": {
+      "2WD Buggy": 18.24,
       "Stadium Trucks": 17.92,
-      "Vintage / Rear Motor": 19.69,
-      "2WD Buggy": 18.24
+      "Vintage / Rear Motor": 19.69
     },
     "best_runs_per_class": {
+      "2WD Buggy": {
+        "laps": 15,
+        "seconds": 309.53,
+        "result_str": "15 / 309.53",
+        "meeting_date": "04-Oct-2026"
+      },
       "Stadium Trucks": {
         "laps": 15,
         "seconds": 304.0,
@@ -89,15 +95,16 @@
         "seconds": 316.08,
         "result_str": "14 / 316.08",
         "meeting_date": "01-Mar-2026"
-      },
-      "2WD Buggy": {
-        "laps": 15,
-        "seconds": 309.53,
-        "result_str": "15 / 309.53",
-        "meeting_date": "04-Oct-2026"
       }
     },
     "highest_finishes_per_class": {
+      "2WD Buggy": {
+        "final": "E Final",
+        "position": 5,
+        "rank": 45,
+        "meeting_date": "04-Oct-2026",
+        "meeting_title": "26/27 Winter Series Round 1"
+      },
       "Stadium Trucks": {
         "final": "A Final",
         "position": 7,
@@ -111,24 +118,17 @@
         "rank": 17,
         "meeting_date": "01-Mar-2026",
         "meeting_title": "25/26 Winter Series Round 5"
-      },
-      "2WD Buggy": {
-        "final": "E Final",
-        "position": 5,
-        "rank": 45,
-        "meeting_date": "04-Oct-2026",
-        "meeting_title": "26/27 Winter Series Round 1"
       }
     },
     "highest_quals_per_class": {
+      "2WD Buggy": 38,
       "Stadium Trucks": 10,
-      "Vintage / Rear Motor": 16,
-      "2WD Buggy": 38
+      "Vintage / Rear Motor": 16
     },
     "best10_per_class": {
+      "2WD Buggy": 19.33,
       "Stadium Trucks": 19.0,
-      "Vintage / Rear Motor": 21.5,
-      "2WD Buggy": 19.33
+      "Vintage / Rear Motor": 21.5
     }
   },
   "timeline": [

@@ -14,8 +14,8 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 7.2,
     "a_finals_by_class": {
-      "4WD Buggy": 6,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "4WD Buggy": 6
     },
     "by_class": {
       "2WD Buggy": {
@@ -60,46 +60,46 @@
   ],
   "personal_bests": {
     "best_laps_per_class": {
-      "4WD Buggy": 11.55,
-      "2WD Buggy": 15.04
+      "2WD Buggy": 15.04,
+      "4WD Buggy": 11.55
     },
     "best_runs_per_class": {
-      "4WD Buggy": {
-        "laps": 16,
-        "seconds": 302.01,
-        "result_str": "16 / 302.01",
-        "meeting_date": "01-Dec-2024"
-      },
       "2WD Buggy": {
         "laps": 18,
         "seconds": 303.82,
         "result_str": "18 / 303.82",
         "meeting_date": "17-Nov-2024"
+      },
+      "4WD Buggy": {
+        "laps": 16,
+        "seconds": 302.01,
+        "result_str": "16 / 302.01",
+        "meeting_date": "01-Dec-2024"
       }
     },
     "highest_finishes_per_class": {
-      "4WD Buggy": {
-        "final": "A Final",
-        "position": 5,
-        "rank": 5,
-        "meeting_date": "07-Jan-2024",
-        "meeting_title": "23/24 Winter Series Round 4"
-      },
       "2WD Buggy": {
         "final": "E Final",
         "position": 4,
         "rank": 44,
         "meeting_date": "03-Nov-2024",
         "meeting_title": "24/25 Winter Series Round 2"
+      },
+      "4WD Buggy": {
+        "final": "A Final",
+        "position": 5,
+        "rank": 5,
+        "meeting_date": "07-Jan-2024",
+        "meeting_title": "23/24 Winter Series Round 4"
       }
     },
     "highest_quals_per_class": {
-      "4WD Buggy": 5,
-      "2WD Buggy": 37
+      "2WD Buggy": 37,
+      "4WD Buggy": 5
     },
     "best10_per_class": {
-      "4WD Buggy": 16.05,
-      "2WD Buggy": 15.71
+      "2WD Buggy": 15.71,
+      "4WD Buggy": 16.05
     }
   },
   "timeline": [

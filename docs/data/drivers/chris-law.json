@@ -14,21 +14,10 @@
     "a_final_podium_rate": 40.0,
     "a_final_avg_pos": 4.1,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 10,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 10
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 15,
-        "attendance_pct": 78.9,
-        "a_final_appearances": 10,
-        "a_final_wins": 0,
-        "a_final_podiums": 4,
-        "a_final_rate": 66.7,
-        "a_final_avg_pos": 4.1,
-        "total_laps": 1138,
-        "tqs": 1
-      },
       "2WD Buggy": {
         "meetings_count": 15,
         "attendance_pct": 78.9,
@@ -39,6 +28,17 @@
         "a_final_avg_pos": null,
         "total_laps": 1400,
         "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 15,
+        "attendance_pct": 78.9,
+        "a_final_appearances": 10,
+        "a_final_wins": 0,
+        "a_final_podiums": 4,
+        "a_final_rate": 66.7,
+        "a_final_avg_pos": 4.1,
+        "total_laps": 1138,
+        "tqs": 1
       }
     },
     "tqs": 1,
@@ -66,46 +66,46 @@
   ],
   "personal_bests": {
     "best_laps_per_class": {
-      "Vintage / Rear Motor": 13.33,
-      "2WD Buggy": 12.22
+      "2WD Buggy": 12.22,
+      "Vintage / Rear Motor": 13.33
     },
     "best_runs_per_class": {
-      "Vintage / Rear Motor": {
-        "laps": 21,
-        "seconds": 311.82,
-        "result_str": "21 / 311.82",
-        "meeting_date": "17-Nov-2024"
-      },
       "2WD Buggy": {
         "laps": 22,
         "seconds": 306.67,
         "result_str": "22 / 306.67",
         "meeting_date": "17-Nov-2024"
+      },
+      "Vintage / Rear Motor": {
+        "laps": 21,
+        "seconds": 311.82,
+        "result_str": "21 / 311.82",
+        "meeting_date": "17-Nov-2024"
       }
     },
     "highest_finishes_per_class": {
-      "Vintage / Rear Motor": {
-        "final": "A Final",
-        "position": 2,
-        "rank": 2,
-        "meeting_date": "01-Dec-2024",
-        "meeting_title": "24/25 Winter Series Round 4"
-      },
       "2WD Buggy": {
         "final": "B Final",
         "position": 1,
         "rank": 11,
         "meeting_date": "03-Nov-2024",
         "meeting_title": "24/25 Winter Series Round 2"
+      },
+      "Vintage / Rear Motor": {
+        "final": "A Final",
+        "position": 2,
+        "rank": 2,
+        "meeting_date": "01-Dec-2024",
+        "meeting_title": "24/25 Winter Series Round 4"
       }
     },
     "highest_quals_per_class": {
-      "Vintage / Rear Motor": 1,
-      "2WD Buggy": 10
+      "2WD Buggy": 10,
+      "Vintage / Rear Motor": 1
     },
     "best10_per_class": {
-      "Vintage / Rear Motor": 13.86,
-      "2WD Buggy": 12.55
+      "2WD Buggy": 12.55,
+      "Vintage / Rear Motor": 13.86
     }
   },
   "timeline": [

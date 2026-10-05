@@ -8,17 +8,17 @@
     "total_laps": 5025,
     "races_count": 309,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Keith Halsey",
+        "laps": 20,
+        "seconds": 309.99,
+        "result": "20 / 309.99"
+      },
       "4WD Buggy": {
         "driver": "Keith Halsey",
         "laps": 20,
         "seconds": 312.33,
         "result": "20 / 312.33"
-      },
-      "Vintage / Rear Motor": {
-        "driver": "Paul Field",
-        "laps": 18,
-        "seconds": 308.17,
-        "result": "18 / 308.17"
       },
       "Stadium Trucks": {
         "driver": "Jordan Newbery",
@@ -26,17 +26,17 @@
         "seconds": 300.4,
         "result": "18 / 300.40"
       },
-      "2WD Buggy": {
-        "driver": "Keith Halsey",
-        "laps": 20,
-        "seconds": 309.99,
-        "result": "20 / 309.99"
+      "Vintage / Rear Motor": {
+        "driver": "Paul Field",
+        "laps": 18,
+        "seconds": 308.17,
+        "result": "18 / 308.17"
       }
     },
     "tqs": {
-      "Vintage / Rear Motor": "Paul Field",
+      "2WD Buggy": "Martin Owen",
       "Stadium Trucks": "Keith Halsey",
-      "2WD Buggy": "Martin Owen"
+      "Vintage / Rear Motor": "Paul Field"
     },
     "fastest_lap": {
       "time": 14.51,
@@ -53,6 +53,18 @@
     "total_laps": 6141,
     "races_count": 368,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Maxim Cook",
+        "laps": 21,
+        "seconds": 309.28,
+        "result": "21 / 309.28"
+      },
+      "4WD Buggy": {
+        "driver": "Michael Halsey",
+        "laps": 19,
+        "seconds": 304.3,
+        "result": "19 / 304.30"
+      },
       "Stadium Trucks": {
         "driver": "Daniel Hurrell",
         "laps": 19,
@@ -64,25 +76,13 @@
         "laps": 18,
         "seconds": 309.99,
         "result": "18 / 309.99"
-      },
-      "4WD Buggy": {
-        "driver": "Michael Halsey",
-        "laps": 19,
-        "seconds": 304.3,
-        "result": "19 / 304.30"
-      },
-      "2WD Buggy": {
-        "driver": "Maxim Cook",
-        "laps": 21,
-        "seconds": 309.28,
-        "result": "21 / 309.28"
       }
     },
     "tqs": {
-      "Stadium Trucks": "Daniel Hurrell",
-      "Vintage / Rear Motor": "Jordan Newbery",
+      "2WD Buggy": "Maxim Cook",
       "4WD Buggy": "Michael Halsey",
-      "2WD Buggy": "Maxim Cook"
+      "Stadium Trucks": "Daniel Hurrell",
+      "Vintage / Rear Motor": "Jordan Newbery"
     },
     "fastest_lap": {
       "time": 14.09,
@@ -99,6 +99,18 @@
     "total_laps": 7539,
     "races_count": 390,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Jordan Newbery",
+        "laps": 24,
+        "seconds": 311.31,
+        "result": "24 / 311.31"
+      },
+      "4WD Buggy": {
+        "driver": "Ricky Newcombe",
+        "laps": 22,
+        "seconds": 304.13,
+        "result": "22 / 304.13"
+      },
       "Stadium Trucks": {
         "driver": "David Attiwell",
         "laps": 21,
@@ -110,25 +122,13 @@
         "laps": 23,
         "seconds": 311.42,
         "result": "23 / 311.42"
-      },
-      "4WD Buggy": {
-        "driver": "Ricky Newcombe",
-        "laps": 22,
-        "seconds": 304.13,
-        "result": "22 / 304.13"
-      },
-      "2WD Buggy": {
-        "driver": "Jordan Newbery",
-        "laps": 24,
-        "seconds": 311.31,
-        "result": "24 / 311.31"
       }
     },
     "tqs": {
-      "Stadium Trucks": "Keith Halsey",
-      "Vintage / Rear Motor": "Jordan Newbery",
+      "2WD Buggy": "Maxim Cook",
       "4WD Buggy": "Ricky Newcombe",
-      "2WD Buggy": "Maxim Cook"
+      "Stadium Trucks": "Keith Halsey",
+      "Vintage / Rear Motor": "Jordan Newbery"
     },
     "fastest_lap": {
       "time": 11.77,
@@ -145,6 +145,18 @@
     "total_laps": 7365,
     "races_count": 399,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Martin Owen",
+        "laps": 22,
+        "seconds": 300.29,
+        "result": "22 / 300.29"
+      },
+      "4WD Buggy": {
+        "driver": "Keith Halsey",
+        "laps": 22,
+        "seconds": 303.43,
+        "result": "22 / 303.43"
+      },
       "Stadium Trucks": {
         "driver": "Harry Porter",
         "laps": 20,
@@ -156,25 +168,13 @@
         "laps": 21,
         "seconds": 311.37,
         "result": "21 / 311.37"
-      },
-      "4WD Buggy": {
-        "driver": "Keith Halsey",
-        "laps": 22,
-        "seconds": 303.43,
-        "result": "22 / 303.43"
-      },
-      "2WD Buggy": {
-        "driver": "Martin Owen",
-        "laps": 22,
-        "seconds": 300.29,
-        "result": "22 / 300.29"
       }
     },
     "tqs": {
-      "Stadium Trucks": "Simon Mills",
-      "Vintage / Rear Motor": "Bryan Burrows",
+      "2WD Buggy": "Jordan Newbery",
       "4WD Buggy": "Keith Halsey",
-      "2WD Buggy": "Jordan Newbery"
+      "Stadium Trucks": "Simon Mills",
+      "Vintage / Rear Motor": "Bryan Burrows"
     },
     "fastest_lap": {
       "time": 12.81,
@@ -191,6 +191,18 @@
     "total_laps": 6045,
     "races_count": 398,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Jordan Newbery",
+        "laps": 20,
+        "seconds": 339.73,
+        "result": "20 / 339.73"
+      },
+      "4WD Buggy": {
+        "driver": "Keith Halsey",
+        "laps": 20,
+        "seconds": 309.84,
+        "result": "20 / 309.84"
+      },
       "Stadium Trucks": {
         "driver": "Jon Baker",
         "laps": 18,
@@ -202,25 +214,13 @@
         "laps": 18,
         "seconds": 307.45,
         "result": "18 / 307.45"
-      },
-      "4WD Buggy": {
-        "driver": "Keith Halsey",
-        "laps": 20,
-        "seconds": 309.84,
-        "result": "20 / 309.84"
-      },
-      "2WD Buggy": {
-        "driver": "Jordan Newbery",
-        "laps": 20,
-        "seconds": 339.73,
-        "result": "20 / 339.73"
       }
     },
     "tqs": {
-      "Stadium Trucks": "Jon Baker",
-      "Vintage / Rear Motor": "Bryan Burrows",
+      "2WD Buggy": "Jordan Newbery",
       "4WD Buggy": "Keith Halsey",
-      "2WD Buggy": "Jordan Newbery"
+      "Stadium Trucks": "Jon Baker",
+      "Vintage / Rear Motor": "Bryan Burrows"
     },
     "fastest_lap": {
       "time": 14.89,
@@ -237,17 +237,11 @@
     "total_laps": 5779,
     "races_count": 337,
     "winners": {
-      "Vintage / Rear Motor": {
-        "driver": "Bryan Burrows",
-        "laps": 20,
-        "seconds": 307.31,
-        "result": "20 / 307.31"
-      },
-      "Stadium Trucks": {
-        "driver": "David Attiwell",
-        "laps": 19,
-        "seconds": 315.9,
-        "result": "19 / 315.90"
+      "2WD Buggy": {
+        "driver": "Maxim Cook",
+        "laps": 22,
+        "seconds": 306.82,
+        "result": "22 / 306.82"
       },
       "4WD Buggy": {
         "driver": "Jordan Newbery",
@@ -255,18 +249,24 @@
         "seconds": 301.46,
         "result": "22 / 301.46"
       },
-      "2WD Buggy": {
-        "driver": "Maxim Cook",
-        "laps": 22,
-        "seconds": 306.82,
-        "result": "22 / 306.82"
+      "Stadium Trucks": {
+        "driver": "David Attiwell",
+        "laps": 19,
+        "seconds": 315.9,
+        "result": "19 / 315.90"
+      },
+      "Vintage / Rear Motor": {
+        "driver": "Bryan Burrows",
+        "laps": 20,
+        "seconds": 307.31,
+        "result": "20 / 307.31"
       }
     },
     "tqs": {
-      "Vintage / Rear Motor": "Bryan Burrows",
-      "Stadium Trucks": "Michael Julian",
+      "2WD Buggy": "Maxim Cook",
       "4WD Buggy": "Jordan Newbery",
-      "2WD Buggy": "Maxim Cook"
+      "Stadium Trucks": "Michael Julian",
+      "Vintage / Rear Motor": "Bryan Burrows"
     },
     "fastest_lap": {
       "time": 13.26,
@@ -283,11 +283,11 @@
     "total_laps": 5914,
     "races_count": 346,
     "winners": {
-      "Stadium Trucks": {
-        "driver": "Jake Coombs",
-        "laps": 19,
-        "seconds": 310.22,
-        "result": "19 / 310.22"
+      "2WD Buggy": {
+        "driver": "Dan Harding",
+        "laps": 22,
+        "seconds": 304.28,
+        "result": "22 / 304.28"
       },
       "4WD Buggy": {
         "driver": "Jordan Newbery",
@@ -295,24 +295,24 @@
         "seconds": 312.11,
         "result": "22 / 312.11"
       },
+      "Stadium Trucks": {
+        "driver": "Jake Coombs",
+        "laps": 19,
+        "seconds": 310.22,
+        "result": "19 / 310.22"
+      },
       "Vintage / Rear Motor": {
         "driver": "Phil Chapman",
         "laps": 19,
         "seconds": 300.37,
         "result": "19 / 300.37"
-      },
-      "2WD Buggy": {
-        "driver": "Dan Harding",
-        "laps": 22,
-        "seconds": 304.28,
-        "result": "22 / 304.28"
       }
     },
     "tqs": {
-      "Stadium Trucks": "Nathan Jarvis",
+      "2WD Buggy": "Dan Harding",
       "4WD Buggy": "Jordan Newbery",
-      "Vintage / Rear Motor": "Phil Chapman",
-      "2WD Buggy": "Dan Harding"
+      "Stadium Trucks": "Nathan Jarvis",
+      "Vintage / Rear Motor": "Phil Chapman"
     },
     "fastest_lap": {
       "time": 13.23,
@@ -329,6 +329,12 @@
     "total_laps": 7657,
     "races_count": 399,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Martin Owen",
+        "laps": 25,
+        "seconds": 307.19,
+        "result": "25 / 307.19"
+      },
       "4WD Buggy": {
         "driver": "Jon Baker",
         "laps": 25,
@@ -346,19 +352,13 @@
         "laps": 23,
         "seconds": 308.72,
         "result": "23 / 308.72"
-      },
-      "2WD Buggy": {
-        "driver": "Martin Owen",
-        "laps": 25,
-        "seconds": 307.19,
-        "result": "25 / 307.19"
       }
     },
     "tqs": {
+      "2WD Buggy": "Maxim Cook",
       "4WD Buggy": "Lee Bond",
       "Stadium Trucks": "David Attiwell",
-      "Vintage / Rear Motor": "Jordan Newbery",
-      "2WD Buggy": "Maxim Cook"
+      "Vintage / Rear Motor": "Jordan Newbery"
     },
     "fastest_lap": {
       "time": 11.48,
@@ -375,11 +375,11 @@
     "total_laps": 6796,
     "races_count": 413,
     "winners": {
-      "Vintage / Rear Motor": {
-        "driver": "Jordan Newbery",
-        "laps": 19,
-        "seconds": 313.69,
-        "result": "19 / 313.69"
+      "2WD Buggy": {
+        "driver": "Martin Owen",
+        "laps": 21,
+        "seconds": 314.03,
+        "result": "21 / 314.03"
       },
       "4WD Buggy": {
         "driver": "Lee Bond",
@@ -393,18 +393,18 @@
         "seconds": 302.41,
         "result": "17 / 302.41"
       },
-      "2WD Buggy": {
-        "driver": "Martin Owen",
-        "laps": 21,
-        "seconds": 314.03,
-        "result": "21 / 314.03"
+      "Vintage / Rear Motor": {
+        "driver": "Jordan Newbery",
+        "laps": 19,
+        "seconds": 313.69,
+        "result": "19 / 313.69"
       }
     },
     "tqs": {
-      "Vintage / Rear Motor": "Jordan Newbery",
+      "2WD Buggy": "Martin Owen",
       "4WD Buggy": "Lee Bond",
       "Stadium Trucks": "David Attiwell",
-      "2WD Buggy": "Martin Owen"
+      "Vintage / Rear Motor": "Jordan Newbery"
     },
     "fastest_lap": {
       "time": 13.78,
@@ -421,11 +421,11 @@
     "total_laps": 7147,
     "races_count": 370,
     "winners": {
-      "Stadium Trucks": {
-        "driver": "Jake Coombs",
-        "laps": 20,
-        "seconds": 304.0,
-        "result": "20 / 304.00"
+      "2WD Buggy": {
+        "driver": "Maxim Cook",
+        "laps": 24,
+        "seconds": 305.96,
+        "result": "24 / 305.96"
       },
       "4WD Buggy": {
         "driver": "Lee Bond",
@@ -433,24 +433,24 @@
         "seconds": 311.05,
         "result": "23 / 311.05"
       },
+      "Stadium Trucks": {
+        "driver": "Jake Coombs",
+        "laps": 20,
+        "seconds": 304.0,
+        "result": "20 / 304.00"
+      },
       "Vintage / Rear Motor": {
         "driver": "Jordan Newbery",
         "laps": 22,
         "seconds": 312.84,
         "result": "22 / 312.84"
-      },
-      "2WD Buggy": {
-        "driver": "Maxim Cook",
-        "laps": 24,
-        "seconds": 305.96,
-        "result": "24 / 305.96"
       }
     },
     "tqs": {
-      "Stadium Trucks": "Michael Julian",
+      "2WD Buggy": "Maxim Cook",
       "4WD Buggy": "Lee Bond",
-      "Vintage / Rear Motor": "Jordan Newbery",
-      "2WD Buggy": "Maxim Cook"
+      "Stadium Trucks": "Michael Julian",
+      "Vintage / Rear Motor": "Jordan Newbery"
     },
     "fastest_lap": {
       "time": 12.07,
@@ -467,11 +467,11 @@
     "total_laps": 7061,
     "races_count": 351,
     "winners": {
-      "Vintage / Rear Motor": {
-        "driver": "Alan Stocks",
-        "laps": 21,
-        "seconds": 303.42,
-        "result": "21 / 303.42"
+      "2WD Buggy": {
+        "driver": "Maxim Cook",
+        "laps": 25,
+        "seconds": 305.72,
+        "result": "25 / 305.72"
       },
       "4WD Buggy": {
         "driver": "Jordan Newbery",
@@ -485,18 +485,18 @@
         "seconds": 306.09,
         "result": "21 / 306.09"
       },
-      "2WD Buggy": {
-        "driver": "Maxim Cook",
-        "laps": 25,
-        "seconds": 305.72,
-        "result": "25 / 305.72"
+      "Vintage / Rear Motor": {
+        "driver": "Alan Stocks",
+        "laps": 21,
+        "seconds": 303.42,
+        "result": "21 / 303.42"
       }
     },
     "tqs": {
-      "Vintage / Rear Motor": "Chris Law",
+      "2WD Buggy": "Ollie Davies",
       "4WD Buggy": "Jordan Newbery",
       "Stadium Trucks": "Nathan Jarvis",
-      "2WD Buggy": "Ollie Davies"
+      "Vintage / Rear Motor": "Chris Law"
     },
     "fastest_lap": {
       "time": 11.13,
@@ -513,11 +513,11 @@
     "total_laps": 5650,
     "races_count": 334,
     "winners": {
-      "Stadium Trucks": {
-        "driver": "Nathan Jarvis",
-        "laps": 17,
-        "seconds": 300.36,
-        "result": "17 / 300.36"
+      "2WD Buggy": {
+        "driver": "Liam Galvin",
+        "laps": 21,
+        "seconds": 305.17,
+        "result": "21 / 305.17"
       },
       "4WD Buggy": {
         "driver": "Liam Galvin",
@@ -525,24 +525,24 @@
         "seconds": 306.39,
         "result": "21 / 306.39"
       },
+      "Stadium Trucks": {
+        "driver": "Nathan Jarvis",
+        "laps": 17,
+        "seconds": 300.36,
+        "result": "17 / 300.36"
+      },
       "Vintage / Rear Motor": {
         "driver": "Jordan Newbery",
         "laps": 20,
         "seconds": 315.48,
         "result": "20 / 315.48"
-      },
-      "2WD Buggy": {
-        "driver": "Liam Galvin",
-        "laps": 21,
-        "seconds": 305.17,
-        "result": "21 / 305.17"
       }
     },
     "tqs": {
-      "Stadium Trucks": "Jake Coombs",
+      "2WD Buggy": "Liam Galvin",
       "4WD Buggy": "Liam Galvin",
-      "Vintage / Rear Motor": "Jordan Newbery",
-      "2WD Buggy": "Liam Galvin"
+      "Stadium Trucks": "Jake Coombs",
+      "Vintage / Rear Motor": "Jordan Newbery"
     },
     "fastest_lap": {
       "time": 13.34,
@@ -559,6 +559,12 @@
     "total_laps": 5720,
     "races_count": 345,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Josh Graham",
+        "laps": 21,
+        "seconds": 307.95,
+        "result": "21 / 307.95"
+      },
       "4WD Buggy": {
         "driver": "Liam Galvin",
         "laps": 20,
@@ -576,19 +582,13 @@
         "laps": 19,
         "seconds": 300.97,
         "result": "19 / 300.97"
-      },
-      "2WD Buggy": {
-        "driver": "Josh Graham",
-        "laps": 21,
-        "seconds": 307.95,
-        "result": "21 / 307.95"
       }
     },
     "tqs": {
+      "2WD Buggy": "Josh Graham",
       "4WD Buggy": "Liam Galvin",
       "Stadium Trucks": "Nathan Jarvis",
-      "Vintage / Rear Motor": "Jordan Newbery",
-      "2WD Buggy": "Josh Graham"
+      "Vintage / Rear Motor": "Jordan Newbery"
     },
     "fastest_lap": {
       "time": 13.96,
@@ -605,11 +605,11 @@
     "total_laps": 4994,
     "races_count": 275,
     "winners": {
-      "Stadium Trucks": {
-        "driver": "Gavin Knight",
-        "laps": 21,
-        "seconds": 312.2,
-        "result": "21 / 312.20"
+      "2WD Buggy": {
+        "driver": "Martin Owen",
+        "laps": 23,
+        "seconds": 304.33,
+        "result": "23 / 304.33"
       },
       "4WD Buggy": {
         "driver": "Keith Halsey",
@@ -617,24 +617,24 @@
         "seconds": 312.18,
         "result": "22 / 312.18"
       },
+      "Stadium Trucks": {
+        "driver": "Gavin Knight",
+        "laps": 21,
+        "seconds": 312.2,
+        "result": "21 / 312.20"
+      },
       "Vintage / Rear Motor": {
         "driver": "Dan Harding",
         "laps": 21,
         "seconds": 304.84,
         "result": "21 / 304.84"
-      },
-      "2WD Buggy": {
-        "driver": "Martin Owen",
-        "laps": 23,
-        "seconds": 304.33,
-        "result": "23 / 304.33"
       }
     },
     "tqs": {
-      "Stadium Trucks": "Gavin Knight",
+      "2WD Buggy": "Martin Owen",
       "4WD Buggy": "Keith Halsey",
-      "Vintage / Rear Motor": "Dan Harding",
-      "2WD Buggy": "Martin Owen"
+      "Stadium Trucks": "Gavin Knight",
+      "Vintage / Rear Motor": "Dan Harding"
     },
     "fastest_lap": {
       "time": 12.34,
@@ -651,11 +651,11 @@
     "total_laps": 6144,
     "races_count": 325,
     "winners": {
-      "Vintage / Rear Motor": {
-        "driver": "Dan Harding",
-        "laps": 21,
-        "seconds": 300.96,
-        "result": "21 / 300.96"
+      "2WD Buggy": {
+        "driver": "Liam Galvin",
+        "laps": 24,
+        "seconds": 308.87,
+        "result": "24 / 308.87"
       },
       "4WD Buggy": {
         "driver": "Keith Halsey",
@@ -669,18 +669,18 @@
         "seconds": 310.48,
         "result": "19 / 310.48"
       },
-      "2WD Buggy": {
-        "driver": "Liam Galvin",
-        "laps": 24,
-        "seconds": 308.87,
-        "result": "24 / 308.87"
+      "Vintage / Rear Motor": {
+        "driver": "Dan Harding",
+        "laps": 21,
+        "seconds": 300.96,
+        "result": "21 / 300.96"
       }
     },
     "tqs": {
-      "Vintage / Rear Motor": "Dan Harding",
+      "2WD Buggy": "Liam Galvin",
       "4WD Buggy": "Keith Halsey",
       "Stadium Trucks": "Jake Coombs",
-      "2WD Buggy": "Liam Galvin"
+      "Vintage / Rear Motor": "Dan Harding"
     },
     "fastest_lap": {
       "time": 11.18,
@@ -697,17 +697,11 @@
     "total_laps": 4582,
     "races_count": 275,
     "winners": {
-      "Vintage / Rear Motor": {
-        "driver": "Gavin Knight",
-        "laps": 17,
-        "seconds": 305.81,
-        "result": "17 / 305.81"
-      },
-      "Stadium Trucks": {
-        "driver": "Keith Halsey",
-        "laps": 19,
-        "seconds": 310.25,
-        "result": "19 / 310.25"
+      "2WD Buggy": {
+        "driver": "Steve Ashton",
+        "laps": 21,
+        "seconds": 308.31,
+        "result": "21 / 308.31"
       },
       "4WD Buggy": {
         "driver": "Jamie Freeman",
@@ -715,18 +709,24 @@
         "seconds": 302.83,
         "result": "19 / 302.83"
       },
-      "2WD Buggy": {
-        "driver": "Steve Ashton",
-        "laps": 21,
-        "seconds": 308.31,
-        "result": "21 / 308.31"
+      "Stadium Trucks": {
+        "driver": "Keith Halsey",
+        "laps": 19,
+        "seconds": 310.25,
+        "result": "19 / 310.25"
+      },
+      "Vintage / Rear Motor": {
+        "driver": "Gavin Knight",
+        "laps": 17,
+        "seconds": 305.81,
+        "result": "17 / 305.81"
       }
     },
     "tqs": {
-      "Vintage / Rear Motor": "Gavin Knight",
-      "Stadium Trucks": "Keith Halsey",
+      "2WD Buggy": "Maxim Cook",
       "4WD Buggy": "Jamie Freeman",
-      "2WD Buggy": "Maxim Cook"
+      "Stadium Trucks": "Keith Halsey",
+      "Vintage / Rear Motor": "Gavin Knight"
     },
     "fastest_lap": {
       "time": 13.84,
@@ -743,17 +743,17 @@
     "total_laps": 4280,
     "races_count": 265,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Callum Mitchell",
+        "laps": 20,
+        "seconds": 312.6,
+        "result": "20 / 312.60"
+      },
       "4WD Buggy": {
         "driver": "Jamie Freeman",
         "laps": 19,
         "seconds": 315.65,
         "result": "19 / 315.65"
-      },
-      "Vintage / Rear Motor": {
-        "driver": "Stuart Ball",
-        "laps": 17,
-        "seconds": 305.07,
-        "result": "17 / 305.07"
       },
       "Stadium Trucks": {
         "driver": "Keith Halsey",
@@ -761,18 +761,18 @@
         "seconds": 306.79,
         "result": "17 / 306.79"
       },
-      "2WD Buggy": {
-        "driver": "Callum Mitchell",
-        "laps": 20,
-        "seconds": 312.6,
-        "result": "20 / 312.60"
+      "Vintage / Rear Motor": {
+        "driver": "Stuart Ball",
+        "laps": 17,
+        "seconds": 305.07,
+        "result": "17 / 305.07"
       }
     },
     "tqs": {
+      "2WD Buggy": "Callum Mitchell",
       "4WD Buggy": "Jamie Freeman",
-      "Vintage / Rear Motor": "Gavin Knight",
       "Stadium Trucks": "Keith Halsey",
-      "2WD Buggy": "Callum Mitchell"
+      "Vintage / Rear Motor": "Gavin Knight"
     },
     "fastest_lap": {
       "time": 14.6,
@@ -789,17 +789,17 @@
     "total_laps": 5590,
     "races_count": 340,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Josh Graham",
+        "laps": 21,
+        "seconds": 311.57,
+        "result": "21 / 311.57"
+      },
       "4WD Buggy": {
         "driver": "Martin Williams",
         "laps": 18,
         "seconds": 306.16,
         "result": "18 / 306.16"
-      },
-      "Vintage / Rear Motor": {
-        "driver": "Dan Harding",
-        "laps": 18,
-        "seconds": 304.03,
-        "result": "18 / 304.03"
       },
       "Stadium Trucks": {
         "driver": "Keith Halsey",
@@ -807,18 +807,18 @@
         "seconds": 321.06,
         "result": "19 / 321.06"
       },
-      "2WD Buggy": {
-        "driver": "Josh Graham",
-        "laps": 21,
-        "seconds": 311.57,
-        "result": "21 / 311.57"
+      "Vintage / Rear Motor": {
+        "driver": "Dan Harding",
+        "laps": 18,
+        "seconds": 304.03,
+        "result": "18 / 304.03"
       }
     },
     "tqs": {
+      "2WD Buggy": "Callum Mitchell",
       "4WD Buggy": "Martin Williams",
-      "Vintage / Rear Motor": "Bryan Burrows",
       "Stadium Trucks": "Keith Halsey",
-      "2WD Buggy": "Callum Mitchell"
+      "Vintage / Rear Motor": "Bryan Burrows"
     },
     "fastest_lap": {
       "time": 13.86,
@@ -835,6 +835,12 @@
     "total_laps": 4357,
     "races_count": 245,
     "winners": {
+      "2WD Buggy": {
+        "driver": "Josh Graham",
+        "laps": 23,
+        "seconds": 305.4,
+        "result": "23 / 305.40"
+      },
       "Stadium Trucks": {
         "driver": "Keith Halsey",
         "laps": 21,
@@ -846,18 +852,12 @@
         "laps": 20,
         "seconds": 301.42,
         "result": "20 / 301.42"
-      },
-      "2WD Buggy": {
-        "driver": "Josh Graham",
-        "laps": 23,
-        "seconds": 305.4,
-        "result": "23 / 305.40"
       }
     },
     "tqs": {
+      "2WD Buggy": "Josh Graham",
       "Stadium Trucks": "Keith Halsey",
-      "Vintage / Rear Motor": "Dan Harding",
-      "2WD Buggy": "Josh Graham"
+      "Vintage / Rear Motor": "Dan Harding"
     },
     "fastest_lap": {
       "time": 12.77,

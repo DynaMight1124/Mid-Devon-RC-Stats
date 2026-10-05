@@ -14,21 +14,10 @@
     "a_final_podium_rate": 9.1,
     "a_final_avg_pos": 5.4,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 11,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 11
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 13,
-        "attendance_pct": 68.4,
-        "a_final_appearances": 11,
-        "a_final_wins": 1,
-        "a_final_podiums": 1,
-        "a_final_rate": 84.6,
-        "a_final_avg_pos": 5.4,
-        "total_laps": 1103,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 18,
         "attendance_pct": 94.7,
@@ -38,6 +27,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 1597,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 13,
+        "attendance_pct": 68.4,
+        "a_final_appearances": 11,
+        "a_final_wins": 1,
+        "a_final_podiums": 1,
+        "a_final_rate": 84.6,
+        "a_final_avg_pos": 5.4,
+        "total_laps": 1103,
         "tqs": 0
       }
     },

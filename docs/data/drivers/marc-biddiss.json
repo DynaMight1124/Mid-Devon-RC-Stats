@@ -14,34 +14,12 @@
     "a_final_podium_rate": 6.7,
     "a_final_avg_pos": 5.7,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "4WD Buggy": 4,
-      "Vintage / Rear Motor": 6,
       "Stadium Trucks": 5,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 6
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 12,
-        "attendance_pct": 63.2,
-        "a_final_appearances": 6,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 50.0,
-        "a_final_avg_pos": 6.7,
-        "total_laps": 819,
-        "tqs": 0
-      },
-      "Stadium Trucks": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
-        "a_final_appearances": 5,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 45.5,
-        "a_final_avg_pos": 5.8,
-        "total_laps": 851,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 3,
         "attendance_pct": 15.8,
@@ -62,6 +40,28 @@
         "a_final_rate": 100.0,
         "a_final_avg_pos": 4.0,
         "total_laps": 310,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 11,
+        "attendance_pct": 57.9,
+        "a_final_appearances": 5,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 45.5,
+        "a_final_avg_pos": 5.8,
+        "total_laps": 851,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 12,
+        "attendance_pct": 63.2,
+        "a_final_appearances": 6,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 6.7,
+        "total_laps": 819,
         "tqs": 0
       }
     },
@@ -92,52 +92,38 @@
   ],
   "personal_bests": {
     "best_laps_per_class": {
-      "4WD Buggy": 13.67,
-      "Vintage / Rear Motor": 15.06,
       "2WD Buggy": 14.99,
-      "Stadium Trucks": 14.94
+      "4WD Buggy": 13.67,
+      "Stadium Trucks": 14.94,
+      "Vintage / Rear Motor": 15.06
     },
     "best_runs_per_class": {
-      "4WD Buggy": {
-        "laps": 18,
-        "seconds": 311.01,
-        "result_str": "18 / 311.01",
-        "meeting_date": "07-Dec-2025"
-      },
-      "Vintage / Rear Motor": {
-        "laps": 18,
-        "seconds": 306.35,
-        "result_str": "18 / 306.35",
-        "meeting_date": "02-Feb-2025"
-      },
       "2WD Buggy": {
         "laps": 16,
         "seconds": 304.58,
         "result_str": "16 / 304.58",
         "meeting_date": "04-Feb-2024"
       },
+      "4WD Buggy": {
+        "laps": 18,
+        "seconds": 311.01,
+        "result_str": "18 / 311.01",
+        "meeting_date": "07-Dec-2025"
+      },
       "Stadium Trucks": {
         "laps": 18,
         "seconds": 310.58,
         "result_str": "18 / 310.58",
         "meeting_date": "02-Feb-2025"
+      },
+      "Vintage / Rear Motor": {
+        "laps": 18,
+        "seconds": 306.35,
+        "result_str": "18 / 306.35",
+        "meeting_date": "02-Feb-2025"
       }
     },
     "highest_finishes_per_class": {
-      "4WD Buggy": {
-        "final": "A Final",
-        "position": 3,
-        "rank": 3,
-        "meeting_date": "01-Mar-2026",
-        "meeting_title": "25/26 Winter Series Round 5"
-      },
-      "Vintage / Rear Motor": {
-        "final": "A Final",
-        "position": 5,
-        "rank": 5,
-        "meeting_date": "03-Dec-2023",
-        "meeting_title": "23/24 Winter Series Round 3"
-      },
       "2WD Buggy": {
         "final": "E Final",
         "position": 3,
@@ -145,25 +131,39 @@
         "meeting_date": "03-Mar-2024",
         "meeting_title": "23/24 Winter Series Round 6"
       },
+      "4WD Buggy": {
+        "final": "A Final",
+        "position": 3,
+        "rank": 3,
+        "meeting_date": "01-Mar-2026",
+        "meeting_title": "25/26 Winter Series Round 5"
+      },
       "Stadium Trucks": {
         "final": "A Final",
         "position": 5,
         "rank": 5,
         "meeting_date": "13-Oct-2024",
         "meeting_title": "24/25 Winter Series Round 1"
+      },
+      "Vintage / Rear Motor": {
+        "final": "A Final",
+        "position": 5,
+        "rank": 5,
+        "meeting_date": "03-Dec-2023",
+        "meeting_title": "23/24 Winter Series Round 3"
       }
     },
     "highest_quals_per_class": {
-      "4WD Buggy": 3,
-      "Vintage / Rear Motor": 5,
       "2WD Buggy": 33,
-      "Stadium Trucks": 5
+      "4WD Buggy": 3,
+      "Stadium Trucks": 5,
+      "Vintage / Rear Motor": 5
     },
     "best10_per_class": {
-      "4WD Buggy": 13.85,
-      "Vintage / Rear Motor": 16.21,
       "2WD Buggy": 17.69,
-      "Stadium Trucks": 15.98
+      "4WD Buggy": 13.85,
+      "Stadium Trucks": 15.98,
+      "Vintage / Rear Motor": 16.21
     }
   },
   "timeline": [

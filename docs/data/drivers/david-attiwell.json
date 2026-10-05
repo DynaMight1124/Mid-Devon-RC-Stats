@@ -14,21 +14,10 @@
     "a_final_podium_rate": 80.0,
     "a_final_avg_pos": 2.2,
     "a_finals_by_class": {
-      "Stadium Trucks": 5,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 5
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 6,
-        "attendance_pct": 31.6,
-        "a_final_appearances": 5,
-        "a_final_wins": 3,
-        "a_final_podiums": 4,
-        "a_final_rate": 83.3,
-        "a_final_avg_pos": 2.2,
-        "total_laps": 539,
-        "tqs": 2
-      },
       "2WD Buggy": {
         "meetings_count": 7,
         "attendance_pct": 36.8,
@@ -39,6 +28,17 @@
         "a_final_avg_pos": null,
         "total_laps": 681,
         "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 6,
+        "attendance_pct": 31.6,
+        "a_final_appearances": 5,
+        "a_final_wins": 3,
+        "a_final_podiums": 4,
+        "a_final_rate": 83.3,
+        "a_final_avg_pos": 2.2,
+        "total_laps": 539,
+        "tqs": 2
       }
     },
     "tqs": 2,

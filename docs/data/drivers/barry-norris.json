@@ -14,21 +14,10 @@
     "a_final_podium_rate": 7.1,
     "a_final_avg_pos": 5.6,
     "a_finals_by_class": {
-      "Stadium Trucks": 14,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 14
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 14,
-        "attendance_pct": 73.7,
-        "a_final_appearances": 14,
-        "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.6,
-        "total_laps": 1140,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 2,
         "attendance_pct": 10.5,
@@ -38,6 +27,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 174,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 14,
+        "attendance_pct": 73.7,
+        "a_final_appearances": 14,
+        "a_final_wins": 0,
+        "a_final_podiums": 1,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 5.6,
+        "total_laps": 1140,
         "tqs": 0
       }
     },
@@ -66,46 +66,46 @@
   ],
   "personal_bests": {
     "best_laps_per_class": {
-      "Stadium Trucks": 13.72,
-      "2WD Buggy": 14.39
+      "2WD Buggy": 14.39,
+      "Stadium Trucks": 13.72
     },
     "best_runs_per_class": {
-      "Stadium Trucks": {
-        "laps": 20,
-        "seconds": 313.42,
-        "result_str": "20 / 313.42",
-        "meeting_date": "02-Feb-2025"
-      },
       "2WD Buggy": {
         "laps": 19,
         "seconds": 300.25,
         "result_str": "19 / 300.25",
         "meeting_date": "01-Dec-2024"
+      },
+      "Stadium Trucks": {
+        "laps": 20,
+        "seconds": 313.42,
+        "result_str": "20 / 313.42",
+        "meeting_date": "02-Feb-2025"
       }
     },
     "highest_finishes_per_class": {
-      "Stadium Trucks": {
-        "final": "A Final",
-        "position": 3,
-        "rank": 3,
-        "meeting_date": "13-Oct-2024",
-        "meeting_title": "24/25 Winter Series Round 1"
-      },
       "2WD Buggy": {
         "final": "D Final",
         "position": 8,
         "rank": 38,
         "meeting_date": "03-Mar-2024",
         "meeting_title": "23/24 Winter Series Round 6"
+      },
+      "Stadium Trucks": {
+        "final": "A Final",
+        "position": 3,
+        "rank": 3,
+        "meeting_date": "13-Oct-2024",
+        "meeting_title": "24/25 Winter Series Round 1"
       }
     },
     "highest_quals_per_class": {
-      "Stadium Trucks": 3,
-      "2WD Buggy": 32
+      "2WD Buggy": 32,
+      "Stadium Trucks": 3
     },
     "best10_per_class": {
-      "Stadium Trucks": 14.13,
-      "2WD Buggy": 14.82
+      "2WD Buggy": 14.82,
+      "Stadium Trucks": 14.13
     }
   },
   "timeline": [

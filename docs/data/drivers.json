@@ -12,12 +12,23 @@
     "a_final_podium_rate": 76.9,
     "a_final_avg_pos": 2.6,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 9,
       "2WD Buggy": 13,
       "4WD Buggy": 3,
-      "Stadium Trucks": 1
+      "Stadium Trucks": 1,
+      "Vintage / Rear Motor": 9
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 13,
+        "attendance_pct": 68.4,
+        "a_final_appearances": 13,
+        "a_final_wins": 2,
+        "a_final_podiums": 8,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 3.8,
+        "total_laps": 1338,
+        "tqs": 2
+      },
       "4WD Buggy": {
         "meetings_count": 3,
         "attendance_pct": 15.8,
@@ -28,17 +39,6 @@
         "a_final_avg_pos": 1.0,
         "total_laps": 322,
         "tqs": 3
-      },
-      "Vintage / Rear Motor": {
-        "meetings_count": 9,
-        "attendance_pct": 47.4,
-        "a_final_appearances": 9,
-        "a_final_wins": 7,
-        "a_final_podiums": 8,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 1.7,
-        "total_laps": 893,
-        "tqs": 7
       },
       "Stadium Trucks": {
         "meetings_count": 1,
@@ -51,16 +51,16 @@
         "total_laps": 85,
         "tqs": 0
       },
-      "2WD Buggy": {
-        "meetings_count": 13,
-        "attendance_pct": 68.4,
-        "a_final_appearances": 13,
-        "a_final_wins": 2,
+      "Vintage / Rear Motor": {
+        "meetings_count": 9,
+        "attendance_pct": 47.4,
+        "a_final_appearances": 9,
+        "a_final_wins": 7,
         "a_final_podiums": 8,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.8,
-        "total_laps": 1338,
-        "tqs": 2
+        "a_final_avg_pos": 1.7,
+        "total_laps": 893,
+        "tqs": 7
       }
     },
     "tqs": 12,
@@ -87,12 +87,23 @@
     "a_final_podium_rate": 56.7,
     "a_final_avg_pos": 3.5,
     "a_finals_by_class": {
-      "Stadium Trucks": 5,
       "2WD Buggy": 17,
       "4WD Buggy": 7,
+      "Stadium Trucks": 5,
       "Vintage / Rear Motor": 1
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 18,
+        "attendance_pct": 94.7,
+        "a_final_appearances": 17,
+        "a_final_wins": 1,
+        "a_final_podiums": 5,
+        "a_final_rate": 94.4,
+        "a_final_avg_pos": 5.1,
+        "total_laps": 1843,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 7,
         "attendance_pct": 36.8,
@@ -103,17 +114,6 @@
         "a_final_avg_pos": 1.6,
         "total_laps": 560,
         "tqs": 4
-      },
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 1,
-        "a_final_wins": 1,
-        "a_final_podiums": 1,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 1.0,
-        "total_laps": 89,
-        "tqs": 0
       },
       "Stadium Trucks": {
         "meetings_count": 6,
@@ -126,15 +126,15 @@
         "total_laps": 543,
         "tqs": 6
       },
-      "2WD Buggy": {
-        "meetings_count": 18,
-        "attendance_pct": 94.7,
-        "a_final_appearances": 17,
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 1,
         "a_final_wins": 1,
-        "a_final_podiums": 5,
-        "a_final_rate": 94.4,
-        "a_final_avg_pos": 5.1,
-        "total_laps": 1843,
+        "a_final_podiums": 1,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 1.0,
+        "total_laps": 89,
         "tqs": 0
       }
     },
@@ -162,21 +162,10 @@
     "a_final_podium_rate": 71.4,
     "a_final_avg_pos": 3.0,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 8,
-      "2WD Buggy": 6
+      "2WD Buggy": 6,
+      "Vintage / Rear Motor": 8
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 8,
-        "attendance_pct": 42.1,
-        "a_final_appearances": 8,
-        "a_final_wins": 5,
-        "a_final_podiums": 7,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 2.1,
-        "total_laps": 747,
-        "tqs": 3
-      },
       "2WD Buggy": {
         "meetings_count": 6,
         "attendance_pct": 31.6,
@@ -187,6 +176,17 @@
         "a_final_avg_pos": 4.2,
         "total_laps": 643,
         "tqs": 1
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 8,
+        "attendance_pct": 42.1,
+        "a_final_appearances": 8,
+        "a_final_wins": 5,
+        "a_final_podiums": 7,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 2.1,
+        "total_laps": 747,
+        "tqs": 3
       }
     },
     "tqs": 4,
@@ -287,17 +287,6 @@
       "4WD Buggy": 3
     },
     "by_class": {
-      "4WD Buggy": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
-        "a_final_appearances": 3,
-        "a_final_wins": 2,
-        "a_final_podiums": 3,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 1.3,
-        "total_laps": 310,
-        "tqs": 2
-      },
       "2WD Buggy": {
         "meetings_count": 8,
         "attendance_pct": 42.1,
@@ -307,6 +296,17 @@
         "a_final_rate": 87.5,
         "a_final_avg_pos": 3.9,
         "total_laps": 739,
+        "tqs": 2
+      },
+      "4WD Buggy": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 3,
+        "a_final_wins": 2,
+        "a_final_podiums": 3,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 1.3,
+        "total_laps": 310,
         "tqs": 2
       }
     },
@@ -332,21 +332,10 @@
     "a_final_podium_rate": 58.8,
     "a_final_avg_pos": 3.2,
     "a_finals_by_class": {
-      "Stadium Trucks": 17,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 17
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 17,
-        "attendance_pct": 89.5,
-        "a_final_appearances": 17,
-        "a_final_wins": 3,
-        "a_final_podiums": 10,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.2,
-        "total_laps": 1529,
-        "tqs": 2
-      },
       "2WD Buggy": {
         "meetings_count": 6,
         "attendance_pct": 31.6,
@@ -357,6 +346,17 @@
         "a_final_avg_pos": null,
         "total_laps": 556,
         "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 17,
+        "attendance_pct": 89.5,
+        "a_final_appearances": 17,
+        "a_final_wins": 3,
+        "a_final_podiums": 10,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 3.2,
+        "total_laps": 1529,
+        "tqs": 2
       }
     },
     "tqs": 2,
@@ -381,21 +381,10 @@
     "a_final_podium_rate": 66.7,
     "a_final_avg_pos": 3.1,
     "a_finals_by_class": {
-      "Stadium Trucks": 15,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 15
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 16,
-        "attendance_pct": 84.2,
-        "a_final_appearances": 15,
-        "a_final_wins": 3,
-        "a_final_podiums": 10,
-        "a_final_rate": 93.8,
-        "a_final_avg_pos": 3.1,
-        "total_laps": 1386,
-        "tqs": 3
-      },
       "2WD Buggy": {
         "meetings_count": 9,
         "attendance_pct": 47.4,
@@ -406,6 +395,17 @@
         "a_final_avg_pos": null,
         "total_laps": 785,
         "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 16,
+        "attendance_pct": 84.2,
+        "a_final_appearances": 15,
+        "a_final_wins": 3,
+        "a_final_podiums": 10,
+        "a_final_rate": 93.8,
+        "a_final_avg_pos": 3.1,
+        "total_laps": 1386,
+        "tqs": 3
       }
     },
     "tqs": 3,
@@ -430,21 +430,10 @@
     "a_final_podium_rate": 80.0,
     "a_final_avg_pos": 2.2,
     "a_finals_by_class": {
-      "Stadium Trucks": 5,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 5
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 6,
-        "attendance_pct": 31.6,
-        "a_final_appearances": 5,
-        "a_final_wins": 3,
-        "a_final_podiums": 4,
-        "a_final_rate": 83.3,
-        "a_final_avg_pos": 2.2,
-        "total_laps": 539,
-        "tqs": 2
-      },
       "2WD Buggy": {
         "meetings_count": 7,
         "attendance_pct": 36.8,
@@ -455,6 +444,17 @@
         "a_final_avg_pos": null,
         "total_laps": 681,
         "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 6,
+        "attendance_pct": 31.6,
+        "a_final_appearances": 5,
+        "a_final_wins": 3,
+        "a_final_podiums": 4,
+        "a_final_rate": 83.3,
+        "a_final_avg_pos": 2.2,
+        "total_laps": 539,
+        "tqs": 2
       }
     },
     "tqs": 2,
@@ -515,12 +515,23 @@
     "a_final_podium_rate": 84.6,
     "a_final_avg_pos": 2.2,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 10,
-      "Stadium Trucks": 1,
       "2WD Buggy": 1,
-      "4WD Buggy": 1
+      "4WD Buggy": 1,
+      "Stadium Trucks": 1,
+      "Vintage / Rear Motor": 10
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 33.3,
+        "a_final_avg_pos": 4.0,
+        "total_laps": 311,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
@@ -531,17 +542,6 @@
         "a_final_avg_pos": 2.0,
         "total_laps": 96,
         "tqs": 0
-      },
-      "Vintage / Rear Motor": {
-        "meetings_count": 10,
-        "attendance_pct": 52.6,
-        "a_final_appearances": 10,
-        "a_final_wins": 1,
-        "a_final_podiums": 9,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 2.2,
-        "total_laps": 957,
-        "tqs": 2
       },
       "Stadium Trucks": {
         "meetings_count": 1,
@@ -554,16 +554,16 @@
         "total_laps": 61,
         "tqs": 1
       },
-      "2WD Buggy": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 33.3,
-        "a_final_avg_pos": 4.0,
-        "total_laps": 311,
-        "tqs": 0
+      "Vintage / Rear Motor": {
+        "meetings_count": 10,
+        "attendance_pct": 52.6,
+        "a_final_appearances": 10,
+        "a_final_wins": 1,
+        "a_final_podiums": 9,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 2.2,
+        "total_laps": 957,
+        "tqs": 2
       }
     },
     "tqs": 3,
@@ -590,11 +590,22 @@
     "a_final_podium_rate": 58.3,
     "a_final_avg_pos": 3.9,
     "a_finals_by_class": {
-      "Stadium Trucks": 6,
       "2WD Buggy": 3,
-      "4WD Buggy": 3
+      "4WD Buggy": 3,
+      "Stadium Trucks": 6
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 14,
+        "attendance_pct": 73.7,
+        "a_final_appearances": 3,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 21.4,
+        "a_final_avg_pos": 7.7,
+        "total_laps": 1339,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 3,
         "attendance_pct": 15.8,
@@ -615,17 +626,6 @@
         "a_final_rate": 100.0,
         "a_final_avg_pos": 2.8,
         "total_laps": 508,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 14,
-        "attendance_pct": 73.7,
-        "a_final_appearances": 3,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 21.4,
-        "a_final_avg_pos": 7.7,
-        "total_laps": 1339,
         "tqs": 0
       }
     },
@@ -652,12 +652,23 @@
     "a_final_podium_rate": 63.6,
     "a_final_avg_pos": 3.3,
     "a_finals_by_class": {
+      "2WD Buggy": 2,
       "4WD Buggy": 6,
       "Stadium Trucks": 1,
-      "2WD Buggy": 2,
       "Vintage / Rear Motor": 2
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 13,
+        "attendance_pct": 68.4,
+        "a_final_appearances": 2,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 15.4,
+        "a_final_avg_pos": 5.0,
+        "total_laps": 1233,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 6,
         "attendance_pct": 31.6,
@@ -667,17 +678,6 @@
         "a_final_rate": 100.0,
         "a_final_avg_pos": 3.2,
         "total_laps": 577,
-        "tqs": 0
-      },
-      "Vintage / Rear Motor": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 2,
-        "a_final_wins": 0,
-        "a_final_podiums": 2,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.0,
-        "total_laps": 191,
         "tqs": 0
       },
       "Stadium Trucks": {
@@ -691,15 +691,15 @@
         "total_laps": 121,
         "tqs": 1
       },
-      "2WD Buggy": {
-        "meetings_count": 13,
-        "attendance_pct": 68.4,
+      "Vintage / Rear Motor": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
         "a_final_appearances": 2,
         "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 15.4,
-        "a_final_avg_pos": 5.0,
-        "total_laps": 1233,
+        "a_final_podiums": 2,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 3.0,
+        "total_laps": 191,
         "tqs": 0
       }
     },
@@ -727,22 +727,11 @@
     "a_final_podium_rate": 100.0,
     "a_final_avg_pos": 2.0,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "4WD Buggy": 6,
-      "Vintage / Rear Motor": 1,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 1
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 2.0,
-        "total_laps": 91,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 3,
         "attendance_pct": 15.8,
@@ -764,6 +753,17 @@
         "a_final_avg_pos": 2.0,
         "total_laps": 645,
         "tqs": 3
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 1,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 2.0,
+        "total_laps": 91,
+        "tqs": 0
       }
     },
     "tqs": 3,
@@ -825,11 +825,22 @@
     "a_final_podium_rate": 50.0,
     "a_final_avg_pos": 3.6,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "4WD Buggy": 9,
-      "Stadium Trucks": 1,
-      "2WD Buggy": 0
+      "Stadium Trucks": 1
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 11,
+        "attendance_pct": 57.9,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 1038,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 10,
         "attendance_pct": 52.6,
@@ -850,17 +861,6 @@
         "a_final_rate": 50.0,
         "a_final_avg_pos": 6.0,
         "total_laps": 142,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 1038,
         "tqs": 0
       }
     },
@@ -923,11 +923,22 @@
     "a_final_podium_rate": 100.0,
     "a_final_avg_pos": 2.2,
     "a_finals_by_class": {
-      "Stadium Trucks": 3,
+      "2WD Buggy": 0,
       "4WD Buggy": 1,
-      "2WD Buggy": 0
+      "Stadium Trucks": 3
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 14,
+        "attendance_pct": 73.7,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 1194,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
@@ -948,17 +959,6 @@
         "a_final_rate": 100.0,
         "a_final_avg_pos": 2.0,
         "total_laps": 297,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 14,
-        "attendance_pct": 73.7,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 1194,
         "tqs": 0
       }
     },
@@ -985,21 +985,10 @@
     "a_final_podium_rate": 27.3,
     "a_final_avg_pos": 4.4,
     "a_finals_by_class": {
-      "4WD Buggy": 10,
-      "2WD Buggy": 1
+      "2WD Buggy": 1,
+      "4WD Buggy": 10
     },
     "by_class": {
-      "4WD Buggy": {
-        "meetings_count": 10,
-        "attendance_pct": 52.6,
-        "a_final_appearances": 10,
-        "a_final_wins": 1,
-        "a_final_podiums": 3,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 4.1,
-        "total_laps": 939,
-        "tqs": 1
-      },
       "2WD Buggy": {
         "meetings_count": 11,
         "attendance_pct": 57.9,
@@ -1010,6 +999,17 @@
         "a_final_avg_pos": 7.0,
         "total_laps": 1054,
         "tqs": 0
+      },
+      "4WD Buggy": {
+        "meetings_count": 10,
+        "attendance_pct": 52.6,
+        "a_final_appearances": 10,
+        "a_final_wins": 1,
+        "a_final_podiums": 3,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 4.1,
+        "total_laps": 939,
+        "tqs": 1
       }
     },
     "tqs": 1,
@@ -1070,21 +1070,10 @@
     "a_final_podium_rate": 75.0,
     "a_final_avg_pos": 2.8,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 2,
-      "2WD Buggy": 2
+      "2WD Buggy": 2,
+      "Vintage / Rear Motor": 2
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 2,
-        "a_final_wins": 1,
-        "a_final_podiums": 2,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 2.0,
-        "total_laps": 182,
-        "tqs": 1
-      },
       "2WD Buggy": {
         "meetings_count": 7,
         "attendance_pct": 36.8,
@@ -1095,6 +1084,17 @@
         "a_final_avg_pos": 3.5,
         "total_laps": 666,
         "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 2,
+        "a_final_wins": 1,
+        "a_final_podiums": 2,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 2.0,
+        "total_laps": 182,
+        "tqs": 1
       }
     },
     "tqs": 1,
@@ -1123,17 +1123,6 @@
       "Vintage / Rear Motor": 1
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 1,
-        "a_final_wins": 1,
-        "a_final_podiums": 1,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 1.0,
-        "total_laps": 89,
-        "tqs": 1
-      },
       "2WD Buggy": {
         "meetings_count": 3,
         "attendance_pct": 15.8,
@@ -1144,6 +1133,17 @@
         "a_final_avg_pos": 3.7,
         "total_laps": 313,
         "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 1,
+        "a_final_wins": 1,
+        "a_final_podiums": 1,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 1.0,
+        "total_laps": 89,
+        "tqs": 1
       }
     },
     "tqs": 1,
@@ -1168,21 +1168,10 @@
     "a_final_podium_rate": 16.7,
     "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 3,
-      "2WD Buggy": 9
+      "2WD Buggy": 9,
+      "Vintage / Rear Motor": 3
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 3,
-        "a_final_wins": 1,
-        "a_final_podiums": 1,
-        "a_final_rate": 75.0,
-        "a_final_avg_pos": 4.7,
-        "total_laps": 341,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 19,
         "attendance_pct": 100.0,
@@ -1192,6 +1181,17 @@
         "a_final_rate": 47.4,
         "a_final_avg_pos": 5.4,
         "total_laps": 1897,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 3,
+        "a_final_wins": 1,
+        "a_final_podiums": 1,
+        "a_final_rate": 75.0,
+        "a_final_avg_pos": 4.7,
+        "total_laps": 341,
         "tqs": 0
       }
     },
@@ -1253,21 +1253,10 @@
     "a_final_podium_rate": 9.1,
     "a_final_avg_pos": 5.4,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 11,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 11
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 13,
-        "attendance_pct": 68.4,
-        "a_final_appearances": 11,
-        "a_final_wins": 1,
-        "a_final_podiums": 1,
-        "a_final_rate": 84.6,
-        "a_final_avg_pos": 5.4,
-        "total_laps": 1103,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 18,
         "attendance_pct": 94.7,
@@ -1277,6 +1266,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 1597,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 13,
+        "attendance_pct": 68.4,
+        "a_final_appearances": 11,
+        "a_final_wins": 1,
+        "a_final_podiums": 1,
+        "a_final_rate": 84.6,
+        "a_final_avg_pos": 5.4,
+        "total_laps": 1103,
         "tqs": 0
       }
     },
@@ -1306,17 +1306,6 @@
       "Stadium Trucks": 1
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 1,
-        "a_final_wins": 1,
-        "a_final_podiums": 1,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 1.0,
-        "total_laps": 91,
-        "tqs": 1
-      },
       "2WD Buggy": {
         "meetings_count": 14,
         "attendance_pct": 73.7,
@@ -1327,6 +1316,17 @@
         "a_final_avg_pos": 6.0,
         "total_laps": 1363,
         "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 1,
+        "a_final_wins": 1,
+        "a_final_podiums": 1,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 1.0,
+        "total_laps": 91,
+        "tqs": 1
       }
     },
     "tqs": 1,
@@ -1391,17 +1391,6 @@
       "Vintage / Rear Motor": 7
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
-        "a_final_appearances": 7,
-        "a_final_wins": 0,
-        "a_final_podiums": 4,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.7,
-        "total_laps": 582,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 16,
         "attendance_pct": 84.2,
@@ -1411,6 +1400,17 @@
         "a_final_rate": 68.8,
         "a_final_avg_pos": 4.4,
         "total_laps": 1605,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 7,
+        "attendance_pct": 36.8,
+        "a_final_appearances": 7,
+        "a_final_wins": 0,
+        "a_final_podiums": 4,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 3.7,
+        "total_laps": 582,
         "tqs": 0
       }
     },
@@ -1436,11 +1436,22 @@
     "a_final_podium_rate": 71.4,
     "a_final_avg_pos": 3.6,
     "a_finals_by_class": {
-      "4WD Buggy": 6,
       "2WD Buggy": 1,
+      "4WD Buggy": 6,
       "Vintage / Rear Motor": 0
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 11,
+        "attendance_pct": 57.9,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 9.1,
+        "a_final_avg_pos": 7.0,
+        "total_laps": 1005,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 7,
         "attendance_pct": 36.8,
@@ -1461,17 +1472,6 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 35,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 9.1,
-        "a_final_avg_pos": 7.0,
-        "total_laps": 1005,
         "tqs": 0
       }
     },
@@ -1498,21 +1498,10 @@
     "a_final_podium_rate": 40.0,
     "a_final_avg_pos": 4.1,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 10,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 10
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 15,
-        "attendance_pct": 78.9,
-        "a_final_appearances": 10,
-        "a_final_wins": 0,
-        "a_final_podiums": 4,
-        "a_final_rate": 66.7,
-        "a_final_avg_pos": 4.1,
-        "total_laps": 1138,
-        "tqs": 1
-      },
       "2WD Buggy": {
         "meetings_count": 15,
         "attendance_pct": 78.9,
@@ -1523,6 +1512,17 @@
         "a_final_avg_pos": null,
         "total_laps": 1400,
         "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 15,
+        "attendance_pct": 78.9,
+        "a_final_appearances": 10,
+        "a_final_wins": 0,
+        "a_final_podiums": 4,
+        "a_final_rate": 66.7,
+        "a_final_avg_pos": 4.1,
+        "total_laps": 1138,
+        "tqs": 1
       }
     },
     "tqs": 1,
@@ -1547,21 +1547,10 @@
     "a_final_podium_rate": 57.1,
     "a_final_avg_pos": 3.7,
     "a_finals_by_class": {
-      "Stadium Trucks": 7,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 7
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
-        "a_final_appearances": 7,
-        "a_final_wins": 0,
-        "a_final_podiums": 4,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.7,
-        "total_laps": 564,
-        "tqs": 1
-      },
       "2WD Buggy": {
         "meetings_count": 9,
         "attendance_pct": 47.4,
@@ -1572,6 +1561,17 @@
         "a_final_avg_pos": null,
         "total_laps": 818,
         "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 7,
+        "attendance_pct": 36.8,
+        "a_final_appearances": 7,
+        "a_final_wins": 0,
+        "a_final_podiums": 4,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 3.7,
+        "total_laps": 564,
+        "tqs": 1
       }
     },
     "tqs": 1,
@@ -1596,21 +1596,10 @@
     "a_final_podium_rate": 30.0,
     "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 10,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 10
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 12,
-        "attendance_pct": 63.2,
-        "a_final_appearances": 10,
-        "a_final_wins": 0,
-        "a_final_podiums": 3,
-        "a_final_rate": 83.3,
-        "a_final_avg_pos": 5.2,
-        "total_laps": 1006,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 7,
         "attendance_pct": 36.8,
@@ -1620,6 +1609,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 694,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 12,
+        "attendance_pct": 63.2,
+        "a_final_appearances": 10,
+        "a_final_wins": 0,
+        "a_final_podiums": 3,
+        "a_final_rate": 83.3,
+        "a_final_avg_pos": 5.2,
+        "total_laps": 1006,
         "tqs": 0
       }
     },
@@ -1645,21 +1645,10 @@
     "a_final_podium_rate": 60.0,
     "a_final_avg_pos": 4.0,
     "a_finals_by_class": {
-      "Stadium Trucks": 5,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 5
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
-        "a_final_appearances": 5,
-        "a_final_wins": 0,
-        "a_final_podiums": 3,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 4.0,
-        "total_laps": 454,
-        "tqs": 2
-      },
       "2WD Buggy": {
         "meetings_count": 11,
         "attendance_pct": 57.9,
@@ -1670,6 +1659,17 @@
         "a_final_avg_pos": null,
         "total_laps": 993,
         "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 5,
+        "a_final_wins": 0,
+        "a_final_podiums": 3,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 4.0,
+        "total_laps": 454,
+        "tqs": 2
       }
     },
     "tqs": 2,
@@ -1698,17 +1698,6 @@
       "Vintage / Rear Motor": 1
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 20.0,
-        "a_final_avg_pos": 7.0,
-        "total_laps": 295,
-        "tqs": 0
-      },
       "Stadium Trucks": {
         "meetings_count": 4,
         "attendance_pct": 21.1,
@@ -1718,6 +1707,17 @@
         "a_final_rate": 75.0,
         "a_final_avg_pos": 2.7,
         "total_laps": 303,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 20.0,
+        "a_final_avg_pos": 7.0,
+        "total_laps": 295,
         "tqs": 0
       }
     },
@@ -1743,21 +1743,10 @@
     "a_final_podium_rate": 60.0,
     "a_final_avg_pos": 4.2,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 5,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 5
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
-        "a_final_appearances": 5,
-        "a_final_wins": 0,
-        "a_final_podiums": 3,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 4.2,
-        "total_laps": 439,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 5,
         "attendance_pct": 26.3,
@@ -1767,6 +1756,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 466,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 5,
+        "a_final_wins": 0,
+        "a_final_podiums": 3,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 4.2,
+        "total_laps": 439,
         "tqs": 0
       }
     },
@@ -1792,11 +1792,22 @@
     "a_final_podium_rate": 18.2,
     "a_final_avg_pos": 5.5,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "4WD Buggy": 8,
-      "Stadium Trucks": 3,
-      "2WD Buggy": 0
+      "Stadium Trucks": 3
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 18,
+        "attendance_pct": 94.7,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 1605,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 9,
         "attendance_pct": 47.4,
@@ -1817,17 +1828,6 @@
         "a_final_rate": 75.0,
         "a_final_avg_pos": 6.0,
         "total_laps": 308,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 18,
-        "attendance_pct": 94.7,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 1605,
         "tqs": 0
       }
     },
@@ -1854,21 +1854,10 @@
     "a_final_podium_rate": 28.6,
     "a_final_avg_pos": 4.9,
     "a_finals_by_class": {
-      "4WD Buggy": 4,
-      "2WD Buggy": 3
+      "2WD Buggy": 3,
+      "4WD Buggy": 4
     },
     "by_class": {
-      "4WD Buggy": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 4,
-        "a_final_wins": 0,
-        "a_final_podiums": 2,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.2,
-        "total_laps": 350,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 16,
         "attendance_pct": 84.2,
@@ -1878,6 +1867,17 @@
         "a_final_rate": 18.8,
         "a_final_avg_pos": 7.0,
         "total_laps": 1540,
+        "tqs": 0
+      },
+      "4WD Buggy": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 4,
+        "a_final_wins": 0,
+        "a_final_podiums": 2,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 3.2,
+        "total_laps": 350,
         "tqs": 0
       }
     },
@@ -1903,21 +1903,10 @@
     "a_final_podium_rate": 40.0,
     "a_final_avg_pos": 4.0,
     "a_finals_by_class": {
-      "Stadium Trucks": 2,
-      "2WD Buggy": 3
+      "2WD Buggy": 3,
+      "Stadium Trucks": 2
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 2,
-        "a_final_wins": 0,
-        "a_final_podiums": 2,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 2.0,
-        "total_laps": 181,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 15,
         "attendance_pct": 78.9,
@@ -1927,6 +1916,17 @@
         "a_final_rate": 20.0,
         "a_final_avg_pos": 5.3,
         "total_laps": 1473,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 2,
+        "a_final_wins": 0,
+        "a_final_podiums": 2,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 2.0,
+        "total_laps": 181,
         "tqs": 0
       }
     },
@@ -1952,11 +1952,22 @@
     "a_final_podium_rate": 28.6,
     "a_final_avg_pos": 5.1,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 4,
+      "2WD Buggy": 0,
       "4WD Buggy": 3,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 4
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 15,
+        "attendance_pct": 78.9,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 1405,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 3,
         "attendance_pct": 15.8,
@@ -1977,17 +1988,6 @@
         "a_final_rate": 80.0,
         "a_final_avg_pos": 4.8,
         "total_laps": 442,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 15,
-        "attendance_pct": 78.9,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 1405,
         "tqs": 0
       }
     },
@@ -2014,34 +2014,12 @@
     "a_final_podium_rate": 28.6,
     "a_final_avg_pos": 4.7,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "4WD Buggy": 5,
       "Stadium Trucks": 2,
-      "Vintage / Rear Motor": 0,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 0
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 162,
-        "tqs": 0
-      },
-      "Stadium Trucks": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 2,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 50.0,
-        "a_final_avg_pos": 6.0,
-        "total_laps": 328,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 9,
         "attendance_pct": 47.4,
@@ -2062,6 +2040,28 @@
         "a_final_rate": 100.0,
         "a_final_avg_pos": 4.2,
         "total_laps": 422,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 2,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 6.0,
+        "total_laps": 328,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 162,
         "tqs": 0
       }
     },
@@ -2089,21 +2089,10 @@
     "a_final_podium_rate": 100.0,
     "a_final_avg_pos": 2.5,
     "a_finals_by_class": {
-      "4WD Buggy": 2,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "4WD Buggy": 2
     },
     "by_class": {
-      "4WD Buggy": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 2,
-        "a_final_wins": 0,
-        "a_final_podiums": 2,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 2.5,
-        "total_laps": 193,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 5,
         "attendance_pct": 26.3,
@@ -2113,6 +2102,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 435,
+        "tqs": 0
+      },
+      "4WD Buggy": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 2,
+        "a_final_wins": 0,
+        "a_final_podiums": 2,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 2.5,
+        "total_laps": 193,
         "tqs": 0
       }
     },
@@ -2138,21 +2138,10 @@
     "a_final_podium_rate": 100.0,
     "a_final_avg_pos": 2.5,
     "a_finals_by_class": {
-      "4WD Buggy": 2,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "4WD Buggy": 2
     },
     "by_class": {
-      "4WD Buggy": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 2,
-        "a_final_wins": 0,
-        "a_final_podiums": 2,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 2.5,
-        "total_laps": 201,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 4,
         "attendance_pct": 21.1,
@@ -2162,6 +2151,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 388,
+        "tqs": 0
+      },
+      "4WD Buggy": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 2,
+        "a_final_wins": 0,
+        "a_final_podiums": 2,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 2.5,
+        "total_laps": 201,
         "tqs": 0
       }
     },
@@ -2223,34 +2223,12 @@
     "a_final_podium_rate": 6.7,
     "a_final_avg_pos": 5.7,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "4WD Buggy": 4,
-      "Vintage / Rear Motor": 6,
       "Stadium Trucks": 5,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 6
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 12,
-        "attendance_pct": 63.2,
-        "a_final_appearances": 6,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 50.0,
-        "a_final_avg_pos": 6.7,
-        "total_laps": 819,
-        "tqs": 0
-      },
-      "Stadium Trucks": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
-        "a_final_appearances": 5,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 45.5,
-        "a_final_avg_pos": 5.8,
-        "total_laps": 851,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 3,
         "attendance_pct": 15.8,
@@ -2271,6 +2249,28 @@
         "a_final_rate": 100.0,
         "a_final_avg_pos": 4.0,
         "total_laps": 310,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 11,
+        "attendance_pct": 57.9,
+        "a_final_appearances": 5,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 45.5,
+        "a_final_avg_pos": 5.8,
+        "total_laps": 851,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 12,
+        "attendance_pct": 63.2,
+        "a_final_appearances": 6,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 6.7,
+        "total_laps": 819,
         "tqs": 0
       }
     },
@@ -2298,21 +2298,10 @@
     "a_final_podium_rate": 7.1,
     "a_final_avg_pos": 5.6,
     "a_finals_by_class": {
-      "Stadium Trucks": 14,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 14
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 14,
-        "attendance_pct": 73.7,
-        "a_final_appearances": 14,
-        "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.6,
-        "total_laps": 1140,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 2,
         "attendance_pct": 10.5,
@@ -2322,6 +2311,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 174,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 14,
+        "attendance_pct": 73.7,
+        "a_final_appearances": 14,
+        "a_final_wins": 0,
+        "a_final_podiums": 1,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 5.6,
+        "total_laps": 1140,
         "tqs": 0
       }
     },
@@ -2333,55 +2333,6 @@
     "best_lap": 13.72,
     "metronome": 2.17,
     "badges_count": 2
-  },
-  {
-    "name": "Mark Stocks",
-    "slug": "mark-stocks",
-    "meetings_count": 13,
-    "attendance_pct": 68.4,
-    "total_laps": 1729,
-    "a_final_wins": 0,
-    "a_final_podiums": 1,
-    "a_final_appearances": 5,
-    "a_final_rate": 38.5,
-    "a_final_podium_rate": 20.0,
-    "a_final_avg_pos": 6.0,
-    "a_finals_by_class": {
-      "Vintage / Rear Motor": 5,
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
-        "a_final_appearances": 5,
-        "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 71.4,
-        "a_final_avg_pos": 6.0,
-        "total_laps": 553,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 13,
-        "attendance_pct": 68.4,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 1176,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy",
-      "Vintage / Rear Motor"
-    ],
-    "best_lap": 12.92,
-    "metronome": 1.89,
-    "badges_count": 1
   },
   {
     "name": "Kev Dymond",
@@ -2396,11 +2347,22 @@
     "a_final_podium_rate": 11.1,
     "a_final_avg_pos": 4.7,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 7,
+      "2WD Buggy": 0,
       "4WD Buggy": 2,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 7
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 13,
+        "attendance_pct": 68.4,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 1141,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 2,
         "attendance_pct": 10.5,
@@ -2422,17 +2384,6 @@
         "a_final_avg_pos": 4.7,
         "total_laps": 635,
         "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 13,
-        "attendance_pct": 68.4,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 1141,
-        "tqs": 0
       }
     },
     "tqs": 0,
@@ -2443,6 +2394,55 @@
     ],
     "best_lap": 13.69,
     "metronome": 1.85,
+    "badges_count": 1
+  },
+  {
+    "name": "Mark Stocks",
+    "slug": "mark-stocks",
+    "meetings_count": 13,
+    "attendance_pct": 68.4,
+    "total_laps": 1729,
+    "a_final_wins": 0,
+    "a_final_podiums": 1,
+    "a_final_appearances": 5,
+    "a_final_rate": 38.5,
+    "a_final_podium_rate": 20.0,
+    "a_final_avg_pos": 6.0,
+    "a_finals_by_class": {
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 5
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 13,
+        "attendance_pct": 68.4,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 1176,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 7,
+        "attendance_pct": 36.8,
+        "a_final_appearances": 5,
+        "a_final_wins": 0,
+        "a_final_podiums": 1,
+        "a_final_rate": 71.4,
+        "a_final_avg_pos": 6.0,
+        "total_laps": 553,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy",
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 12.92,
+    "metronome": 1.89,
     "badges_count": 1
   },
   {
@@ -2494,21 +2494,10 @@
     "a_final_podium_rate": 9.1,
     "a_final_avg_pos": 5.1,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 11,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 11
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
-        "a_final_appearances": 11,
-        "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.1,
-        "total_laps": 997,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 11,
         "attendance_pct": 57.9,
@@ -2518,6 +2507,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 1001,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 11,
+        "attendance_pct": 57.9,
+        "a_final_appearances": 11,
+        "a_final_wins": 0,
+        "a_final_podiums": 1,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 5.1,
+        "total_laps": 997,
         "tqs": 0
       }
     },
@@ -2547,17 +2547,6 @@
       "Vintage / Rear Motor": 1
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.0,
-        "total_laps": 81,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 9,
         "attendance_pct": 47.4,
@@ -2567,6 +2556,17 @@
         "a_final_rate": 33.3,
         "a_final_avg_pos": 6.3,
         "total_laps": 899,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 1,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 3.0,
+        "total_laps": 81,
         "tqs": 0
       }
     },
@@ -2592,21 +2592,10 @@
     "a_final_podium_rate": 14.3,
     "a_final_avg_pos": 4.4,
     "a_finals_by_class": {
-      "Stadium Trucks": 7,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 7
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 9,
-        "attendance_pct": 47.4,
-        "a_final_appearances": 7,
-        "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 77.8,
-        "a_final_avg_pos": 4.4,
-        "total_laps": 751,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
@@ -2616,6 +2605,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 94,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 9,
+        "attendance_pct": 47.4,
+        "a_final_appearances": 7,
+        "a_final_wins": 0,
+        "a_final_podiums": 1,
+        "a_final_rate": 77.8,
+        "a_final_avg_pos": 4.4,
+        "total_laps": 751,
         "tqs": 0
       }
     },
@@ -2641,12 +2641,23 @@
     "a_final_podium_rate": 25.0,
     "a_final_avg_pos": 4.5,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "4WD Buggy": 4,
-      "Vintage / Rear Motor": 0,
       "Stadium Trucks": 0,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 0
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 384,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 4,
         "attendance_pct": 21.1,
@@ -2656,17 +2667,6 @@
         "a_final_rate": 100.0,
         "a_final_avg_pos": 4.5,
         "total_laps": 261,
-        "tqs": 0
-      },
-      "Vintage / Rear Motor": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 202,
         "tqs": 0
       },
       "Stadium Trucks": {
@@ -2680,15 +2680,15 @@
         "total_laps": 63,
         "tqs": 0
       },
-      "2WD Buggy": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
+      "Vintage / Rear Motor": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 384,
+        "total_laps": 202,
         "tqs": 0
       }
     },
@@ -2920,55 +2920,6 @@
     "badges_count": 1
   },
   {
-    "name": "Terry Leach",
-    "slug": "terry-leach",
-    "meetings_count": 15,
-    "attendance_pct": 78.9,
-    "total_laps": 1188,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 2,
-    "a_final_rate": 13.3,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 7.0,
-    "a_finals_by_class": {
-      "Stadium Trucks": 2,
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 2,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 50.0,
-        "a_final_avg_pos": 7.0,
-        "total_laps": 311,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 877,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy",
-      "Stadium Trucks"
-    ],
-    "best_lap": 13.29,
-    "metronome": 2.8,
-    "badges_count": 2
-  },
-  {
     "name": "Carl Rowe",
     "slug": "carl-rowe",
     "meetings_count": 15,
@@ -2981,21 +2932,10 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 7.3,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 7,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 7
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
-        "a_final_appearances": 7,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 63.6,
-        "a_final_avg_pos": 7.3,
-        "total_laps": 891,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 15,
         "attendance_pct": 78.9,
@@ -3006,6 +2946,17 @@
         "a_final_avg_pos": null,
         "total_laps": 1216,
         "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 11,
+        "attendance_pct": 57.9,
+        "a_final_appearances": 7,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 63.6,
+        "a_final_avg_pos": 7.3,
+        "total_laps": 891,
+        "tqs": 0
       }
     },
     "tqs": 0,
@@ -3015,6 +2966,55 @@
     ],
     "best_lap": 13.33,
     "metronome": 2.33,
+    "badges_count": 2
+  },
+  {
+    "name": "Terry Leach",
+    "slug": "terry-leach",
+    "meetings_count": 15,
+    "attendance_pct": 78.9,
+    "total_laps": 1188,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 2,
+    "a_final_rate": 13.3,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 7.0,
+    "a_finals_by_class": {
+      "2WD Buggy": 0,
+      "Stadium Trucks": 2
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 11,
+        "attendance_pct": 57.9,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 877,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 2,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 7.0,
+        "total_laps": 311,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy",
+      "Stadium Trucks"
+    ],
+    "best_lap": 13.29,
+    "metronome": 2.8,
     "badges_count": 2
   },
   {
@@ -3066,12 +3066,23 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "4WD Buggy": 4,
       "Stadium Trucks": 1,
-      "Vintage / Rear Motor": 0,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 0
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 289,
+        "tqs": 0
+      },
       "4WD Buggy": {
         "meetings_count": 5,
         "attendance_pct": 26.3,
@@ -3081,17 +3092,6 @@
         "a_final_rate": 80.0,
         "a_final_avg_pos": 5.0,
         "total_laps": 362,
-        "tqs": 0
-      },
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 70,
         "tqs": 0
       },
       "Stadium Trucks": {
@@ -3105,15 +3105,15 @@
         "total_laps": 292,
         "tqs": 0
       },
-      "2WD Buggy": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 289,
+        "total_laps": 70,
         "tqs": 0
       }
     },
@@ -3126,55 +3126,6 @@
     ],
     "best_lap": 14.72,
     "metronome": 3.07,
-    "badges_count": 1
-  },
-  {
-    "name": "John Farringdon",
-    "slug": "john-farringdon",
-    "meetings_count": 10,
-    "attendance_pct": 52.6,
-    "total_laps": 977,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 1,
-    "a_final_rate": 10.0,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 5.0,
-    "a_finals_by_class": {
-      "Vintage / Rear Motor": 1,
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.0,
-        "total_laps": 69,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 10,
-        "attendance_pct": 52.6,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 908,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy",
-      "Vintage / Rear Motor"
-    ],
-    "best_lap": 12.87,
-    "metronome": 1.57,
     "badges_count": 1
   },
   {
@@ -3214,6 +3165,55 @@
     "badges_count": 0
   },
   {
+    "name": "John Farringdon",
+    "slug": "john-farringdon",
+    "meetings_count": 10,
+    "attendance_pct": 52.6,
+    "total_laps": 977,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 1,
+    "a_final_rate": 10.0,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 5.0,
+    "a_finals_by_class": {
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 1
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 10,
+        "attendance_pct": 52.6,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 908,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 5.0,
+        "total_laps": 69,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy",
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 12.87,
+    "metronome": 1.57,
+    "badges_count": 1
+  },
+  {
     "name": "Matt Martin",
     "slug": "matt-martin",
     "meetings_count": 10,
@@ -3226,8 +3226,8 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 6.8,
     "a_finals_by_class": {
-      "4WD Buggy": 6,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "4WD Buggy": 6
     },
     "by_class": {
       "2WD Buggy": {
@@ -3275,21 +3275,10 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 6.8,
     "a_finals_by_class": {
-      "Stadium Trucks": 5,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 5
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 10,
-        "attendance_pct": 52.6,
-        "a_final_appearances": 5,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 50.0,
-        "a_final_avg_pos": 6.8,
-        "total_laps": 748,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 6,
         "attendance_pct": 31.6,
@@ -3299,6 +3288,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 432,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 10,
+        "attendance_pct": 52.6,
+        "a_final_appearances": 5,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 6.8,
+        "total_laps": 748,
         "tqs": 0
       }
     },
@@ -3324,21 +3324,10 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 5.1,
     "a_finals_by_class": {
-      "Stadium Trucks": 8,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 8
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 8,
-        "attendance_pct": 42.1,
-        "a_final_appearances": 8,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.1,
-        "total_laps": 659,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 9,
         "attendance_pct": 47.4,
@@ -3348,6 +3337,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 756,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 8,
+        "attendance_pct": 42.1,
+        "a_final_appearances": 8,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 5.1,
+        "total_laps": 659,
         "tqs": 0
       }
     },
@@ -3373,8 +3373,8 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 7.2,
     "a_finals_by_class": {
-      "4WD Buggy": 6,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "4WD Buggy": 6
     },
     "by_class": {
       "2WD Buggy": {
@@ -3446,78 +3446,6 @@
     "badges_count": 0
   },
   {
-    "name": "Lee Biggs",
-    "slug": "lee-biggs",
-    "meetings_count": 7,
-    "attendance_pct": 36.8,
-    "total_laps": 575,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 575,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 14.75,
-    "metronome": 2.11,
-    "badges_count": 0
-  },
-  {
-    "name": "Joe Bristow",
-    "slug": "joe-bristow",
-    "meetings_count": 7,
-    "attendance_pct": 36.8,
-    "total_laps": 502,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 502,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 13.83,
-    "metronome": 3.91,
-    "badges_count": 0
-  },
-  {
     "name": "Chris Lewis",
     "slug": "chris-lewis",
     "meetings_count": 7,
@@ -3570,17 +3498,6 @@
       "Vintage / Rear Motor": 2
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
-        "a_final_appearances": 2,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 28.6,
-        "a_final_avg_pos": 6.5,
-        "total_laps": 517,
-        "tqs": 0
-      },
       "Stadium Trucks": {
         "meetings_count": 6,
         "attendance_pct": 31.6,
@@ -3590,6 +3507,17 @@
         "a_final_rate": 83.3,
         "a_final_avg_pos": 6.2,
         "total_laps": 480,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 7,
+        "attendance_pct": 36.8,
+        "a_final_appearances": 2,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 28.6,
+        "a_final_avg_pos": 6.5,
+        "total_laps": 517,
         "tqs": 0
       }
     },
@@ -3601,6 +3529,78 @@
     "best_lap": 14.56,
     "metronome": 2.83,
     "badges_count": 1
+  },
+  {
+    "name": "Joe Bristow",
+    "slug": "joe-bristow",
+    "meetings_count": 7,
+    "attendance_pct": 36.8,
+    "total_laps": 502,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 7,
+        "attendance_pct": 36.8,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 502,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 13.83,
+    "metronome": 3.91,
+    "badges_count": 0
+  },
+  {
+    "name": "Lee Biggs",
+    "slug": "lee-biggs",
+    "meetings_count": 7,
+    "attendance_pct": 36.8,
+    "total_laps": 575,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 7,
+        "attendance_pct": 36.8,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 575,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 14.75,
+    "metronome": 2.11,
+    "badges_count": 0
   },
   {
     "name": "Paul Scrase",
@@ -3639,127 +3639,6 @@
     "badges_count": 0
   },
   {
-    "name": "Sam Cobley",
-    "slug": "sam-cobley",
-    "meetings_count": 6,
-    "attendance_pct": 31.6,
-    "total_laps": 537,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 6,
-        "attendance_pct": 31.6,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 537,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 14.17,
-    "metronome": 1.89,
-    "badges_count": 0
-  },
-  {
-    "name": "Steve Hawkins",
-    "slug": "steve-hawkins",
-    "meetings_count": 6,
-    "attendance_pct": 31.6,
-    "total_laps": 509,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 4,
-    "a_final_rate": 66.7,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 5.5,
-    "a_finals_by_class": {
-      "Vintage / Rear Motor": 4
-    },
-    "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 6,
-        "attendance_pct": 31.6,
-        "a_final_appearances": 4,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 66.7,
-        "a_final_avg_pos": 5.5,
-        "total_laps": 509,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "Vintage / Rear Motor"
-    ],
-    "best_lap": 14.38,
-    "metronome": 1.66,
-    "badges_count": 0
-  },
-  {
-    "name": "Tommy Gape",
-    "slug": "tommy-gape",
-    "meetings_count": 6,
-    "attendance_pct": 31.6,
-    "total_laps": 481,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 3,
-    "a_final_rate": 50.0,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 5.7,
-    "a_finals_by_class": {
-      "Stadium Trucks": 3,
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
-        "a_final_appearances": 3,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.7,
-        "total_laps": 229,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 252,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy",
-      "Stadium Trucks"
-    ],
-    "best_lap": 12.75,
-    "metronome": 2.06,
-    "badges_count": 1
-  },
-  {
     "name": "Adam Parry",
     "slug": "adam-parry",
     "meetings_count": 6,
@@ -3794,55 +3673,6 @@
     "best_lap": 12.58,
     "metronome": 1.99,
     "badges_count": 0
-  },
-  {
-    "name": "Steve Harris",
-    "slug": "steve-harris",
-    "meetings_count": 6,
-    "attendance_pct": 31.6,
-    "total_laps": 539,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 1,
-    "a_final_rate": 16.7,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 8.0,
-    "a_finals_by_class": {
-      "Stadium Trucks": 1,
-      "Vintage / Rear Motor": 0
-    },
-    "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 261,
-        "tqs": 0
-      },
-      "Stadium Trucks": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 25.0,
-        "a_final_avg_pos": 8.0,
-        "total_laps": 278,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "Stadium Trucks",
-      "Vintage / Rear Motor"
-    ],
-    "best_lap": 16.23,
-    "metronome": 3.51,
-    "badges_count": 1
   },
   {
     "name": "Haiden Hicks",
@@ -3893,21 +3723,10 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 5.0,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 1,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 1
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 50.0,
-        "a_final_avg_pos": 5.0,
-        "total_laps": 176,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 6,
         "attendance_pct": 31.6,
@@ -3918,6 +3737,17 @@
         "a_final_avg_pos": null,
         "total_laps": 512,
         "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 5.0,
+        "total_laps": 176,
+        "tqs": 0
       }
     },
     "tqs": 0,
@@ -3927,6 +3757,176 @@
     ],
     "best_lap": 13.05,
     "metronome": 1.68,
+    "badges_count": 1
+  },
+  {
+    "name": "Sam Cobley",
+    "slug": "sam-cobley",
+    "meetings_count": 6,
+    "attendance_pct": 31.6,
+    "total_laps": 537,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 6,
+        "attendance_pct": 31.6,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 537,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 14.17,
+    "metronome": 1.89,
+    "badges_count": 0
+  },
+  {
+    "name": "Steve Harris",
+    "slug": "steve-harris",
+    "meetings_count": 6,
+    "attendance_pct": 31.6,
+    "total_laps": 539,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 1,
+    "a_final_rate": 16.7,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 8.0,
+    "a_finals_by_class": {
+      "Stadium Trucks": 1,
+      "Vintage / Rear Motor": 0
+    },
+    "by_class": {
+      "Stadium Trucks": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 25.0,
+        "a_final_avg_pos": 8.0,
+        "total_laps": 278,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 261,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "Stadium Trucks",
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 16.23,
+    "metronome": 3.51,
+    "badges_count": 1
+  },
+  {
+    "name": "Steve Hawkins",
+    "slug": "steve-hawkins",
+    "meetings_count": 6,
+    "attendance_pct": 31.6,
+    "total_laps": 509,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 4,
+    "a_final_rate": 66.7,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 5.5,
+    "a_finals_by_class": {
+      "Vintage / Rear Motor": 4
+    },
+    "by_class": {
+      "Vintage / Rear Motor": {
+        "meetings_count": 6,
+        "attendance_pct": 31.6,
+        "a_final_appearances": 4,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 66.7,
+        "a_final_avg_pos": 5.5,
+        "total_laps": 509,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 14.38,
+    "metronome": 1.66,
+    "badges_count": 0
+  },
+  {
+    "name": "Tommy Gape",
+    "slug": "tommy-gape",
+    "meetings_count": 6,
+    "attendance_pct": 31.6,
+    "total_laps": 481,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 3,
+    "a_final_rate": 50.0,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 5.7,
+    "a_finals_by_class": {
+      "2WD Buggy": 0,
+      "Stadium Trucks": 3
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 252,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 3,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 5.7,
+        "total_laps": 229,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy",
+      "Stadium Trucks"
+    ],
+    "best_lap": 12.75,
+    "metronome": 2.06,
     "badges_count": 1
   },
   {
@@ -3942,21 +3942,10 @@
     "a_final_podium_rate": 0,
     "a_final_avg_pos": null,
     "a_finals_by_class": {
-      "4WD Buggy": 0,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "4WD Buggy": 0
     },
     "by_class": {
-      "4WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 54,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 5,
         "attendance_pct": 26.3,
@@ -3966,6 +3955,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 383,
+        "tqs": 0
+      },
+      "4WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 54,
         "tqs": 0
       }
     },
@@ -3979,24 +3979,34 @@
     "badges_count": 1
   },
   {
-    "name": "Ross Everill",
-    "slug": "ross-everill",
+    "name": "Dave McCarthy",
+    "slug": "dave-mccarthy",
     "meetings_count": 5,
     "attendance_pct": 26.3,
-    "total_laps": 733,
+    "total_laps": 441,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 4,
-    "a_final_rate": 80.0,
+    "a_final_appearances": 1,
+    "a_final_rate": 20.0,
     "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 7.5,
+    "a_final_avg_pos": 8.0,
     "a_finals_by_class": {
-      "4WD Buggy": 3,
-      "Vintage / Rear Motor": 1,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 1
     },
     "by_class": {
-      "Vintage / Rear Motor": {
+      "2WD Buggy": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 362,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
         "a_final_appearances": 1,
@@ -4004,40 +4014,17 @@
         "a_final_podiums": 0,
         "a_final_rate": 100.0,
         "a_final_avg_pos": 8.0,
-        "total_laps": 59,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 422,
-        "tqs": 0
-      },
-      "4WD Buggy": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
-        "a_final_appearances": 3,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 7.3,
-        "total_laps": 252,
+        "total_laps": 79,
         "tqs": 0
       }
     },
     "tqs": 0,
     "classes": [
       "2WD Buggy",
-      "4WD Buggy",
-      "Vintage / Rear Motor"
+      "Stadium Trucks"
     ],
-    "best_lap": 12.09,
-    "metronome": 2.59,
+    "best_lap": 13.21,
+    "metronome": 0.99,
     "badges_count": 1
   },
   {
@@ -4053,20 +4040,20 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 5.6,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 3,
+      "2WD Buggy": 0,
       "Stadium Trucks": 2,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 3
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
-        "a_final_appearances": 3,
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 60.0,
-        "a_final_avg_pos": 5.3,
-        "total_laps": 373,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 91,
         "tqs": 0
       },
       "Stadium Trucks": {
@@ -4080,15 +4067,15 @@
         "total_laps": 165,
         "tqs": 0
       },
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
+      "Vintage / Rear Motor": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 3,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 91,
+        "a_final_rate": 60.0,
+        "a_final_avg_pos": 5.3,
+        "total_laps": 373,
         "tqs": 0
       }
     },
@@ -4139,23 +4126,46 @@
     "badges_count": 0
   },
   {
-    "name": "Dave McCarthy",
-    "slug": "dave-mccarthy",
+    "name": "Ross Everill",
+    "slug": "ross-everill",
     "meetings_count": 5,
     "attendance_pct": 26.3,
-    "total_laps": 441,
+    "total_laps": 733,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 1,
-    "a_final_rate": 20.0,
+    "a_final_appearances": 4,
+    "a_final_rate": 80.0,
     "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 8.0,
+    "a_final_avg_pos": 7.5,
     "a_finals_by_class": {
-      "Stadium Trucks": 1,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "4WD Buggy": 3,
+      "Vintage / Rear Motor": 1
     },
     "by_class": {
-      "Stadium Trucks": {
+      "2WD Buggy": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 422,
+        "tqs": 0
+      },
+      "4WD Buggy": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 3,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 7.3,
+        "total_laps": 252,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
         "a_final_appearances": 1,
@@ -4163,58 +4173,36 @@
         "a_final_podiums": 0,
         "a_final_rate": 100.0,
         "a_final_avg_pos": 8.0,
-        "total_laps": 79,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 362,
+        "total_laps": 59,
         "tqs": 0
       }
     },
     "tqs": 0,
     "classes": [
       "2WD Buggy",
-      "Stadium Trucks"
+      "4WD Buggy",
+      "Vintage / Rear Motor"
     ],
-    "best_lap": 13.21,
-    "metronome": 0.99,
+    "best_lap": 12.09,
+    "metronome": 2.59,
     "badges_count": 1
   },
   {
-    "name": "Liam Bard",
-    "slug": "liam-bard",
+    "name": "Alfie Ball",
+    "slug": "alfie-ball",
     "meetings_count": 4,
     "attendance_pct": 21.1,
-    "total_laps": 588,
+    "total_laps": 332,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 3,
-    "a_final_rate": 75.0,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 5.7,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
     "a_finals_by_class": {
-      "Stadium Trucks": 3,
       "2WD Buggy": 0
     },
     "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
-        "a_final_appearances": 3,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.7,
-        "total_laps": 233,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 4,
         "attendance_pct": 21.1,
@@ -4223,7 +4211,55 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 355,
+        "total_laps": 332,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 14.83,
+    "metronome": 2.0,
+    "badges_count": 0
+  },
+  {
+    "name": "Chris Harding",
+    "slug": "chris-harding",
+    "meetings_count": 4,
+    "attendance_pct": 21.1,
+    "total_laps": 511,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0,
+      "Stadium Trucks": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 374,
+        "tqs": 0
+      },
+      "Stadium Trucks": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 137,
         "tqs": 0
       }
     },
@@ -4232,8 +4268,57 @@
       "2WD Buggy",
       "Stadium Trucks"
     ],
-    "best_lap": 13.25,
-    "metronome": 2.98,
+    "best_lap": 12.1,
+    "metronome": 3.07,
+    "badges_count": 1
+  },
+  {
+    "name": "David Murphy",
+    "slug": "david-murphy",
+    "meetings_count": 4,
+    "attendance_pct": 21.1,
+    "total_laps": 581,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 2,
+    "a_final_rate": 50.0,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 7.0,
+    "a_finals_by_class": {
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 2
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 311,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 2,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 7.0,
+        "total_laps": 270,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy",
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 12.55,
+    "metronome": 2.32,
     "badges_count": 1
   },
   {
@@ -4273,69 +4358,22 @@
     "badges_count": 0
   },
   {
-    "name": "Alfie Ball",
-    "slug": "alfie-ball",
+    "name": "Liam Bard",
+    "slug": "liam-bard",
     "meetings_count": 4,
     "attendance_pct": 21.1,
-    "total_laps": 332,
+    "total_laps": 588,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 332,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 14.83,
-    "metronome": 2.0,
-    "badges_count": 0
-  },
-  {
-    "name": "David Murphy",
-    "slug": "david-murphy",
-    "meetings_count": 4,
-    "attendance_pct": 21.1,
-    "total_laps": 581,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 2,
-    "a_final_rate": 50.0,
+    "a_final_appearances": 3,
+    "a_final_rate": 75.0,
     "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 7.0,
+    "a_final_avg_pos": 5.7,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 2,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 3
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 2,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 50.0,
-        "a_final_avg_pos": 7.0,
-        "total_laps": 270,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 4,
         "attendance_pct": 21.1,
@@ -4344,56 +4382,18 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 311,
+        "total_laps": 355,
         "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy",
-      "Vintage / Rear Motor"
-    ],
-    "best_lap": 12.55,
-    "metronome": 2.32,
-    "badges_count": 1
-  },
-  {
-    "name": "Chris Harding",
-    "slug": "chris-harding",
-    "meetings_count": 4,
-    "attendance_pct": 21.1,
-    "total_laps": 511,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "Stadium Trucks": 0,
-      "2WD Buggy": 0
-    },
-    "by_class": {
+      },
       "Stadium Trucks": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 0,
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 3,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 137,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 374,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 5.7,
+        "total_laps": 233,
         "tqs": 0
       }
     },
@@ -4402,8 +4402,8 @@
       "2WD Buggy",
       "Stadium Trucks"
     ],
-    "best_lap": 12.1,
-    "metronome": 3.07,
+    "best_lap": 13.25,
+    "metronome": 2.98,
     "badges_count": 1
   },
   {
@@ -4455,21 +4455,10 @@
     "a_final_podium_rate": 0,
     "a_final_avg_pos": null,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 0,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 0
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 48,
-        "tqs": 0
-      },
       "2WD Buggy": {
         "meetings_count": 4,
         "attendance_pct": 21.1,
@@ -4479,6 +4468,17 @@
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
         "total_laps": 374,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 48,
         "tqs": 0
       }
     },
@@ -4528,11 +4528,96 @@
     "badges_count": 0
   },
   {
-    "name": "Oli Willspeed Davies",
-    "slug": "oli-willspeed-davies",
+    "name": "Charlie Anyon",
+    "slug": "charlie-anyon",
     "meetings_count": 3,
     "attendance_pct": 15.8,
-    "total_laps": 246,
+    "total_laps": 301,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 1,
+    "a_final_rate": 33.3,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 7.0,
+    "a_finals_by_class": {
+      "2WD Buggy": 1
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 33.3,
+        "a_final_avg_pos": 7.0,
+        "total_laps": 301,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 12.46,
+    "metronome": 1.16,
+    "badges_count": 0
+  },
+  {
+    "name": "Chris Willetts",
+    "slug": "chris-willetts",
+    "meetings_count": 3,
+    "attendance_pct": 15.8,
+    "total_laps": 247,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0,
+      "4WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 201,
+        "tqs": 0
+      },
+      "4WD Buggy": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 46,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy",
+      "4WD Buggy"
+    ],
+    "best_lap": 12.16,
+    "metronome": 1.93,
+    "badges_count": 1
+  },
+  {
+    "name": "Jos Hooper",
+    "slug": "jos-hooper",
+    "meetings_count": 3,
+    "attendance_pct": 15.8,
+    "total_laps": 291,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -4551,7 +4636,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 246,
+        "total_laps": 291,
         "tqs": 0
       }
     },
@@ -4559,8 +4644,8 @@
     "classes": [
       "2WD Buggy"
     ],
-    "best_lap": 15.15,
-    "metronome": 0.93,
+    "best_lap": 13.12,
+    "metronome": 1.06,
     "badges_count": 0
   },
   {
@@ -4600,11 +4685,11 @@
     "badges_count": 0
   },
   {
-    "name": "Jos Hooper",
-    "slug": "jos-hooper",
+    "name": "Matthew Jones",
+    "slug": "matthew-jones",
     "meetings_count": 3,
     "attendance_pct": 15.8,
-    "total_laps": 291,
+    "total_laps": 213,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -4623,7 +4708,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 291,
+        "total_laps": 213,
         "tqs": 0
       }
     },
@@ -4631,94 +4716,9 @@
     "classes": [
       "2WD Buggy"
     ],
-    "best_lap": 13.12,
-    "metronome": 1.06,
+    "best_lap": 15.13,
+    "metronome": 2.48,
     "badges_count": 0
-  },
-  {
-    "name": "Terry House",
-    "slug": "terry-house",
-    "meetings_count": 3,
-    "attendance_pct": 15.8,
-    "total_laps": 287,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 287,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 12.9,
-    "metronome": 1.47,
-    "badges_count": 0
-  },
-  {
-    "name": "Chris Willetts",
-    "slug": "chris-willetts",
-    "meetings_count": 3,
-    "attendance_pct": 15.8,
-    "total_laps": 247,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "4WD Buggy": 0,
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "4WD Buggy": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 46,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 201,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy",
-      "4WD Buggy"
-    ],
-    "best_lap": 12.16,
-    "metronome": 1.93,
-    "badges_count": 1
   },
   {
     "name": "Natasha Venn",
@@ -4754,6 +4754,42 @@
     ],
     "best_lap": 25.43,
     "metronome": 6.83,
+    "badges_count": 0
+  },
+  {
+    "name": "Oli Willspeed Davies",
+    "slug": "oli-willspeed-davies",
+    "meetings_count": 3,
+    "attendance_pct": 15.8,
+    "total_laps": 246,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 3,
+        "attendance_pct": 15.8,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 246,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 15.15,
+    "metronome": 0.93,
     "badges_count": 0
   },
   {
@@ -4793,11 +4829,11 @@
     "badges_count": 0
   },
   {
-    "name": "Matthew Jones",
-    "slug": "matthew-jones",
+    "name": "Terry House",
+    "slug": "terry-house",
     "meetings_count": 3,
     "attendance_pct": 15.8,
-    "total_laps": 213,
+    "total_laps": 287,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -4816,7 +4852,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 213,
+        "total_laps": 287,
         "tqs": 0
       }
     },
@@ -4824,52 +4860,65 @@
     "classes": [
       "2WD Buggy"
     ],
-    "best_lap": 15.13,
-    "metronome": 2.48,
+    "best_lap": 12.9,
+    "metronome": 1.47,
     "badges_count": 0
   },
   {
-    "name": "Charlie Anyon",
-    "slug": "charlie-anyon",
-    "meetings_count": 3,
-    "attendance_pct": 15.8,
-    "total_laps": 301,
+    "name": "Andy Nelson",
+    "slug": "andy-nelson",
+    "meetings_count": 2,
+    "attendance_pct": 10.5,
+    "total_laps": 266,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 1,
-    "a_final_rate": 33.3,
+    "a_final_rate": 50.0,
     "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 7.0,
+    "a_final_avg_pos": 6.0,
     "a_finals_by_class": {
-      "2WD Buggy": 1
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 1
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 3,
-        "attendance_pct": 15.8,
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 94,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 33.3,
-        "a_final_avg_pos": 7.0,
-        "total_laps": 301,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 6.0,
+        "total_laps": 172,
         "tqs": 0
       }
     },
     "tqs": 0,
     "classes": [
-      "2WD Buggy"
+      "2WD Buggy",
+      "Vintage / Rear Motor"
     ],
-    "best_lap": 12.46,
-    "metronome": 1.16,
-    "badges_count": 0
+    "best_lap": 14.22,
+    "metronome": 2.21,
+    "badges_count": 1
   },
   {
-    "name": "Dave Ellis",
-    "slug": "dave-ellis",
+    "name": "Bradley Freeman",
+    "slug": "bradley-freeman",
     "meetings_count": 2,
     "attendance_pct": 10.5,
-    "total_laps": 162,
+    "total_laps": 113,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -4888,7 +4937,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 162,
+        "total_laps": 113,
         "tqs": 0
       }
     },
@@ -4896,16 +4945,16 @@
     "classes": [
       "2WD Buggy"
     ],
-    "best_lap": 15.6,
-    "metronome": 2.47,
+    "best_lap": 15.69,
+    "metronome": 5.11,
     "badges_count": 0
   },
   {
-    "name": "Jacob Bard",
-    "slug": "jacob-bard",
+    "name": "Charlie Chappell",
+    "slug": "charlie-chappell",
     "meetings_count": 2,
     "attendance_pct": 10.5,
-    "total_laps": 130,
+    "total_laps": 179,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -4924,7 +4973,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 130,
+        "total_laps": 179,
         "tqs": 0
       }
     },
@@ -4932,8 +4981,8 @@
     "classes": [
       "2WD Buggy"
     ],
-    "best_lap": 17.43,
-    "metronome": 3.2,
+    "best_lap": 13.07,
+    "metronome": 1.79,
     "badges_count": 0
   },
   {
@@ -4973,11 +5022,11 @@
     "badges_count": 0
   },
   {
-    "name": "Bradley Freeman",
-    "slug": "bradley-freeman",
+    "name": "Dave Ellis",
+    "slug": "dave-ellis",
     "meetings_count": 2,
     "attendance_pct": 10.5,
-    "total_laps": 113,
+    "total_laps": 162,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -4996,7 +5045,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 113,
+        "total_laps": 162,
         "tqs": 0
       }
     },
@@ -5004,39 +5053,39 @@
     "classes": [
       "2WD Buggy"
     ],
-    "best_lap": 15.69,
-    "metronome": 5.11,
+    "best_lap": 15.6,
+    "metronome": 2.47,
     "badges_count": 0
   },
   {
-    "name": "Andy Nelson",
-    "slug": "andy-nelson",
+    "name": "Doug Penman",
+    "slug": "doug-penman",
     "meetings_count": 2,
     "attendance_pct": 10.5,
-    "total_laps": 266,
+    "total_laps": 230,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 1,
-    "a_final_rate": 50.0,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 6.0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 1,
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Stadium Trucks": 0
     },
     "by_class": {
-      "Vintage / Rear Motor": {
+      "2WD Buggy": {
         "meetings_count": 2,
         "attendance_pct": 10.5,
-        "a_final_appearances": 1,
+        "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 50.0,
-        "a_final_avg_pos": 6.0,
-        "total_laps": 172,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 149,
         "tqs": 0
       },
-      "2WD Buggy": {
+      "Stadium Trucks": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
         "a_final_appearances": 0,
@@ -5044,18 +5093,90 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 94,
+        "total_laps": 81,
         "tqs": 0
       }
     },
     "tqs": 0,
     "classes": [
       "2WD Buggy",
-      "Vintage / Rear Motor"
+      "Stadium Trucks"
     ],
-    "best_lap": 14.22,
-    "metronome": 2.21,
+    "best_lap": 15.79,
+    "metronome": 2.83,
     "badges_count": 1
+  },
+  {
+    "name": "Jacob Bard",
+    "slug": "jacob-bard",
+    "meetings_count": 2,
+    "attendance_pct": 10.5,
+    "total_laps": 130,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 130,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 17.43,
+    "metronome": 3.2,
+    "badges_count": 0
+  },
+  {
+    "name": "Kemal Hadimli",
+    "slug": "kemal-hadimli",
+    "meetings_count": 2,
+    "attendance_pct": 10.5,
+    "total_laps": 130,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 130,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 14.93,
+    "metronome": 4.29,
+    "badges_count": 0
   },
   {
     "name": "Nick Cochrane",
@@ -5130,163 +5251,6 @@
     "badges_count": 0
   },
   {
-    "name": "Charlie Chappell",
-    "slug": "charlie-chappell",
-    "meetings_count": 2,
-    "attendance_pct": 10.5,
-    "total_laps": 179,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 179,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 13.07,
-    "metronome": 1.79,
-    "badges_count": 0
-  },
-  {
-    "name": "Doug Penman",
-    "slug": "doug-penman",
-    "meetings_count": 2,
-    "attendance_pct": 10.5,
-    "total_laps": 230,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "Stadium Trucks": 0,
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "Stadium Trucks": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 81,
-        "tqs": 0
-      },
-      "2WD Buggy": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 149,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy",
-      "Stadium Trucks"
-    ],
-    "best_lap": 15.79,
-    "metronome": 2.83,
-    "badges_count": 1
-  },
-  {
-    "name": "Kemal Hadimli",
-    "slug": "kemal-hadimli",
-    "meetings_count": 2,
-    "attendance_pct": 10.5,
-    "total_laps": 130,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 130,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 14.93,
-    "metronome": 4.29,
-    "badges_count": 0
-  },
-  {
-    "name": "Will Thompson",
-    "slug": "will-thompson",
-    "meetings_count": 2,
-    "attendance_pct": 10.5,
-    "total_laps": 125,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 2,
-        "attendance_pct": 10.5,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 125,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 17.06,
-    "metronome": 4.68,
-    "badges_count": 0
-  },
-  {
     "name": "Sam Martin",
     "slug": "sam-martin",
     "meetings_count": 2,
@@ -5335,12 +5299,12 @@
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 7.0,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "Stadium Trucks": 1,
-      "Vintage / Rear Motor": 0,
-      "2WD Buggy": 0
+      "Vintage / Rear Motor": 0
     },
     "by_class": {
-      "Vintage / Rear Motor": {
+      "2WD Buggy": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
         "a_final_appearances": 0,
@@ -5348,7 +5312,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 66,
+        "total_laps": 75,
         "tqs": 0
       },
       "Stadium Trucks": {
@@ -5362,7 +5326,7 @@
         "total_laps": 131,
         "tqs": 0
       },
-      "2WD Buggy": {
+      "Vintage / Rear Motor": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
         "a_final_appearances": 0,
@@ -5370,7 +5334,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 75,
+        "total_laps": 66,
         "tqs": 0
       }
     },
@@ -5385,11 +5349,11 @@
     "badges_count": 1
   },
   {
-    "name": "Hans Jolivet",
-    "slug": "hans-jolivet",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 84,
+    "name": "Will Thompson",
+    "slug": "will-thompson",
+    "meetings_count": 2,
+    "attendance_pct": 10.5,
+    "total_laps": 125,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -5401,14 +5365,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
+        "meetings_count": 2,
+        "attendance_pct": 10.5,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 84,
+        "total_laps": 125,
         "tqs": 0
       }
     },
@@ -5416,597 +5380,8 @@
     "classes": [
       "2WD Buggy"
     ],
-    "best_lap": 15.21,
-    "metronome": 1.72,
-    "badges_count": 0
-  },
-  {
-    "name": "Sammy Jolivet",
-    "slug": "sammy-jolivet",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 82,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 82,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 15.55,
-    "metronome": 3.32,
-    "badges_count": 0
-  },
-  {
-    "name": "Paul Newbery",
-    "slug": "paul-newbery",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 74,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "Vintage / Rear Motor": 0
-    },
-    "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 74,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "Vintage / Rear Motor"
-    ],
-    "best_lap": 17.99,
-    "metronome": 1.67,
-    "badges_count": 0
-  },
-  {
-    "name": "Tobie Osmond",
-    "slug": "tobie-osmond",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 82,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 82,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 16.02,
-    "metronome": 3.99,
-    "badges_count": 0
-  },
-  {
-    "name": "Elliott Broom",
-    "slug": "elliott-broom",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 77,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 77,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 15.97,
-    "metronome": 4.49,
-    "badges_count": 0
-  },
-  {
-    "name": "Thomas Pearse",
-    "slug": "thomas-pearse",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 69,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 69,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 17.49,
-    "metronome": 3.04,
-    "badges_count": 0
-  },
-  {
-    "name": "Kyle Abrahams",
-    "slug": "kyle-abrahams",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 58,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 58,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 19.82,
-    "metronome": 8.12,
-    "badges_count": 0
-  },
-  {
-    "name": "Wayne James",
-    "slug": "wayne-james",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 77,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 77,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 16.54,
-    "metronome": 3.44,
-    "badges_count": 0
-  },
-  {
-    "name": "Ryan Lees",
-    "slug": "ryan-lees",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 110,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 1,
-    "a_final_rate": 100.0,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 4.0,
-    "a_finals_by_class": {
-      "2WD Buggy": 1
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 1,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 4.0,
-        "total_laps": 110,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 12.51,
-    "metronome": 1.01,
-    "badges_count": 0
-  },
-  {
-    "name": "Chris Rollins",
-    "slug": "chris-rollins",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 100,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 100,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 13.38,
-    "metronome": 0.95,
-    "badges_count": 0
-  },
-  {
-    "name": "Karl Grey",
-    "slug": "karl-grey",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 34,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 34,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 17.79,
-    "metronome": 7.64,
-    "badges_count": 0
-  },
-  {
-    "name": "Jack Babb",
-    "slug": "jack-babb",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 101,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 101,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 12.83,
-    "metronome": 1.59,
-    "badges_count": 0
-  },
-  {
-    "name": "Mark Taylor",
-    "slug": "mark-taylor",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 116,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "Vintage / Rear Motor": 0,
-      "4WD Buggy": 0
-    },
-    "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 54,
-        "tqs": 0
-      },
-      "4WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 62,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "4WD Buggy",
-      "Vintage / Rear Motor"
-    ],
-    "best_lap": 16.61,
-    "metronome": null,
-    "badges_count": 1
-  },
-  {
-    "name": "Steven Farrell",
-    "slug": "steven-farrell",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 38,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 38,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 13.54,
-    "metronome": null,
-    "badges_count": 0
-  },
-  {
-    "name": "Ashley Parkin",
-    "slug": "ashley-parkin",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 101,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 101,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 13.76,
-    "metronome": 1.6,
-    "badges_count": 0
-  },
-  {
-    "name": "Oli Davies Snr",
-    "slug": "oli-davies-snr",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 97,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 97,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 14.28,
-    "metronome": 1.35,
-    "badges_count": 0
-  },
-  {
-    "name": "Dominic Eaton",
-    "slug": "dominic-eaton",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 30,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 30,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 30.28,
-    "metronome": 5.96,
+    "best_lap": 17.06,
+    "metronome": 4.68,
     "badges_count": 0
   },
   {
@@ -6046,47 +5421,11 @@
     "badges_count": 0
   },
   {
-    "name": "Simon White",
-    "slug": "simon-white",
+    "name": "Ashley Parkin",
+    "slug": "ashley-parkin",
     "meetings_count": 1,
     "attendance_pct": 5.3,
-    "total_laps": 57,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "Vintage / Rear Motor": 0
-    },
-    "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 57,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "Vintage / Rear Motor"
-    ],
-    "best_lap": 18.6,
-    "metronome": 1.29,
-    "badges_count": 0
-  },
-  {
-    "name": "Lee Bryant",
-    "slug": "lee-bryant",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 96,
+    "total_laps": 101,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -6105,7 +5444,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 96,
+        "total_laps": 101,
         "tqs": 0
       }
     },
@@ -6113,80 +5452,8 @@
     "classes": [
       "2WD Buggy"
     ],
-    "best_lap": 13.3,
-    "metronome": 1.76,
-    "badges_count": 0
-  },
-  {
-    "name": "Robert Young",
-    "slug": "robert-young",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 92,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 92,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 14.01,
-    "metronome": 2.72,
-    "badges_count": 0
-  },
-  {
-    "name": "Oscar Bryant",
-    "slug": "oscar-bryant",
-    "meetings_count": 1,
-    "attendance_pct": 5.3,
-    "total_laps": 88,
-    "a_final_wins": 0,
-    "a_final_podiums": 0,
-    "a_final_appearances": 0,
-    "a_final_rate": 0.0,
-    "a_final_podium_rate": 0,
-    "a_final_avg_pos": null,
-    "a_finals_by_class": {
-      "2WD Buggy": 0
-    },
-    "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 88,
-        "tqs": 0
-      }
-    },
-    "tqs": 0,
-    "classes": [
-      "2WD Buggy"
-    ],
-    "best_lap": 13.75,
-    "metronome": 2.5,
+    "best_lap": 13.76,
+    "metronome": 1.6,
     "badges_count": 0
   },
   {
@@ -6226,39 +5493,147 @@
     "badges_count": 0
   },
   {
-    "name": "Jonathan May",
-    "slug": "jonathan-may",
+    "name": "Chris Rollins",
+    "slug": "chris-rollins",
     "meetings_count": 1,
     "attendance_pct": 5.3,
-    "total_laps": 44,
+    "total_laps": 100,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 1,
-    "a_final_rate": 100.0,
-    "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 5.0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
     "a_finals_by_class": {
-      "Stadium Trucks": 1
+      "2WD Buggy": 0
     },
     "by_class": {
-      "Stadium Trucks": {
+      "2WD Buggy": {
         "meetings_count": 1,
         "attendance_pct": 5.3,
-        "a_final_appearances": 1,
+        "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.0,
-        "total_laps": 44,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 100,
         "tqs": 0
       }
     },
     "tqs": 0,
     "classes": [
-      "Stadium Trucks"
+      "2WD Buggy"
     ],
-    "best_lap": 17.02,
-    "metronome": 2.54,
+    "best_lap": 13.38,
+    "metronome": 0.95,
+    "badges_count": 0
+  },
+  {
+    "name": "Dominic Eaton",
+    "slug": "dominic-eaton",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 30,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 30,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 30.28,
+    "metronome": 5.96,
+    "badges_count": 0
+  },
+  {
+    "name": "Elliott Broom",
+    "slug": "elliott-broom",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 77,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 77,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 15.97,
+    "metronome": 4.49,
+    "badges_count": 0
+  },
+  {
+    "name": "Hans Jolivet",
+    "slug": "hans-jolivet",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 84,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 84,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 15.21,
+    "metronome": 1.72,
     "badges_count": 0
   },
   {
@@ -6298,11 +5673,11 @@
     "badges_count": 0
   },
   {
-    "name": "Lee Bennetts",
-    "slug": "lee-bennetts",
+    "name": "Jack Babb",
+    "slug": "jack-babb",
     "meetings_count": 1,
     "attendance_pct": 5.3,
-    "total_laps": 92,
+    "total_laps": 101,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -6321,7 +5696,7 @@
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 92,
+        "total_laps": 101,
         "tqs": 0
       }
     },
@@ -6329,8 +5704,8 @@
     "classes": [
       "2WD Buggy"
     ],
-    "best_lap": 15.52,
-    "metronome": 0.76,
+    "best_lap": 12.83,
+    "metronome": 1.59,
     "badges_count": 0
   },
   {
@@ -6370,6 +5745,186 @@
     "badges_count": 0
   },
   {
+    "name": "Jonathan May",
+    "slug": "jonathan-may",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 44,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 1,
+    "a_final_rate": 100.0,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 5.0,
+    "a_finals_by_class": {
+      "Stadium Trucks": 1
+    },
+    "by_class": {
+      "Stadium Trucks": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 5.0,
+        "total_laps": 44,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "Stadium Trucks"
+    ],
+    "best_lap": 17.02,
+    "metronome": 2.54,
+    "badges_count": 0
+  },
+  {
+    "name": "Karl Grey",
+    "slug": "karl-grey",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 34,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 34,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 17.79,
+    "metronome": 7.64,
+    "badges_count": 0
+  },
+  {
+    "name": "Kyle Abrahams",
+    "slug": "kyle-abrahams",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 58,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 58,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 19.82,
+    "metronome": 8.12,
+    "badges_count": 0
+  },
+  {
+    "name": "Lee Bennetts",
+    "slug": "lee-bennetts",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 92,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 92,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 15.52,
+    "metronome": 0.76,
+    "badges_count": 0
+  },
+  {
+    "name": "Lee Bryant",
+    "slug": "lee-bryant",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 96,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 96,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 13.3,
+    "metronome": 1.76,
+    "badges_count": 0
+  },
+  {
     "name": "Mark Capon",
     "slug": "mark-capon",
     "meetings_count": 1,
@@ -6403,6 +5958,451 @@
     ],
     "best_lap": 16.92,
     "metronome": 5.54,
+    "badges_count": 0
+  },
+  {
+    "name": "Mark Taylor",
+    "slug": "mark-taylor",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 116,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "4WD Buggy": 0,
+      "Vintage / Rear Motor": 0
+    },
+    "by_class": {
+      "4WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 62,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 54,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "4WD Buggy",
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 16.61,
+    "metronome": null,
+    "badges_count": 1
+  },
+  {
+    "name": "Oli Davies Snr",
+    "slug": "oli-davies-snr",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 97,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 97,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 14.28,
+    "metronome": 1.35,
+    "badges_count": 0
+  },
+  {
+    "name": "Oscar Bryant",
+    "slug": "oscar-bryant",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 88,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 88,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 13.75,
+    "metronome": 2.5,
+    "badges_count": 0
+  },
+  {
+    "name": "Paul Newbery",
+    "slug": "paul-newbery",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 74,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "Vintage / Rear Motor": 0
+    },
+    "by_class": {
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 74,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 17.99,
+    "metronome": 1.67,
+    "badges_count": 0
+  },
+  {
+    "name": "Robert Young",
+    "slug": "robert-young",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 92,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 92,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 14.01,
+    "metronome": 2.72,
+    "badges_count": 0
+  },
+  {
+    "name": "Ryan Lees",
+    "slug": "ryan-lees",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 110,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 1,
+    "a_final_rate": 100.0,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 4.0,
+    "a_finals_by_class": {
+      "2WD Buggy": 1
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 4.0,
+        "total_laps": 110,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 12.51,
+    "metronome": 1.01,
+    "badges_count": 0
+  },
+  {
+    "name": "Sammy Jolivet",
+    "slug": "sammy-jolivet",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 82,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 82,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 15.55,
+    "metronome": 3.32,
+    "badges_count": 0
+  },
+  {
+    "name": "Simon White",
+    "slug": "simon-white",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 57,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "Vintage / Rear Motor": 0
+    },
+    "by_class": {
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 57,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 18.6,
+    "metronome": 1.29,
+    "badges_count": 0
+  },
+  {
+    "name": "Steven Farrell",
+    "slug": "steven-farrell",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 38,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 38,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 13.54,
+    "metronome": null,
+    "badges_count": 0
+  },
+  {
+    "name": "Thomas Pearse",
+    "slug": "thomas-pearse",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 69,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 69,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 17.49,
+    "metronome": 3.04,
+    "badges_count": 0
+  },
+  {
+    "name": "Tobie Osmond",
+    "slug": "tobie-osmond",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 82,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 82,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 16.02,
+    "metronome": 3.99,
+    "badges_count": 0
+  },
+  {
+    "name": "Wayne James",
+    "slug": "wayne-james",
+    "meetings_count": 1,
+    "attendance_pct": 5.3,
+    "total_laps": 77,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "2WD Buggy": 0
+    },
+    "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 77,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "2WD Buggy"
+    ],
+    "best_lap": 16.54,
+    "metronome": 3.44,
     "badges_count": 0
   }
 ]

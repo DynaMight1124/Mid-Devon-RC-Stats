@@ -18,17 +18,6 @@
       "Vintage / Rear Motor": 0
     },
     "by_class": {
-      "Vintage / Rear Motor": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 261,
-        "tqs": 0
-      },
       "Stadium Trucks": {
         "meetings_count": 4,
         "attendance_pct": 21.1,
@@ -38,6 +27,17 @@
         "a_final_rate": 25.0,
         "a_final_avg_pos": 8.0,
         "total_laps": 278,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 261,
         "tqs": 0
       }
     },
@@ -60,46 +60,46 @@
   ],
   "personal_bests": {
     "best_laps_per_class": {
-      "Vintage / Rear Motor": 17.66,
-      "Stadium Trucks": 16.23
+      "Stadium Trucks": 16.23,
+      "Vintage / Rear Motor": 17.66
     },
     "best_runs_per_class": {
-      "Vintage / Rear Motor": {
-        "laps": 15,
-        "seconds": 307.08,
-        "result_str": "15 / 307.08",
-        "meeting_date": "02-Feb-2025"
-      },
       "Stadium Trucks": {
         "laps": 16,
         "seconds": 309.99,
         "result_str": "16 / 309.99",
         "meeting_date": "01-Feb-2026"
+      },
+      "Vintage / Rear Motor": {
+        "laps": 15,
+        "seconds": 307.08,
+        "result_str": "15 / 307.08",
+        "meeting_date": "02-Feb-2025"
       }
     },
     "highest_finishes_per_class": {
-      "Vintage / Rear Motor": {
-        "final": "B Final",
-        "position": 3,
-        "rank": 13,
-        "meeting_date": "03-Nov-2024",
-        "meeting_title": "24/25 Winter Series Round 2"
-      },
       "Stadium Trucks": {
         "final": "A Final",
         "position": 8,
         "rank": 8,
         "meeting_date": "01-Dec-2024",
         "meeting_title": "24/25 Winter Series Round 4"
+      },
+      "Vintage / Rear Motor": {
+        "final": "B Final",
+        "position": 3,
+        "rank": 13,
+        "meeting_date": "03-Nov-2024",
+        "meeting_title": "24/25 Winter Series Round 2"
       }
     },
     "highest_quals_per_class": {
-      "Vintage / Rear Motor": 11,
-      "Stadium Trucks": 8
+      "Stadium Trucks": 8,
+      "Vintage / Rear Motor": 11
     },
     "best10_per_class": {
-      "Vintage / Rear Motor": 19.27,
-      "Stadium Trucks": 17.57
+      "Stadium Trucks": 17.57,
+      "Vintage / Rear Motor": 19.27
     }
   },
   "timeline": [
