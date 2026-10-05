@@ -15,31 +15,20 @@
     "a_final_avg_pos": 4.5,
     "a_finals_by_class": {
       "4WD Buggy": 4,
-      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 0,
       "Stadium Trucks": 0,
-      "Vintage / Rear Motor": 0
+      "2WD Buggy": 0
     },
     "by_class": {
-      "2WD Buggy": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
-        "a_final_appearances": 0,
+      "4WD Buggy": {
+        "meetings_count": 4,
+        "attendance_pct": 21.1,
+        "a_final_appearances": 4,
         "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 384,
-        "tqs": 0
-      },
-      "Stadium Trucks": {
-        "meetings_count": 1,
-        "attendance_pct": 5.3,
-        "a_final_appearances": 0,
-        "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 63,
+        "a_final_podiums": 1,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 4.5,
+        "total_laps": 261,
         "tqs": 0
       },
       "Vintage / Rear Motor": {
@@ -53,15 +42,26 @@
         "total_laps": 202,
         "tqs": 0
       },
-      "4WD Buggy": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
-        "a_final_appearances": 4,
+      "Stadium Trucks": {
+        "meetings_count": 1,
+        "attendance_pct": 5.3,
+        "a_final_appearances": 0,
         "a_final_wins": 0,
-        "a_final_podiums": 1,
-        "a_final_rate": 100.0,
-        "a_final_avg_pos": 4.5,
-        "total_laps": 261,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 63,
+        "tqs": 0
+      },
+      "2WD Buggy": {
+        "meetings_count": 5,
+        "attendance_pct": 26.3,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 384,
         "tqs": 0
       }
     },

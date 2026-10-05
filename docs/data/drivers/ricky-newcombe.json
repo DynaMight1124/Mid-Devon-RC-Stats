@@ -19,6 +19,17 @@
       "2WD Buggy": 0
     },
     "by_class": {
+      "4WD Buggy": {
+        "meetings_count": 10,
+        "attendance_pct": 52.6,
+        "a_final_appearances": 9,
+        "a_final_wins": 1,
+        "a_final_podiums": 5,
+        "a_final_rate": 90.0,
+        "a_final_avg_pos": 3.3,
+        "total_laps": 873,
+        "tqs": 1
+      },
       "Stadium Trucks": {
         "meetings_count": 2,
         "attendance_pct": 10.5,
@@ -40,17 +51,6 @@
         "a_final_avg_pos": null,
         "total_laps": 1038,
         "tqs": 0
-      },
-      "4WD Buggy": {
-        "meetings_count": 10,
-        "attendance_pct": 52.6,
-        "a_final_appearances": 9,
-        "a_final_wins": 1,
-        "a_final_podiums": 5,
-        "a_final_rate": 90.0,
-        "a_final_avg_pos": 3.3,
-        "total_laps": 873,
-        "tqs": 1
       }
     },
     "tqs": 1,
