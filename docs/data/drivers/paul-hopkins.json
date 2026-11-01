@@ -4,13 +4,13 @@
   "summary": {
     "name": "Paul Hopkins",
     "slug": "paul-hopkins",
-    "meetings_count": 16,
-    "attendance_pct": 84.2,
-    "total_laps": 1727,
+    "meetings_count": 17,
+    "attendance_pct": 85.0,
+    "total_laps": 1802,
     "a_final_wins": 0,
     "a_final_podiums": 5,
     "a_final_appearances": 7,
-    "a_final_rate": 37.5,
+    "a_final_rate": 35.3,
     "a_final_podium_rate": 71.4,
     "a_final_avg_pos": 3.6,
     "a_finals_by_class": {
@@ -20,19 +20,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
+        "meetings_count": 12,
+        "attendance_pct": 60.0,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 9.1,
+        "a_final_rate": 8.3,
         "a_final_avg_pos": 7.0,
-        "total_laps": 1005,
+        "total_laps": 1080,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 7,
-        "attendance_pct": 36.8,
+        "attendance_pct": 35.0,
         "a_final_appearances": 6,
         "a_final_wins": 0,
         "a_final_podiums": 5,
@@ -43,7 +43,7 @@
       },
       "Vintage / Rear Motor": {
         "meetings_count": 1,
-        "attendance_pct": 5.3,
+        "attendance_pct": 5.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -74,7 +74,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 84.2% of meetings"
+      "desc": "Attended 85.0% of meetings"
     },
     {
       "id": "multi_class",
@@ -131,6 +131,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "D Final",
+      "position": 7,
+      "laps": 12,
+      "total_seconds": 219.2,
+      "best_lap": 17.33,
+      "average_lap": 18.26,
+      "best10": 17.69
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

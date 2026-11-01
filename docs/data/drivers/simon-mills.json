@@ -4,13 +4,13 @@
   "summary": {
     "name": "Simon Mills",
     "slug": "simon-mills",
-    "meetings_count": 9,
-    "attendance_pct": 47.4,
-    "total_laps": 1382,
+    "meetings_count": 10,
+    "attendance_pct": 50.0,
+    "total_laps": 1463,
     "a_final_wins": 0,
     "a_final_podiums": 4,
     "a_final_appearances": 7,
-    "a_final_rate": 77.8,
+    "a_final_rate": 70.0,
     "a_final_podium_rate": 57.1,
     "a_final_avg_pos": 3.7,
     "a_finals_by_class": {
@@ -19,19 +19,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 9,
-        "attendance_pct": 47.4,
+        "meetings_count": 10,
+        "attendance_pct": 50.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 818,
+        "total_laps": 899,
         "tqs": 0
       },
       "Stadium Trucks": {
         "meetings_count": 7,
-        "attendance_pct": 36.8,
+        "attendance_pct": 35.0,
         "a_final_appearances": 7,
         "a_final_wins": 0,
         "a_final_podiums": 4,
@@ -47,7 +47,7 @@
       "Stadium Trucks"
     ],
     "best_lap": 13.24,
-    "metronome": 1.55,
+    "metronome": 1.51,
     "badges_count": 1
   },
   "badges": [
@@ -103,6 +103,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "D Final",
+      "position": 1,
+      "laps": 17,
+      "total_seconds": 303.2,
+      "best_lap": 16.95,
+      "average_lap": 17.83,
+      "best10": 17.48
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

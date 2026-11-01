@@ -5,7 +5,7 @@
     "name": "Harry Davis",
     "slug": "harry-davis",
     "meetings_count": 5,
-    "attendance_pct": 26.3,
+    "attendance_pct": 25.0,
     "total_laps": 629,
     "a_final_wins": 0,
     "a_final_podiums": 0,
@@ -21,7 +21,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 1,
-        "attendance_pct": 5.3,
+        "attendance_pct": 5.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -32,7 +32,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 2,
-        "attendance_pct": 10.5,
+        "attendance_pct": 10.0,
         "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -43,7 +43,7 @@
       },
       "Vintage / Rear Motor": {
         "meetings_count": 5,
-        "attendance_pct": 26.3,
+        "attendance_pct": 25.0,
         "a_final_appearances": 3,
         "a_final_wins": 0,
         "a_final_podiums": 0,

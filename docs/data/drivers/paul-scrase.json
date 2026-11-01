@@ -4,9 +4,9 @@
   "summary": {
     "name": "Paul Scrase",
     "slug": "paul-scrase",
-    "meetings_count": 7,
-    "attendance_pct": 36.8,
-    "total_laps": 638,
+    "meetings_count": 8,
+    "attendance_pct": 40.0,
+    "total_laps": 697,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
+        "meetings_count": 8,
+        "attendance_pct": 40.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 638,
+        "total_laps": 697,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 13.26,
-    "metronome": 2.31,
+    "metronome": 2.5,
     "badges_count": 0
   },
   "badges": [],
@@ -67,6 +67,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "E Final",
+      "position": 7,
+      "laps": 14,
+      "total_seconds": 310.37,
+      "best_lap": 18.31,
+      "average_lap": 22.16,
+      "best10": 19.98
+    },
     {
       "meeting_id": 18332,
       "date": "01-Feb-2026",

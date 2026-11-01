@@ -4,13 +4,13 @@
   "summary": {
     "name": "Paul Rose",
     "slug": "paul-rose",
-    "meetings_count": 17,
-    "attendance_pct": 89.5,
-    "total_laps": 1742,
+    "meetings_count": 18,
+    "attendance_pct": 90.0,
+    "total_laps": 1829,
     "a_final_wins": 0,
     "a_final_podiums": 5,
     "a_final_appearances": 14,
-    "a_final_rate": 82.4,
+    "a_final_rate": 77.8,
     "a_final_podium_rate": 35.7,
     "a_final_avg_pos": 4.6,
     "a_finals_by_class": {
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 17,
-        "attendance_pct": 89.5,
+        "meetings_count": 18,
+        "attendance_pct": 90.0,
         "a_final_appearances": 14,
         "a_final_wins": 0,
         "a_final_podiums": 5,
-        "a_final_rate": 82.4,
+        "a_final_rate": 77.8,
         "a_final_avg_pos": 4.6,
-        "total_laps": 1742,
+        "total_laps": 1829,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 11.61,
-    "metronome": 0.92,
+    "metronome": 0.91,
     "badges_count": 2
   },
   "badges": [
@@ -48,7 +48,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 89.5% of meetings"
+      "desc": "Attended 90.0% of meetings"
     }
   ],
   "personal_bests": {
@@ -80,6 +80,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "B Final",
+      "position": 3,
+      "laps": 18,
+      "total_seconds": 312.49,
+      "best_lap": 16.6,
+      "average_lap": 17.36,
+      "best10": 17.01
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

@@ -95,6 +95,12 @@
       "title": "26/27 Winter Series Round 1",
       "scraped_at": "2026-10-04T23:07:46Z",
       "is_complete": true
+    },
+    "21757": {
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "scraped_at": "2026-11-01T23:34:20Z",
+      "is_complete": true
     }
   },
   "venue_id": 1119

@@ -5,7 +5,7 @@
     "name": "Jos Hooper",
     "slug": "jos-hooper",
     "meetings_count": 3,
-    "attendance_pct": 15.8,
+    "attendance_pct": 15.0,
     "total_laps": 291,
     "a_final_wins": 0,
     "a_final_podiums": 0,
@@ -19,7 +19,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 3,
-        "attendance_pct": 15.8,
+        "attendance_pct": 15.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,

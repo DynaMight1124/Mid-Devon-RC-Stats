@@ -4,13 +4,13 @@
   "summary": {
     "name": "James Westmoreland",
     "slug": "james-westmoreland",
-    "meetings_count": 4,
-    "attendance_pct": 21.1,
-    "total_laps": 396,
+    "meetings_count": 5,
+    "attendance_pct": 25.0,
+    "total_laps": 480,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 1,
-    "a_final_rate": 25.0,
+    "a_final_rate": 20.0,
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 4.0,
     "a_finals_by_class": {
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 4,
-        "attendance_pct": 21.1,
+        "meetings_count": 5,
+        "attendance_pct": 25.0,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 25.0,
+        "a_final_rate": 20.0,
         "a_final_avg_pos": 4.0,
-        "total_laps": 396,
+        "total_laps": 480,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 13.1,
-    "metronome": 1.24,
+    "metronome": 1.27,
     "badges_count": 0
   },
   "badges": [],
@@ -67,6 +67,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 6,
+      "laps": 17,
+      "total_seconds": 312.95,
+      "best_lap": 17.02,
+      "average_lap": 18.4,
+      "best10": 17.44
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

@@ -4,13 +4,13 @@
   "summary": {
     "name": "Matt Martin",
     "slug": "matt-martin",
-    "meetings_count": 10,
-    "attendance_pct": 52.6,
-    "total_laps": 1470,
+    "meetings_count": 11,
+    "attendance_pct": 55.0,
+    "total_laps": 1547,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 6,
-    "a_final_rate": 60.0,
+    "a_final_rate": 54.5,
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 6.8,
     "a_finals_by_class": {
@@ -19,19 +19,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 10,
-        "attendance_pct": 52.6,
+        "meetings_count": 11,
+        "attendance_pct": 55.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 780,
+        "total_laps": 857,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 9,
-        "attendance_pct": 47.4,
+        "attendance_pct": 45.0,
         "a_final_appearances": 6,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -47,7 +47,7 @@
       "4WD Buggy"
     ],
     "best_lap": 13.06,
-    "metronome": 2.6,
+    "metronome": 2.53,
     "badges_count": 1
   },
   "badges": [
@@ -103,6 +103,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "E Final",
+      "position": 2,
+      "laps": 16,
+      "total_seconds": 305.28,
+      "best_lap": 17.74,
+      "average_lap": 19.08,
+      "best10": 18.31
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

@@ -4,13 +4,13 @@
   "summary": {
     "name": "Paul Duckmanton",
     "slug": "paul-duckmanton",
-    "meetings_count": 11,
-    "attendance_pct": 57.9,
-    "total_laps": 1998,
+    "meetings_count": 12,
+    "attendance_pct": 60.0,
+    "total_laps": 2136,
     "a_final_wins": 0,
     "a_final_podiums": 1,
     "a_final_appearances": 11,
-    "a_final_rate": 100.0,
+    "a_final_rate": 91.7,
     "a_final_podium_rate": 9.1,
     "a_final_avg_pos": 5.1,
     "a_finals_by_class": {
@@ -19,25 +19,25 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
+        "meetings_count": 12,
+        "attendance_pct": 60.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 1001,
+        "total_laps": 1066,
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
+        "meetings_count": 12,
+        "attendance_pct": 60.0,
         "a_final_appearances": 11,
         "a_final_wins": 0,
         "a_final_podiums": 1,
-        "a_final_rate": 100.0,
+        "a_final_rate": 91.7,
         "a_final_avg_pos": 5.1,
-        "total_laps": 997,
+        "total_laps": 1070,
         "tqs": 0
       }
     },
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 13.19,
-    "metronome": 1.52,
+    "metronome": 1.54,
     "badges_count": 1
   },
   "badges": [
@@ -103,6 +103,34 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 2,
+      "laps": 15,
+      "total_seconds": 309.59,
+      "best_lap": 19.2,
+      "average_lap": 20.63,
+      "best10": 19.75
+    },
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "D Final",
+      "position": 6,
+      "laps": 16,
+      "total_seconds": 311.41,
+      "best_lap": 17.4,
+      "average_lap": 19.46,
+      "best10": 17.87
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

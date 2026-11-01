@@ -1,0 +1,85 @@
+{
+  "name": "Darren Banks",
+  "slug": "darren-banks",
+  "summary": {
+    "name": "Darren Banks",
+    "slug": "darren-banks",
+    "meetings_count": 1,
+    "attendance_pct": 5.0,
+    "total_laps": 64,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 1,
+    "a_final_rate": 100.0,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 8.0,
+    "a_finals_by_class": {
+      "Vintage / Rear Motor": 1
+    },
+    "by_class": {
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.0,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 8.0,
+        "total_laps": 64,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 19.15,
+    "metronome": 1.72,
+    "badges_count": 0
+  },
+  "badges": [],
+  "personal_bests": {
+    "best_laps_per_class": {
+      "Vintage / Rear Motor": 19.15
+    },
+    "best_runs_per_class": {
+      "Vintage / Rear Motor": {
+        "laps": 14,
+        "seconds": 296.97,
+        "result_str": "14 / 296.97",
+        "meeting_date": "01-Nov-2026"
+      }
+    },
+    "highest_finishes_per_class": {
+      "Vintage / Rear Motor": {
+        "final": "A Final",
+        "position": 8,
+        "rank": 8,
+        "meeting_date": "01-Nov-2026",
+        "meeting_title": "26/27 Winter Series Round 2"
+      }
+    },
+    "highest_quals_per_class": {
+      "Vintage / Rear Motor": 9
+    },
+    "best10_per_class": {
+      "Vintage / Rear Motor": 20.04
+    }
+  },
+  "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 8,
+      "laps": 14,
+      "total_seconds": 296.97,
+      "best_lap": 19.49,
+      "average_lap": 21.21,
+      "best10": 20.1
+    }
+  ]
+}

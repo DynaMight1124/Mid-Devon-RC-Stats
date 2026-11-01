@@ -4,28 +4,28 @@
   "summary": {
     "name": "Bryan Burrows",
     "slug": "bryan-burrows",
-    "meetings_count": 7,
-    "attendance_pct": 36.8,
-    "total_laps": 654,
+    "meetings_count": 8,
+    "attendance_pct": 40.0,
+    "total_laps": 731,
     "a_final_wins": 1,
     "a_final_podiums": 5,
-    "a_final_appearances": 7,
+    "a_final_appearances": 8,
     "a_final_rate": 100.0,
-    "a_final_podium_rate": 71.4,
-    "a_final_avg_pos": 3.6,
+    "a_final_podium_rate": 62.5,
+    "a_final_avg_pos": 3.9,
     "a_finals_by_class": {
-      "Vintage / Rear Motor": 7
+      "Vintage / Rear Motor": 8
     },
     "by_class": {
       "Vintage / Rear Motor": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
-        "a_final_appearances": 7,
+        "meetings_count": 8,
+        "attendance_pct": 40.0,
+        "a_final_appearances": 8,
         "a_final_wins": 1,
         "a_final_podiums": 5,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.6,
-        "total_laps": 654,
+        "a_final_avg_pos": 3.9,
+        "total_laps": 731,
         "tqs": 4
       }
     },
@@ -34,7 +34,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 13.13,
-    "metronome": 1.11,
+    "metronome": 1.23,
     "badges_count": 4
   },
   "badges": [
@@ -92,6 +92,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 6,
+      "laps": 15,
+      "total_seconds": 300.17,
+      "best_lap": 17.93,
+      "average_lap": 20.01,
+      "best10": 18.66
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

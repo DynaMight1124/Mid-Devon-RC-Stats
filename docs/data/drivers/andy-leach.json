@@ -4,13 +4,13 @@
   "summary": {
     "name": "Andy Leach",
     "slug": "andy-leach",
-    "meetings_count": 18,
-    "attendance_pct": 94.7,
-    "total_laps": 1765,
+    "meetings_count": 19,
+    "attendance_pct": 95.0,
+    "total_laps": 1851,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 1,
-    "a_final_rate": 5.6,
+    "a_final_rate": 5.3,
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 5.0,
     "a_finals_by_class": {
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 18,
-        "attendance_pct": 94.7,
+        "meetings_count": 19,
+        "attendance_pct": 95.0,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 5.6,
+        "a_final_rate": 5.3,
         "a_final_avg_pos": 5.0,
-        "total_laps": 1765,
+        "total_laps": 1851,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 11.98,
-    "metronome": 1.24,
+    "metronome": 1.25,
     "badges_count": 1
   },
   "badges": [
@@ -42,7 +42,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 94.7% of meetings"
+      "desc": "Attended 95.0% of meetings"
     }
   ],
   "personal_bests": {
@@ -74,6 +74,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 4,
+      "laps": 17,
+      "total_seconds": 310.75,
+      "best_lap": 16.83,
+      "average_lap": 18.27,
+      "best10": 17.2
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

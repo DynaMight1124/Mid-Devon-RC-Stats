@@ -5,7 +5,7 @@
     "name": "Marcia Davis",
     "slug": "marcia-davis",
     "meetings_count": 5,
-    "attendance_pct": 26.3,
+    "attendance_pct": 25.0,
     "total_laps": 280,
     "a_final_wins": 0,
     "a_final_podiums": 0,
@@ -19,7 +19,7 @@
     "by_class": {
       "Vintage / Rear Motor": {
         "meetings_count": 5,
-        "attendance_pct": 26.3,
+        "attendance_pct": 25.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,

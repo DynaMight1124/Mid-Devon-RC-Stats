@@ -4,13 +4,13 @@
   "summary": {
     "name": "Alan Stocks",
     "slug": "alan-stocks",
-    "meetings_count": 19,
+    "meetings_count": 20,
     "attendance_pct": 100.0,
-    "total_laps": 2700,
+    "total_laps": 2774,
     "a_final_wins": 1,
     "a_final_podiums": 1,
     "a_final_appearances": 11,
-    "a_final_rate": 57.9,
+    "a_final_rate": 55.0,
     "a_final_podium_rate": 9.1,
     "a_final_avg_pos": 5.4,
     "a_finals_by_class": {
@@ -20,7 +20,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 18,
-        "attendance_pct": 94.7,
+        "attendance_pct": 90.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -30,14 +30,14 @@
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 13,
-        "attendance_pct": 68.4,
+        "meetings_count": 14,
+        "attendance_pct": 70.0,
         "a_final_appearances": 11,
         "a_final_wins": 1,
         "a_final_podiums": 1,
-        "a_final_rate": 84.6,
+        "a_final_rate": 78.6,
         "a_final_avg_pos": 5.4,
-        "total_laps": 1103,
+        "total_laps": 1177,
         "tqs": 0
       }
     },
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 12.33,
-    "metronome": 2.24,
+    "metronome": 2.2,
     "badges_count": 3
   },
   "badges": [
@@ -115,6 +115,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 1,
+      "laps": 15,
+      "total_seconds": 300.17,
+      "best_lap": 19.18,
+      "average_lap": 20.01,
+      "best10": 19.72
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

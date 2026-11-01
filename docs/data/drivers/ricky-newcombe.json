@@ -4,13 +4,13 @@
   "summary": {
     "name": "Ricky Newcombe",
     "slug": "ricky-newcombe",
-    "meetings_count": 11,
-    "attendance_pct": 57.9,
-    "total_laps": 2053,
+    "meetings_count": 12,
+    "attendance_pct": 60.0,
+    "total_laps": 2139,
     "a_final_wins": 1,
     "a_final_podiums": 5,
     "a_final_appearances": 10,
-    "a_final_rate": 81.8,
+    "a_final_rate": 75.0,
     "a_final_podium_rate": 50.0,
     "a_final_avg_pos": 3.6,
     "a_finals_by_class": {
@@ -20,19 +20,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
+        "meetings_count": 12,
+        "attendance_pct": 60.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 1038,
+        "total_laps": 1124,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 10,
-        "attendance_pct": 52.6,
+        "attendance_pct": 50.0,
         "a_final_appearances": 9,
         "a_final_wins": 1,
         "a_final_podiums": 5,
@@ -43,7 +43,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 2,
-        "attendance_pct": 10.5,
+        "attendance_pct": 10.0,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -60,7 +60,7 @@
       "Stadium Trucks"
     ],
     "best_lap": 12.64,
-    "metronome": 1.28,
+    "metronome": 1.26,
     "badges_count": 4
   },
   "badges": [
@@ -150,6 +150,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 3,
+      "laps": 17,
+      "total_seconds": 303.37,
+      "best_lap": 16.99,
+      "average_lap": 17.84,
+      "best10": 17.23
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

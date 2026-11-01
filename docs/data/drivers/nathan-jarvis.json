@@ -4,23 +4,23 @@
   "summary": {
     "name": "Nathan Jarvis",
     "slug": "nathan-jarvis",
-    "meetings_count": 16,
-    "attendance_pct": 84.2,
-    "total_laps": 2171,
+    "meetings_count": 17,
+    "attendance_pct": 85.0,
+    "total_laps": 2249,
     "a_final_wins": 3,
     "a_final_podiums": 10,
-    "a_final_appearances": 15,
-    "a_final_rate": 93.8,
-    "a_final_podium_rate": 66.7,
-    "a_final_avg_pos": 3.1,
+    "a_final_appearances": 16,
+    "a_final_rate": 94.1,
+    "a_final_podium_rate": 62.5,
+    "a_final_avg_pos": 3.3,
     "a_finals_by_class": {
       "2WD Buggy": 0,
-      "Stadium Trucks": 15
+      "Stadium Trucks": 16
     },
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 9,
-        "attendance_pct": 47.4,
+        "attendance_pct": 45.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -30,14 +30,14 @@
         "tqs": 0
       },
       "Stadium Trucks": {
-        "meetings_count": 16,
-        "attendance_pct": 84.2,
-        "a_final_appearances": 15,
+        "meetings_count": 17,
+        "attendance_pct": 85.0,
+        "a_final_appearances": 16,
         "a_final_wins": 3,
         "a_final_podiums": 10,
-        "a_final_rate": 93.8,
-        "a_final_avg_pos": 3.1,
-        "total_laps": 1386,
+        "a_final_rate": 94.1,
+        "a_final_avg_pos": 3.3,
+        "total_laps": 1464,
         "tqs": 3
       }
     },
@@ -47,7 +47,7 @@
       "Stadium Trucks"
     ],
     "best_lap": 13.01,
-    "metronome": 1.85,
+    "metronome": 1.83,
     "badges_count": 6
   },
   "badges": [
@@ -73,7 +73,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 84.2% of meetings"
+      "desc": "Attended 85.0% of meetings"
     },
     {
       "id": "multi_class",
@@ -133,6 +133,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 6,
+      "laps": 16,
+      "total_seconds": 312.6,
+      "best_lap": 18.03,
+      "average_lap": 19.53,
+      "best10": 18.63
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

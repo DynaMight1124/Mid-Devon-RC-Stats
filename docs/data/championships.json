@@ -8,10 +8,10 @@
       "status": "In Progress",
       "is_current": true,
       "rule": "Best 4 Rounds To Count. Tie Break: Best Points",
-      "latest_meeting_id": 21418,
-      "latest_meeting_title": "26/27 Winter Series Round 1",
-      "latest_meeting_date": "04-Oct-2026",
-      "total_meetings_in_season": 1,
+      "latest_meeting_id": 21757,
+      "latest_meeting_title": "26/27 Winter Series Round 2",
+      "latest_meeting_date": "01-Nov-2026",
+      "total_meetings_in_season": 2,
       "classes": [
         {
           "name": "2WD Buggy",
@@ -24,37 +24,76 @@
             "R5",
             "R6"
           ],
-          "total_drivers": 38,
+          "total_drivers": 51,
           "podium": [
             {
               "pos": 1,
-              "driver": "Keith Halsey",
-              "driver_slug": "keith-halsey",
-              "points": 198,
+              "driver": "Jordan Newbery",
+              "driver_slug": "jordan-newbery",
+              "points": 397,
               "ability": "99%"
             },
             {
-              "pos": "=2",
-              "driver": "Martin Owen",
-              "driver_slug": "martin-owen",
-              "points": 196,
-              "ability": "98%"
+              "pos": 2,
+              "driver": "Keith Halsey",
+              "driver_slug": "keith-halsey",
+              "points": 389,
+              "ability": "97%"
             },
             {
-              "pos": "=2",
-              "driver": "Jordan Newbery",
-              "driver_slug": "jordan-newbery",
-              "points": 196,
-              "ability": "98%"
+              "pos": 3,
+              "driver": "Steve Ashton",
+              "driver_slug": "steve-ashton",
+              "points": 388,
+              "ability": "97%"
             }
           ],
           "standings": [
             {
               "pos": 1,
+              "driver": "Jordan Newbery",
+              "driver_slug": "jordan-newbery",
+              "ability": "99%",
+              "total_points": 397,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 196,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 201,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 2,
               "driver": "Keith Halsey",
               "driver_slug": "keith-halsey",
-              "ability": "99%",
-              "total_points": 198,
+              "ability": "97%",
+              "total_points": 389,
               "rounds": [
                 {
                   "round": "R1",
@@ -63,8 +102,8 @@
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 191,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -89,60 +128,21 @@
               ]
             },
             {
-              "pos": "=2",
-              "driver": "Martin Owen",
-              "driver_slug": "martin-owen",
-              "ability": "98%",
-              "total_points": 196,
+              "pos": 3,
+              "driver": "Steve Ashton",
+              "driver_slug": "steve-ashton",
+              "ability": "97%",
+              "total_points": 388,
               "rounds": [
                 {
                   "round": "R1",
-                  "points": 196,
+                  "points": 192,
                   "dropped": false
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": "=2",
-              "driver": "Jordan Newbery",
-              "driver_slug": "jordan-newbery",
-              "ability": "98%",
-              "total_points": 196,
-              "rounds": [
-                {
-                  "round": "R1",
                   "points": 196,
                   "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
                 },
                 {
                   "round": "R3",
@@ -168,6 +168,1098 @@
             },
             {
               "pos": 4,
+              "driver": "Gary Stocks",
+              "driver_slug": "gary-stocks",
+              "ability": "95%",
+              "total_points": 380,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 190,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 190,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 5,
+              "driver": "Phil Chapman",
+              "driver_slug": "phil-chapman",
+              "ability": "94%",
+              "total_points": 378,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 183,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 195,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 6,
+              "driver": "Dan Harding",
+              "driver_slug": "dan-harding",
+              "ability": "93%",
+              "total_points": 373,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 189,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 184,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 7,
+              "driver": "Sam Brown",
+              "driver_slug": "sam-brown",
+              "ability": "91%",
+              "total_points": 367,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 178,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 189,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 8,
+              "driver": "Ross Everill",
+              "driver_slug": "ross-everill",
+              "ability": "91%",
+              "total_points": 365,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 175,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 190,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 9,
+              "driver": "Paul Norris",
+              "driver_slug": "paul-norris",
+              "ability": "89%",
+              "total_points": 359,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 177,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 182,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 10,
+              "driver": "Harry Porter",
+              "driver_slug": "harry-porter",
+              "ability": "88%",
+              "total_points": 355,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 179,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 176,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 11,
+              "driver": "Jon Baker",
+              "driver_slug": "jon-baker",
+              "ability": "86%",
+              "total_points": 347,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 180,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 167,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 12,
+              "driver": "Daniel Hurrell",
+              "driver_slug": "daniel-hurrell",
+              "ability": "86%",
+              "total_points": 344,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 171,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 173,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 13,
+              "driver": "Carl Davis",
+              "driver_slug": "carl-davis",
+              "ability": "85%",
+              "total_points": 342,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 163,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 179,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 14,
+              "driver": "Terry Bates",
+              "driver_slug": "terry-bates",
+              "ability": "84%",
+              "total_points": 337,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 165,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 172,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 15,
+              "driver": "Paul Rose",
+              "driver_slug": "paul-rose",
+              "ability": "83%",
+              "total_points": 334,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 158,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 176,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 16,
+              "driver": "Michael Halsey",
+              "driver_slug": "michael-halsey",
+              "ability": "82%",
+              "total_points": 329,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 168,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 161,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 17,
+              "driver": "Chris Cooke",
+              "driver_slug": "chris-cooke",
+              "ability": "82%",
+              "total_points": 328,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 154,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 174,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 18,
+              "driver": "Ricky Newcombe",
+              "driver_slug": "ricky-newcombe",
+              "ability": "81%",
+              "total_points": 325,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 159,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 166,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 19,
+              "driver": "Andy Leach",
+              "driver_slug": "andy-leach",
+              "ability": "80%",
+              "total_points": 323,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 160,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 163,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 20,
+              "driver": "Martial Radford",
+              "driver_slug": "martial-radford",
+              "ability": "80%",
+              "total_points": 320,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 161,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 159,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 21,
+              "driver": "Iain Pollard",
+              "driver_slug": "iain-pollard",
+              "ability": "78%",
+              "total_points": 313,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 173,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 140,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 22,
+              "driver": "James Westmoreland",
+              "driver_slug": "james-westmoreland",
+              "ability": "76%",
+              "total_points": 307,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 147,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 160,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 23,
+              "driver": "Lee Bennetts",
+              "driver_slug": "lee-bennetts",
+              "ability": "76%",
+              "total_points": 307,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 150,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 157,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 24,
+              "driver": "Paul Hopkins",
+              "driver_slug": "paul-hopkins",
+              "ability": "74%",
+              "total_points": 298,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 152,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 146,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 25,
+              "driver": "Kev Dymond",
+              "driver_slug": "kev-dymond",
+              "ability": "73%",
+              "total_points": 292,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 144,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 148,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": "=26",
+              "driver": "Paul Duckmanton",
+              "driver_slug": "paul-duckmanton",
+              "ability": "71%",
+              "total_points": 284,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 140,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 144,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": "=26",
+              "driver": "Ashley Parry",
+              "driver_slug": "ashley-parry",
+              "ability": "71%",
+              "total_points": 284,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 140,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 144,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": "=26",
+              "driver": "Keith Jenkins",
+              "driver_slug": "keith-jenkins",
+              "ability": "71%",
+              "total_points": 284,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 140,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 144,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 29,
+              "driver": "Matt Martin",
+              "driver_slug": "matt-martin",
+              "ability": "67%",
+              "total_points": 268,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 136,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 132,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 30,
+              "driver": "Carl Rowe",
+              "driver_slug": "carl-rowe",
+              "ability": "62%",
+              "total_points": 249,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 131,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 118,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 31,
+              "driver": "Martin Owen",
+              "driver_slug": "martin-owen",
+              "ability": "98%",
+              "total_points": 196,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 196,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": "=32",
               "driver": "Charlie Anyon",
               "driver_slug": "charlie-anyon",
               "ability": "96%",
@@ -206,21 +1298,21 @@
               ]
             },
             {
-              "pos": 5,
-              "driver": "Steve Ashton",
-              "driver_slug": "steve-ashton",
+              "pos": "=32",
+              "driver": "Callum Mitchell",
+              "driver_slug": "callum-mitchell",
               "ability": "96%",
-              "total_points": 192,
+              "total_points": 193,
               "rounds": [
                 {
                   "round": "R1",
-                  "points": 192,
-                  "dropped": false
+                  "points": 0,
+                  "dropped": true
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 193,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -245,7 +1337,7 @@
               ]
             },
             {
-              "pos": 6,
+              "pos": 34,
               "driver": "Stuart Ball",
               "driver_slug": "stuart-ball",
               "ability": "95%",
@@ -284,684 +1376,21 @@
               ]
             },
             {
-              "pos": 7,
-              "driver": "Gary Stocks",
-              "driver_slug": "gary-stocks",
-              "ability": "95%",
-              "total_points": 190,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 190,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 8,
-              "driver": "Dan Harding",
-              "driver_slug": "dan-harding",
-              "ability": "94%",
-              "total_points": 189,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 189,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 9,
-              "driver": "Phil Chapman",
-              "driver_slug": "phil-chapman",
-              "ability": "91%",
-              "total_points": 183,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 183,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 10,
-              "driver": "Jon Baker",
-              "driver_slug": "jon-baker",
-              "ability": "90%",
-              "total_points": 180,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 180,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 11,
-              "driver": "Harry Porter",
-              "driver_slug": "harry-porter",
-              "ability": "89%",
-              "total_points": 179,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 179,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 12,
-              "driver": "Sam Brown",
-              "driver_slug": "sam-brown",
-              "ability": "89%",
-              "total_points": 178,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 178,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 13,
-              "driver": "Paul Norris",
-              "driver_slug": "paul-norris",
-              "ability": "88%",
-              "total_points": 177,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 177,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 14,
-              "driver": "Ross Everill",
-              "driver_slug": "ross-everill",
-              "ability": "87%",
-              "total_points": 175,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 175,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 15,
-              "driver": "Iain Pollard",
-              "driver_slug": "iain-pollard",
-              "ability": "86%",
-              "total_points": 173,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 173,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 16,
-              "driver": "Daniel Hurrell",
-              "driver_slug": "daniel-hurrell",
-              "ability": "85%",
-              "total_points": 171,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 171,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 17,
-              "driver": "Michael Halsey",
-              "driver_slug": "michael-halsey",
-              "ability": "84%",
-              "total_points": 168,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 168,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 18,
-              "driver": "Terry Bates",
-              "driver_slug": "terry-bates",
-              "ability": "82%",
-              "total_points": 165,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 165,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 19,
-              "driver": "Carl Davis",
-              "driver_slug": "carl-davis",
-              "ability": "81%",
-              "total_points": 163,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 163,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 20,
-              "driver": "Martial Radford",
-              "driver_slug": "martial-radford",
-              "ability": "80%",
-              "total_points": 161,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 161,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 21,
-              "driver": "Andy Leach",
-              "driver_slug": "andy-leach",
-              "ability": "80%",
-              "total_points": 160,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 160,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 22,
-              "driver": "Ricky Newcombe",
-              "driver_slug": "ricky-newcombe",
-              "ability": "79%",
-              "total_points": 159,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 159,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 23,
-              "driver": "Paul Rose",
-              "driver_slug": "paul-rose",
-              "ability": "79%",
-              "total_points": 158,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 158,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 24,
-              "driver": "Chris Cooke",
-              "driver_slug": "chris-cooke",
+              "pos": 35,
+              "driver": "Michael Julian",
+              "driver_slug": "michael-julian",
               "ability": "77%",
-              "total_points": 154,
+              "total_points": 155,
               "rounds": [
                 {
                   "round": "R1",
-                  "points": 154,
-                  "dropped": false
+                  "points": 0,
+                  "dropped": true
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 155,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -986,62 +1415,23 @@
               ]
             },
             {
-              "pos": 25,
-              "driver": "Paul Hopkins",
-              "driver_slug": "paul-hopkins",
-              "ability": "76%",
-              "total_points": 152,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 152,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 26,
-              "driver": "Lee Bennetts",
-              "driver_slug": "lee-bennetts",
+              "pos": 36,
+              "driver": "Simon Mills",
+              "driver_slug": "simon-mills",
               "ability": "75%",
               "total_points": 150,
               "rounds": [
                 {
                   "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
                   "points": 150,
                   "dropped": false
                 },
                 {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
                   "round": "R3",
                   "points": 0,
                   "dropped": true
@@ -1064,46 +1454,7 @@
               ]
             },
             {
-              "pos": "=27",
-              "driver": "James Westmoreland",
-              "driver_slug": "james-westmoreland",
-              "ability": "73%",
-              "total_points": 147,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 147,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": "=27",
+              "pos": 37,
               "driver": "Chris Law",
               "driver_slug": "chris-law",
               "ability": "73%",
@@ -1142,23 +1493,23 @@
               ]
             },
             {
-              "pos": 29,
-              "driver": "Kev Dymond",
-              "driver_slug": "kev-dymond",
+              "pos": 38,
+              "driver": "Mark Stocks",
+              "driver_slug": "mark-stocks",
               "ability": "72%",
               "total_points": 144,
               "rounds": [
                 {
                   "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
                   "points": 144,
                   "dropped": false
                 },
                 {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
                   "round": "R3",
                   "points": 0,
                   "dropped": true
@@ -1181,163 +1532,7 @@
               ]
             },
             {
-              "pos": "=30",
-              "driver": "Paul Duckmanton",
-              "driver_slug": "paul-duckmanton",
-              "ability": "70%",
-              "total_points": 140,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 140,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": "=30",
-              "driver": "Ashley Parry",
-              "driver_slug": "ashley-parry",
-              "ability": "70%",
-              "total_points": 140,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 140,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": "=30",
-              "driver": "Keith Jenkins",
-              "driver_slug": "keith-jenkins",
-              "ability": "70%",
-              "total_points": 140,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 140,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 33,
-              "driver": "Matt Martin",
-              "driver_slug": "matt-martin",
-              "ability": "68%",
-              "total_points": 136,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 136,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 34,
+              "pos": 39,
               "driver": "Jon Isaac",
               "driver_slug": "jon-isaac",
               "ability": "67%",
@@ -1376,21 +1571,21 @@
               ]
             },
             {
-              "pos": "=35",
-              "driver": "Carl Rowe",
-              "driver_slug": "carl-rowe",
-              "ability": "65%",
-              "total_points": 131,
+              "pos": 40,
+              "driver": "Edward Wenmouth",
+              "driver_slug": "edward-wenmouth",
+              "ability": "66%",
+              "total_points": 133,
               "rounds": [
                 {
                   "round": "R1",
-                  "points": 131,
-                  "dropped": false
+                  "points": 0,
+                  "dropped": true
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 133,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -1415,7 +1610,46 @@
               ]
             },
             {
-              "pos": "=35",
+              "pos": 41,
+              "driver": "Rod Mingo",
+              "driver_slug": "rod-mingo",
+              "ability": "66%",
+              "total_points": 132,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 132,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 42,
               "driver": "Matthew Jones",
               "driver_slug": "matthew-jones",
               "ability": "65%",
@@ -1454,7 +1688,124 @@
               ]
             },
             {
-              "pos": "=37",
+              "pos": 43,
+              "driver": "Alan Paynter",
+              "driver_slug": "alan-paynter",
+              "ability": "65%",
+              "total_points": 130,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 130,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 44,
+              "driver": "David Attiwell",
+              "driver_slug": "david-attiwell",
+              "ability": "64%",
+              "total_points": 129,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 129,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 45,
+              "driver": "Joe Bristow",
+              "driver_slug": "joe-bristow",
+              "ability": "64%",
+              "total_points": 128,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 128,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": "=46",
               "driver": "Mark Capon",
               "driver_slug": "mark-capon",
               "ability": "63%",
@@ -1493,7 +1844,7 @@
               ]
             },
             {
-              "pos": "=37",
+              "pos": "=46",
               "driver": "Simon Freeman",
               "driver_slug": "simon-freeman",
               "ability": "63%",
@@ -1508,6 +1859,162 @@
                   "round": "R2",
                   "points": 0,
                   "dropped": true
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 48,
+              "driver": "Dave Berry",
+              "driver_slug": "dave-berry",
+              "ability": "62%",
+              "total_points": 125,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 125,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 49,
+              "driver": "Paul Scrase",
+              "driver_slug": "paul-scrase",
+              "ability": "61%",
+              "total_points": 123,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 123,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 50,
+              "driver": "Dave Mills",
+              "driver_slug": "dave-mills",
+              "ability": "59%",
+              "total_points": 119,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 119,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 51,
+              "driver": "Nigel Julian",
+              "driver_slug": "nigel-julian",
+              "ability": "58%",
+              "total_points": 117,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 117,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -1699,33 +2206,189 @@
             "R5",
             "R6"
           ],
-          "total_drivers": 8,
+          "total_drivers": 12,
           "podium": [
             {
               "pos": 1,
-              "driver": "Jordan Newbery",
-              "driver_slug": "jordan-newbery",
-              "points": 201,
-              "ability": "100%"
+              "driver": "Jake Coombs",
+              "driver_slug": "jake-coombs",
+              "points": 391,
+              "ability": "97%"
             },
             {
               "pos": 2,
-              "driver": "Jake Coombs",
-              "driver_slug": "jake-coombs",
-              "points": 197,
-              "ability": "98%"
+              "driver": "Nathan Jarvis",
+              "driver_slug": "nathan-jarvis",
+              "points": 385,
+              "ability": "96%"
             },
             {
               "pos": 3,
-              "driver": "Nathan Jarvis",
-              "driver_slug": "nathan-jarvis",
-              "points": 195,
-              "ability": "97%"
+              "driver": "Jonathan May",
+              "driver_slug": "jonathan-may",
+              "points": 380,
+              "ability": "95%"
             }
           ],
           "standings": [
             {
               "pos": 1,
+              "driver": "Jake Coombs",
+              "driver_slug": "jake-coombs",
+              "ability": "97%",
+              "total_points": 391,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 197,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 194,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 2,
+              "driver": "Nathan Jarvis",
+              "driver_slug": "nathan-jarvis",
+              "ability": "96%",
+              "total_points": 385,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 195,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 190,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 3,
+              "driver": "Jonathan May",
+              "driver_slug": "jonathan-may",
+              "ability": "95%",
+              "total_points": 380,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 188,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 192,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 4,
+              "driver": "Barry Norris",
+              "driver_slug": "barry-norris",
+              "ability": "94%",
+              "total_points": 378,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 192,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 186,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 5,
               "driver": "Jordan Newbery",
               "driver_slug": "jordan-newbery",
               "ability": "100%",
@@ -1764,23 +2427,101 @@
               ]
             },
             {
-              "pos": 2,
-              "driver": "Jake Coombs",
-              "driver_slug": "jake-coombs",
+              "pos": 6,
+              "driver": "Keith Halsey",
+              "driver_slug": "keith-halsey",
+              "ability": "100%",
+              "total_points": 200,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 200,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 7,
+              "driver": "David Attiwell",
+              "driver_slug": "david-attiwell",
+              "ability": "99%",
+              "total_points": 198,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 198,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 8,
+              "driver": "Daniel Hurrell",
+              "driver_slug": "daniel-hurrell",
               "ability": "98%",
               "total_points": 197,
               "rounds": [
                 {
                   "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
                   "points": 197,
                   "dropped": false
                 },
                 {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
                   "round": "R3",
                   "points": 0,
                   "dropped": true
@@ -1803,46 +2544,7 @@
               ]
             },
             {
-              "pos": 3,
-              "driver": "Nathan Jarvis",
-              "driver_slug": "nathan-jarvis",
-              "ability": "97%",
-              "total_points": 195,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 195,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": "=4",
+              "pos": 9,
               "driver": "Dave McCarthy",
               "driver_slug": "dave-mccarthy",
               "ability": "96%",
@@ -1881,46 +2583,7 @@
               ]
             },
             {
-              "pos": "=4",
-              "driver": "Barry Norris",
-              "driver_slug": "barry-norris",
-              "ability": "96%",
-              "total_points": 192,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 192,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": "=6",
+              "pos": "=10",
               "driver": "Simon Freeman",
               "driver_slug": "simon-freeman",
               "ability": "94%",
@@ -1959,7 +2622,7 @@
               ]
             },
             {
-              "pos": "=6",
+              "pos": "=10",
               "driver": "Mark Martin",
               "driver_slug": "mark-martin",
               "ability": "94%",
@@ -1998,21 +2661,21 @@
               ]
             },
             {
-              "pos": "=6",
-              "driver": "Jonathan May",
-              "driver_slug": "jonathan-may",
+              "pos": "=10",
+              "driver": "Luke Coombs",
+              "driver_slug": "luke-coombs",
               "ability": "94%",
               "total_points": 188,
               "rounds": [
                 {
                   "round": "R1",
-                  "points": 188,
-                  "dropped": false
+                  "points": 0,
+                  "dropped": true
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 188,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -2049,28 +2712,28 @@
             "R5",
             "R6"
           ],
-          "total_drivers": 12,
+          "total_drivers": 18,
           "podium": [
             {
               "pos": 1,
               "driver": "Paul Field",
               "driver_slug": "paul-field",
-              "points": 201,
+              "points": 402,
               "ability": "100%"
             },
             {
               "pos": 2,
               "driver": "Gary Stocks",
               "driver_slug": "gary-stocks",
-              "points": 198,
+              "points": 396,
               "ability": "99%"
             },
             {
               "pos": 3,
               "driver": "Bryan Burrows",
               "driver_slug": "bryan-burrows",
-              "points": 196,
-              "ability": "98%"
+              "points": 387,
+              "ability": "96%"
             }
           ],
           "standings": [
@@ -2079,7 +2742,7 @@
               "driver": "Paul Field",
               "driver_slug": "paul-field",
               "ability": "100%",
-              "total_points": 201,
+              "total_points": 402,
               "rounds": [
                 {
                   "round": "R1",
@@ -2088,8 +2751,8 @@
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 201,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -2118,7 +2781,7 @@
               "driver": "Gary Stocks",
               "driver_slug": "gary-stocks",
               "ability": "99%",
-              "total_points": 198,
+              "total_points": 396,
               "rounds": [
                 {
                   "round": "R1",
@@ -2127,8 +2790,8 @@
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 198,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -2156,8 +2819,8 @@
               "pos": 3,
               "driver": "Bryan Burrows",
               "driver_slug": "bryan-burrows",
-              "ability": "98%",
-              "total_points": 196,
+              "ability": "96%",
+              "total_points": 387,
               "rounds": [
                 {
                   "round": "R1",
@@ -2166,8 +2829,8 @@
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 191,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -2192,11 +2855,50 @@
               ]
             },
             {
-              "pos": "=4",
+              "pos": 4,
+              "driver": "Dan Harding",
+              "driver_slug": "dan-harding",
+              "ability": "95%",
+              "total_points": 383,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 190,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 193,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 5,
               "driver": "Kev Dymond",
               "driver_slug": "kev-dymond",
-              "ability": "96%",
-              "total_points": 192,
+              "ability": "94%",
+              "total_points": 379,
               "rounds": [
                 {
                   "round": "R1",
@@ -2205,47 +2907,8 @@
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": "=4",
-              "driver": "Paul Duckmanton",
-              "driver_slug": "paul-duckmanton",
-              "ability": "96%",
-              "total_points": 192,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 192,
+                  "points": 187,
                   "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
                 },
                 {
                   "round": "R3",
@@ -2271,20 +2934,20 @@
             },
             {
               "pos": 6,
-              "driver": "Dan Harding",
-              "driver_slug": "dan-harding",
-              "ability": "95%",
-              "total_points": 190,
+              "driver": "Paul Duckmanton",
+              "driver_slug": "paul-duckmanton",
+              "ability": "92%",
+              "total_points": 370,
               "rounds": [
                 {
                   "round": "R1",
-                  "points": 190,
+                  "points": 192,
                   "dropped": false
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 178,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -2312,8 +2975,8 @@
               "pos": 7,
               "driver": "John Howe",
               "driver_slug": "john-howe",
-              "ability": "94%",
-              "total_points": 189,
+              "ability": "91%",
+              "total_points": 367,
               "rounds": [
                 {
                   "round": "R1",
@@ -2322,8 +2985,8 @@
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 178,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -2349,6 +3012,240 @@
             },
             {
               "pos": 8,
+              "driver": "Alan Stocks",
+              "driver_slug": "alan-stocks",
+              "ability": "91%",
+              "total_points": 366,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 184,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 182,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 9,
+              "driver": "Steve Hawkins",
+              "driver_slug": "steve-hawkins",
+              "ability": "88%",
+              "total_points": 353,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 182,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 171,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 10,
+              "driver": "Dave Mills",
+              "driver_slug": "dave-mills",
+              "ability": "88%",
+              "total_points": 353,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 180,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 173,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 11,
+              "driver": "Marc Biddiss",
+              "driver_slug": "marc-biddiss",
+              "ability": "86%",
+              "total_points": 347,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 178,
+                  "dropped": false
+                },
+                {
+                  "round": "R2",
+                  "points": 169,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 12,
+              "driver": "Jordan Newbery",
+              "driver_slug": "jordan-newbery",
+              "ability": "98%",
+              "total_points": 196,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 196,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 13,
+              "driver": "Chris Cooke",
+              "driver_slug": "chris-cooke",
+              "ability": "96%",
+              "total_points": 192,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 192,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 14,
               "driver": "Chris Law",
               "driver_slug": "chris-law",
               "ability": "93%",
@@ -2387,21 +3284,60 @@
               ]
             },
             {
-              "pos": 9,
-              "driver": "Alan Stocks",
-              "driver_slug": "alan-stocks",
+              "pos": 15,
+              "driver": "Mark Stocks",
+              "driver_slug": "mark-stocks",
+              "ability": "93%",
+              "total_points": 186,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 186,
+                  "dropped": false
+                },
+                {
+                  "round": "R3",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 16,
+              "driver": "Darren Banks",
+              "driver_slug": "darren-banks",
               "ability": "92%",
-              "total_points": 184,
+              "total_points": 185,
               "rounds": [
                 {
                   "round": "R1",
-                  "points": 184,
-                  "dropped": false
+                  "points": 0,
+                  "dropped": true
                 },
                 {
                   "round": "R2",
-                  "points": 0,
-                  "dropped": true
+                  "points": 185,
+                  "dropped": false
                 },
                 {
                   "round": "R3",
@@ -2426,99 +3362,60 @@
               ]
             },
             {
-              "pos": 10,
-              "driver": "Steve Hawkins",
-              "driver_slug": "steve-hawkins",
-              "ability": "91%",
-              "total_points": 182,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 182,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 11,
-              "driver": "Dave Mills",
-              "driver_slug": "dave-mills",
-              "ability": "90%",
-              "total_points": 180,
-              "rounds": [
-                {
-                  "round": "R1",
-                  "points": 180,
-                  "dropped": false
-                },
-                {
-                  "round": "R2",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R3",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R4",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R5",
-                  "points": 0,
-                  "dropped": true
-                },
-                {
-                  "round": "R6",
-                  "points": 0,
-                  "dropped": true
-                }
-              ]
-            },
-            {
-              "pos": 12,
-              "driver": "Marc Biddiss",
-              "driver_slug": "marc-biddiss",
+              "pos": 17,
+              "driver": "Martial Radford",
+              "driver_slug": "martial-radford",
               "ability": "89%",
               "total_points": 178,
               "rounds": [
                 {
                   "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
                   "points": 178,
                   "dropped": false
                 },
                 {
-                  "round": "R2",
+                  "round": "R3",
                   "points": 0,
                   "dropped": true
+                },
+                {
+                  "round": "R4",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R5",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R6",
+                  "points": 0,
+                  "dropped": true
+                }
+              ]
+            },
+            {
+              "pos": 18,
+              "driver": "Mark Bennett",
+              "driver_slug": "mark-bennett",
+              "ability": "85%",
+              "total_points": 171,
+              "rounds": [
+                {
+                  "round": "R1",
+                  "points": 0,
+                  "dropped": true
+                },
+                {
+                  "round": "R2",
+                  "points": 171,
+                  "dropped": false
                 },
                 {
                   "round": "R3",

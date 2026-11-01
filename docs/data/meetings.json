@@ -1,5 +1,44 @@
 [
   {
+    "id": 21757,
+    "date": "01-Nov-2026",
+    "title": "26/27 Winter Series Round 2",
+    "season": "26/27",
+    "drivers_count": 56,
+    "total_laps": 5195,
+    "races_count": 340,
+    "winners": {
+      "2WD Buggy": {
+        "driver": "Jordan Newbery",
+        "laps": 18,
+        "seconds": 301.62,
+        "result": "18 / 301.62"
+      },
+      "Stadium Trucks": {
+        "driver": "David Attiwell",
+        "laps": 17,
+        "seconds": 316.38,
+        "result": "17 / 316.38"
+      },
+      "Vintage / Rear Motor": {
+        "driver": "Paul Field",
+        "laps": 17,
+        "seconds": 309.77,
+        "result": "17 / 309.77"
+      }
+    },
+    "tqs": {
+      "2WD Buggy": "Jordan Newbery",
+      "Stadium Trucks": "Keith Halsey",
+      "Vintage / Rear Motor": "Paul Field"
+    },
+    "fastest_lap": {
+      "time": 15.33,
+      "driver": "Barry Norris",
+      "class": "Stadium Trucks"
+    }
+  },
+  {
     "id": 21418,
     "date": "04-Oct-2026",
     "title": "26/27 Winter Series Round 1",

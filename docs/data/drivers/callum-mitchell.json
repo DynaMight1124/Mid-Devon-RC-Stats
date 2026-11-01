@@ -4,28 +4,28 @@
   "summary": {
     "name": "Callum Mitchell",
     "slug": "callum-mitchell",
-    "meetings_count": 8,
-    "attendance_pct": 42.1,
-    "total_laps": 769,
+    "meetings_count": 9,
+    "attendance_pct": 45.0,
+    "total_laps": 857,
     "a_final_wins": 1,
     "a_final_podiums": 3,
-    "a_final_appearances": 8,
+    "a_final_appearances": 9,
     "a_final_rate": 100.0,
-    "a_final_podium_rate": 37.5,
-    "a_final_avg_pos": 5.0,
+    "a_final_podium_rate": 33.3,
+    "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
-      "2WD Buggy": 8
+      "2WD Buggy": 9
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 8,
-        "attendance_pct": 42.1,
-        "a_final_appearances": 8,
+        "meetings_count": 9,
+        "attendance_pct": 45.0,
+        "a_final_appearances": 9,
         "a_final_wins": 1,
         "a_final_podiums": 3,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 5.0,
-        "total_laps": 769,
+        "a_final_avg_pos": 5.2,
+        "total_laps": 857,
         "tqs": 2
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 12.47,
-    "metronome": 1.51,
+    "metronome": 1.53,
     "badges_count": 3
   },
   "badges": [
@@ -86,6 +86,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 7,
+      "laps": 14,
+      "total_seconds": 242.02,
+      "best_lap": 15.56,
+      "average_lap": 17.28,
+      "best10": 16.47
+    },
     {
       "meeting_id": 18077,
       "date": "07-Dec-2025",

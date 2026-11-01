@@ -1,0 +1,85 @@
+{
+  "name": "Mark Bennett",
+  "slug": "mark-bennett",
+  "summary": {
+    "name": "Mark Bennett",
+    "slug": "mark-bennett",
+    "meetings_count": 1,
+    "attendance_pct": 5.0,
+    "total_laps": 51,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 0,
+    "a_final_rate": 0.0,
+    "a_final_podium_rate": 0,
+    "a_final_avg_pos": null,
+    "a_finals_by_class": {
+      "Vintage / Rear Motor": 0
+    },
+    "by_class": {
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 5.0,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 51,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 20.66,
+    "metronome": 4.41,
+    "badges_count": 0
+  },
+  "badges": [],
+  "personal_bests": {
+    "best_laps_per_class": {
+      "Vintage / Rear Motor": 20.66
+    },
+    "best_runs_per_class": {
+      "Vintage / Rear Motor": {
+        "laps": 11,
+        "seconds": 286.03,
+        "result_str": "11 / 286.03",
+        "meeting_date": "01-Nov-2026"
+      }
+    },
+    "highest_finishes_per_class": {
+      "Vintage / Rear Motor": {
+        "final": "B Final",
+        "position": 6,
+        "rank": 16,
+        "meeting_date": "01-Nov-2026",
+        "meeting_title": "26/27 Winter Series Round 2"
+      }
+    },
+    "highest_quals_per_class": {
+      "Vintage / Rear Motor": 16
+    },
+    "best10_per_class": {
+      "Vintage / Rear Motor": 21.79
+    }
+  },
+  "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 6,
+      "laps": 11,
+      "total_seconds": 286.03,
+      "best_lap": 21.59,
+      "average_lap": 26.0,
+      "best10": 25.41
+    }
+  ]
+}

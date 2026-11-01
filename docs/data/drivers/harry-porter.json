@@ -4,13 +4,13 @@
   "summary": {
     "name": "Harry Porter",
     "slug": "harry-porter",
-    "meetings_count": 14,
-    "attendance_pct": 73.7,
-    "total_laps": 1596,
+    "meetings_count": 15,
+    "attendance_pct": 75.0,
+    "total_laps": 1685,
     "a_final_wins": 1,
     "a_final_podiums": 4,
     "a_final_appearances": 4,
-    "a_final_rate": 21.4,
+    "a_final_rate": 20.0,
     "a_final_podium_rate": 100.0,
     "a_final_avg_pos": 2.2,
     "a_finals_by_class": {
@@ -20,19 +20,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 14,
-        "attendance_pct": 73.7,
+        "meetings_count": 15,
+        "attendance_pct": 75.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 1194,
+        "total_laps": 1283,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 1,
-        "attendance_pct": 5.3,
+        "attendance_pct": 5.0,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 1,
@@ -43,7 +43,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 3,
-        "attendance_pct": 15.8,
+        "attendance_pct": 15.0,
         "a_final_appearances": 3,
         "a_final_wins": 1,
         "a_final_podiums": 3,
@@ -60,7 +60,7 @@
       "Stadium Trucks"
     ],
     "best_lap": 12.65,
-    "metronome": 1.69,
+    "metronome": 1.66,
     "badges_count": 3
   },
   "badges": [
@@ -74,7 +74,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 73.7% of meetings"
+      "desc": "Attended 75.0% of meetings"
     },
     {
       "id": "multi_class",
@@ -144,6 +144,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "B Final",
+      "position": 5,
+      "laps": 18,
+      "total_seconds": 315.64,
+      "best_lap": 16.38,
+      "average_lap": 17.53,
+      "best10": 16.66
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

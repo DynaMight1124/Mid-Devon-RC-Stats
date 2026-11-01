@@ -5,7 +5,7 @@
     "name": "Liam Galvin",
     "slug": "liam-galvin",
     "meetings_count": 8,
-    "attendance_pct": 42.1,
+    "attendance_pct": 40.0,
     "total_laps": 1049,
     "a_final_wins": 4,
     "a_final_podiums": 7,
@@ -20,7 +20,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 8,
-        "attendance_pct": 42.1,
+        "attendance_pct": 40.0,
         "a_final_appearances": 7,
         "a_final_wins": 2,
         "a_final_podiums": 4,
@@ -31,7 +31,7 @@
       },
       "4WD Buggy": {
         "meetings_count": 3,
-        "attendance_pct": 15.8,
+        "attendance_pct": 15.0,
         "a_final_appearances": 3,
         "a_final_wins": 2,
         "a_final_podiums": 3,

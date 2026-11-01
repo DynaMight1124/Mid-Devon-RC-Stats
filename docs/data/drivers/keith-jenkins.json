@@ -4,9 +4,9 @@
   "summary": {
     "name": "Keith Jenkins",
     "slug": "keith-jenkins",
-    "meetings_count": 17,
-    "attendance_pct": 89.5,
-    "total_laps": 1556,
+    "meetings_count": 18,
+    "attendance_pct": 90.0,
+    "total_laps": 1639,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 17,
-        "attendance_pct": 89.5,
+        "meetings_count": 18,
+        "attendance_pct": 90.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 1556,
+        "total_laps": 1639,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 12.59,
-    "metronome": 1.55,
+    "metronome": 1.54,
     "badges_count": 1
   },
   "badges": [
@@ -42,7 +42,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 89.5% of meetings"
+      "desc": "Attended 90.0% of meetings"
     }
   ],
   "personal_bests": {
@@ -74,6 +74,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "D Final",
+      "position": 3,
+      "laps": 17,
+      "total_seconds": 320.16,
+      "best_lap": 17.45,
+      "average_lap": 18.83,
+      "best10": 17.74
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

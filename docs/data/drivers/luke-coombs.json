@@ -4,23 +4,23 @@
   "summary": {
     "name": "Luke Coombs",
     "slug": "luke-coombs",
-    "meetings_count": 10,
-    "attendance_pct": 52.6,
-    "total_laps": 845,
+    "meetings_count": 11,
+    "attendance_pct": 55.0,
+    "total_laps": 920,
     "a_final_wins": 0,
     "a_final_podiums": 1,
-    "a_final_appearances": 7,
-    "a_final_rate": 70.0,
-    "a_final_podium_rate": 14.3,
-    "a_final_avg_pos": 4.4,
+    "a_final_appearances": 8,
+    "a_final_rate": 72.7,
+    "a_final_podium_rate": 12.5,
+    "a_final_avg_pos": 4.8,
     "a_finals_by_class": {
       "2WD Buggy": 0,
-      "Stadium Trucks": 7
+      "Stadium Trucks": 8
     },
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 1,
-        "attendance_pct": 5.3,
+        "attendance_pct": 5.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -30,14 +30,14 @@
         "tqs": 0
       },
       "Stadium Trucks": {
-        "meetings_count": 9,
-        "attendance_pct": 47.4,
-        "a_final_appearances": 7,
+        "meetings_count": 10,
+        "attendance_pct": 50.0,
+        "a_final_appearances": 8,
         "a_final_wins": 0,
         "a_final_podiums": 1,
-        "a_final_rate": 77.8,
-        "a_final_avg_pos": 4.4,
-        "total_laps": 751,
+        "a_final_rate": 80.0,
+        "a_final_avg_pos": 4.8,
+        "total_laps": 826,
         "tqs": 0
       }
     },
@@ -47,7 +47,7 @@
       "Stadium Trucks"
     ],
     "best_lap": 13.83,
-    "metronome": 1.54,
+    "metronome": 1.68,
     "badges_count": 1
   },
   "badges": [
@@ -103,6 +103,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 7,
+      "laps": 15,
+      "total_seconds": 315.03,
+      "best_lap": 17.85,
+      "average_lap": 21.0,
+      "best10": 19.51
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

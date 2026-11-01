@@ -5,7 +5,7 @@
     "name": "Adam Bedford",
     "slug": "adam-bedford",
     "meetings_count": 1,
-    "attendance_pct": 5.3,
+    "attendance_pct": 5.0,
     "total_laps": 76,
     "a_final_wins": 0,
     "a_final_podiums": 0,
@@ -19,7 +19,7 @@
     "by_class": {
       "Stadium Trucks": {
         "meetings_count": 1,
-        "attendance_pct": 5.3,
+        "attendance_pct": 5.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,

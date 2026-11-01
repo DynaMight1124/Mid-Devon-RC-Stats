@@ -1,0 +1,7144 @@
+{
+  "id": 21757,
+  "date": "01-Nov-2026",
+  "title": "26/27 Winter Series Round 2",
+  "venue_id": 1119,
+  "scraped_at": "2026-11-01T23:34:20Z",
+  "qualifying": [
+    {
+      "class": "Stadium Trucks",
+      "position": 1,
+      "driver": "Keith Halsey",
+      "best_run": "18 / 321.38",
+      "best_laps": 18,
+      "best_seconds": 321.38
+    },
+    {
+      "class": "Stadium Trucks",
+      "position": 2,
+      "driver": "Daniel Hurrell",
+      "best_run": "17 / 314.48",
+      "best_laps": 17,
+      "best_seconds": 314.48
+    },
+    {
+      "class": "Stadium Trucks",
+      "position": 3,
+      "driver": "David Attiwell",
+      "best_run": "16 / 301.82",
+      "best_laps": 16,
+      "best_seconds": 301.82
+    },
+    {
+      "class": "Stadium Trucks",
+      "position": 4,
+      "driver": "Jake Coombs",
+      "best_run": "16 / 305.94",
+      "best_laps": 16,
+      "best_seconds": 305.94
+    },
+    {
+      "class": "Stadium Trucks",
+      "position": 5,
+      "driver": "Jonathan May",
+      "best_run": "16 / 317.89",
+      "best_laps": 16,
+      "best_seconds": 317.89
+    },
+    {
+      "class": "Stadium Trucks",
+      "position": 6,
+      "driver": "Nathan Jarvis",
+      "best_run": "16 / 315.68",
+      "best_laps": 16,
+      "best_seconds": 315.68
+    },
+    {
+      "class": "Stadium Trucks",
+      "position": 7,
+      "driver": "Luke Coombs",
+      "best_run": "15 / 300.51",
+      "best_laps": 15,
+      "best_seconds": 300.51
+    },
+    {
+      "class": "Stadium Trucks",
+      "position": 8,
+      "driver": "Barry Norris",
+      "best_run": "15 / 311.48",
+      "best_laps": 15,
+      "best_seconds": 311.48
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 1,
+      "driver": "Paul Field",
+      "best_run": "17 / 307.39",
+      "best_laps": 17,
+      "best_seconds": 307.39
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 2,
+      "driver": "Gary Stocks",
+      "best_run": "17 / 319.17c",
+      "best_laps": 0,
+      "best_seconds": 0.0
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 3,
+      "driver": "Jordan Newbery",
+      "best_run": "17 / 311.21",
+      "best_laps": 17,
+      "best_seconds": 311.21
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 4,
+      "driver": "Dan Harding",
+      "best_run": "16 / 308.37",
+      "best_laps": 16,
+      "best_seconds": 308.37
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 5,
+      "driver": "Bryan Burrows",
+      "best_run": "16 / 315.68",
+      "best_laps": 16,
+      "best_seconds": 315.68
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 6,
+      "driver": "Chris Cooke",
+      "best_run": "16 / 315.29",
+      "best_laps": 16,
+      "best_seconds": 315.29
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 7,
+      "driver": "Mark Stocks",
+      "best_run": "15 / 300.31",
+      "best_laps": 15,
+      "best_seconds": 300.31
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 8,
+      "driver": "Kev Dymond",
+      "best_run": "15 / 303.03",
+      "best_laps": 15,
+      "best_seconds": 303.03
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 9,
+      "driver": "Darren Banks",
+      "best_run": "15 / 310.67",
+      "best_laps": 15,
+      "best_seconds": 310.67
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 10,
+      "driver": "Alan Stocks",
+      "best_run": "15 / 305.46",
+      "best_laps": 15,
+      "best_seconds": 305.46
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 11,
+      "driver": "John Howe",
+      "best_run": "15 / 308.07",
+      "best_laps": 15,
+      "best_seconds": 308.07
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 12,
+      "driver": "Martial Radford",
+      "best_run": "15 / 307.04",
+      "best_laps": 15,
+      "best_seconds": 307.04
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 13,
+      "driver": "Paul Duckmanton",
+      "best_run": "15 / 319.22",
+      "best_laps": 15,
+      "best_seconds": 319.22
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 14,
+      "driver": "Steve Hawkins",
+      "best_run": "15 / 320.63",
+      "best_laps": 15,
+      "best_seconds": 320.63
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 15,
+      "driver": "Dave Mills",
+      "best_run": "13 / 313.85",
+      "best_laps": 13,
+      "best_seconds": 313.85
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 16,
+      "driver": "Mark Bennett",
+      "best_run": "14 / 325.61",
+      "best_laps": 14,
+      "best_seconds": 325.61
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "position": 17,
+      "driver": "Marc Biddiss",
+      "best_run": "12 / 306.75",
+      "best_laps": 12,
+      "best_seconds": 306.75
+    },
+    {
+      "class": "2WD",
+      "position": 1,
+      "driver": "Jordan Newbery",
+      "best_run": "19 / 312.97",
+      "best_laps": 19,
+      "best_seconds": 312.97
+    },
+    {
+      "class": "2WD",
+      "position": 2,
+      "driver": "Callum Mitchell",
+      "best_run": "19 / 313.64",
+      "best_laps": 19,
+      "best_seconds": 313.64
+    },
+    {
+      "class": "2WD",
+      "position": 3,
+      "driver": "Steve Ashton",
+      "best_run": "19 / 315.01",
+      "best_laps": 19,
+      "best_seconds": 315.01
+    },
+    {
+      "class": "2WD",
+      "position": 4,
+      "driver": "Ross Everill",
+      "best_run": "18 / 304.35",
+      "best_laps": 18,
+      "best_seconds": 304.35
+    },
+    {
+      "class": "2WD",
+      "position": 5,
+      "driver": "Phil Chapman",
+      "best_run": "18 / 302.86",
+      "best_laps": 18,
+      "best_seconds": 302.86
+    },
+    {
+      "class": "2WD",
+      "position": 6,
+      "driver": "Gary Stocks",
+      "best_run": "18 / 305.33",
+      "best_laps": 18,
+      "best_seconds": 305.33
+    },
+    {
+      "class": "2WD",
+      "position": 7,
+      "driver": "Keith Halsey",
+      "best_run": "18 / 305.72",
+      "best_laps": 18,
+      "best_seconds": 305.72
+    },
+    {
+      "class": "2WD",
+      "position": 8,
+      "driver": "Sam Brown",
+      "best_run": "18 / 304.02",
+      "best_laps": 18,
+      "best_seconds": 304.02
+    },
+    {
+      "class": "2WD",
+      "position": 9,
+      "driver": "Dan Harding",
+      "best_run": "18 / 302.93",
+      "best_laps": 18,
+      "best_seconds": 302.93
+    },
+    {
+      "class": "2WD",
+      "position": 10,
+      "driver": "Paul Norris",
+      "best_run": "18 / 306.67",
+      "best_laps": 18,
+      "best_seconds": 306.67
+    },
+    {
+      "class": "2WD",
+      "position": 11,
+      "driver": "Carl Davis",
+      "best_run": "18 / 304.83",
+      "best_laps": 18,
+      "best_seconds": 304.83
+    },
+    {
+      "class": "2WD",
+      "position": 12,
+      "driver": "Chris Cooke",
+      "best_run": "18 / 307.94",
+      "best_laps": 18,
+      "best_seconds": 307.94
+    },
+    {
+      "class": "2WD",
+      "position": 13,
+      "driver": "Harry Porter",
+      "best_run": "18 / 310.68",
+      "best_laps": 18,
+      "best_seconds": 310.68
+    },
+    {
+      "class": "2WD",
+      "position": 14,
+      "driver": "Daniel Hurrell",
+      "best_run": "18 / 309.63",
+      "best_laps": 18,
+      "best_seconds": 309.63
+    },
+    {
+      "class": "2WD",
+      "position": 15,
+      "driver": "Paul Rose",
+      "best_run": "18 / 311.78",
+      "best_laps": 18,
+      "best_seconds": 311.78
+    },
+    {
+      "class": "2WD",
+      "position": 16,
+      "driver": "Terry Bates",
+      "best_run": "18 / 309.75",
+      "best_laps": 18,
+      "best_seconds": 309.75
+    },
+    {
+      "class": "2WD",
+      "position": 17,
+      "driver": "Ricky Newcombe",
+      "best_run": "18 / 332.49",
+      "best_laps": 18,
+      "best_seconds": 332.49
+    },
+    {
+      "class": "2WD",
+      "position": 18,
+      "driver": "Jon Baker",
+      "best_run": "17 / 301.43",
+      "best_laps": 17,
+      "best_seconds": 301.43
+    },
+    {
+      "class": "2WD",
+      "position": 19,
+      "driver": "Andy Leach",
+      "best_run": "18 / 314.98",
+      "best_laps": 18,
+      "best_seconds": 314.98
+    },
+    {
+      "class": "2WD",
+      "position": 20,
+      "driver": "James Westmoreland",
+      "best_run": "17 / 304.11",
+      "best_laps": 17,
+      "best_seconds": 304.11
+    },
+    {
+      "class": "2WD",
+      "position": 21,
+      "driver": "Lee Bennetts",
+      "best_run": "17 / 300.65",
+      "best_laps": 17,
+      "best_seconds": 300.65
+    },
+    {
+      "class": "2WD",
+      "position": 22,
+      "driver": "Martial Radford",
+      "best_run": "18 / 316.64",
+      "best_laps": 18,
+      "best_seconds": 316.64
+    },
+    {
+      "class": "2WD",
+      "position": 23,
+      "driver": "Michael Halsey",
+      "best_run": "17 / 300.32",
+      "best_laps": 17,
+      "best_seconds": 300.32
+    },
+    {
+      "class": "2WD",
+      "position": 24,
+      "driver": "Michael Julian",
+      "best_run": "17 / 305.90",
+      "best_laps": 17,
+      "best_seconds": 305.9
+    },
+    {
+      "class": "2WD",
+      "position": 25,
+      "driver": "Paul Hopkins",
+      "best_run": "17 / 303.39",
+      "best_laps": 17,
+      "best_seconds": 303.39
+    },
+    {
+      "class": "2WD",
+      "position": 26,
+      "driver": "Kev Dymond",
+      "best_run": "17 / 309.20",
+      "best_laps": 17,
+      "best_seconds": 309.2
+    },
+    {
+      "class": "2WD",
+      "position": 27,
+      "driver": "Simon Mills",
+      "best_run": "17 / 307.28",
+      "best_laps": 17,
+      "best_seconds": 307.28
+    },
+    {
+      "class": "2WD",
+      "position": 28,
+      "driver": "Paul Duckmanton",
+      "best_run": "17 / 310.80",
+      "best_laps": 17,
+      "best_seconds": 310.8
+    },
+    {
+      "class": "2WD",
+      "position": 29,
+      "driver": "Mark Stocks",
+      "best_run": "17 / 314.10",
+      "best_laps": 17,
+      "best_seconds": 314.1
+    },
+    {
+      "class": "2WD",
+      "position": 30,
+      "driver": "Iain Pollard",
+      "best_run": "17 / 316.91",
+      "best_laps": 17,
+      "best_seconds": 316.91
+    },
+    {
+      "class": "2WD",
+      "position": 31,
+      "driver": "Keith Jenkins",
+      "best_run": "17 / 310.82",
+      "best_laps": 17,
+      "best_seconds": 310.82
+    },
+    {
+      "class": "2WD",
+      "position": 32,
+      "driver": "Ashley Parry",
+      "best_run": "17 / 314.55",
+      "best_laps": 17,
+      "best_seconds": 314.55
+    },
+    {
+      "class": "2WD",
+      "position": 33,
+      "driver": "David Attiwell",
+      "best_run": "16 / 303.61",
+      "best_laps": 16,
+      "best_seconds": 303.61
+    },
+    {
+      "class": "2WD",
+      "position": 34,
+      "driver": "Edward Wenmouth",
+      "best_run": "17 / 318.28",
+      "best_laps": 17,
+      "best_seconds": 318.28
+    },
+    {
+      "class": "2WD",
+      "position": 35,
+      "driver": "Alan Paynter",
+      "best_run": "16 / 303.16",
+      "best_laps": 16,
+      "best_seconds": 303.16
+    },
+    {
+      "class": "2WD",
+      "position": 36,
+      "driver": "Matt Martin",
+      "best_run": "16 / 313.72",
+      "best_laps": 16,
+      "best_seconds": 313.72
+    },
+    {
+      "class": "2WD",
+      "position": 37,
+      "driver": "Rod Mingo",
+      "best_run": "16 / 304.02",
+      "best_laps": 16,
+      "best_seconds": 304.02
+    },
+    {
+      "class": "2WD",
+      "position": 38,
+      "driver": "Joe Bristow",
+      "best_run": "16 / 305.01",
+      "best_laps": 16,
+      "best_seconds": 305.01
+    },
+    {
+      "class": "2WD",
+      "position": 39,
+      "driver": "Dave Berry",
+      "best_run": "16 / 317.36",
+      "best_laps": 16,
+      "best_seconds": 317.36
+    },
+    {
+      "class": "2WD",
+      "position": 40,
+      "driver": "Paul Scrase",
+      "best_run": "15 / 302.13",
+      "best_laps": 15,
+      "best_seconds": 302.13
+    },
+    {
+      "class": "2WD",
+      "position": 41,
+      "driver": "Carl Rowe",
+      "best_run": "15 / 308.70",
+      "best_laps": 15,
+      "best_seconds": 308.7
+    },
+    {
+      "class": "2WD",
+      "position": 42,
+      "driver": "Dave Mills",
+      "best_run": "15 / 310.80",
+      "best_laps": 15,
+      "best_seconds": 310.8
+    },
+    {
+      "class": "2WD",
+      "position": 43,
+      "driver": "Nigel Julian",
+      "best_run": "12 / 301.24",
+      "best_laps": 12,
+      "best_seconds": 301.24
+    }
+  ],
+  "finals": [
+    {
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 1,
+      "car": 3,
+      "driver": "David Attiwell",
+      "laps": 17,
+      "total_seconds": 316.38,
+      "result_str": "17 / 316.38",
+      "average_lap": 18.61,
+      "best10": 18.34,
+      "best_lap": 17.67
+    },
+    {
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 2,
+      "car": 1,
+      "driver": "Keith Halsey",
+      "laps": 17,
+      "total_seconds": 319.16,
+      "result_str": "17 / 319.16",
+      "average_lap": 18.77,
+      "best10": 17.62,
+      "best_lap": 17.14
+    },
+    {
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 3,
+      "car": 2,
+      "driver": "Daniel Hurrell",
+      "laps": 17,
+      "total_seconds": 319.53,
+      "result_str": "17 / 319.53",
+      "average_lap": 18.79,
+      "best10": 17.54,
+      "best_lap": 17.13
+    },
+    {
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 4,
+      "car": 4,
+      "driver": "Jake Coombs",
+      "laps": 16,
+      "total_seconds": 304.86,
+      "result_str": "16 / 304.86",
+      "average_lap": 19.05,
+      "best10": 18.43,
+      "best_lap": 18.01
+    },
+    {
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 5,
+      "car": 5,
+      "driver": "Jonathan May",
+      "laps": 16,
+      "total_seconds": 305.11,
+      "result_str": "16 / 305.11",
+      "average_lap": 19.06,
+      "best10": 18.65,
+      "best_lap": 18.21
+    },
+    {
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 6,
+      "car": 6,
+      "driver": "Nathan Jarvis",
+      "laps": 16,
+      "total_seconds": 312.6,
+      "result_str": "16 / 312.60",
+      "average_lap": 19.53,
+      "best10": 18.63,
+      "best_lap": 18.03
+    },
+    {
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 7,
+      "car": 7,
+      "driver": "Luke Coombs",
+      "laps": 15,
+      "total_seconds": 315.03,
+      "result_str": "15 / 315.03",
+      "average_lap": 21.0,
+      "best10": 19.51,
+      "best_lap": 17.85
+    },
+    {
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 8,
+      "car": 8,
+      "driver": "Barry Norris",
+      "laps": 15,
+      "total_seconds": 320.54,
+      "result_str": "15 / 320.54",
+      "average_lap": 21.36,
+      "best10": 19.74,
+      "best_lap": 18.74
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "B Final",
+      "position": 1,
+      "car": 1,
+      "driver": "Alan Stocks",
+      "laps": 15,
+      "total_seconds": 300.17,
+      "result_str": "15 / 300.17",
+      "average_lap": 20.01,
+      "best10": 19.72,
+      "best_lap": 19.18
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "B Final",
+      "position": 2,
+      "car": 4,
+      "driver": "Paul Duckmanton",
+      "laps": 15,
+      "total_seconds": 309.59,
+      "result_str": "15 / 309.59",
+      "average_lap": 20.63,
+      "best10": 19.75,
+      "best_lap": 19.2
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "B Final",
+      "position": 3,
+      "car": 3,
+      "driver": "Martial Radford",
+      "laps": 15,
+      "total_seconds": 311.47,
+      "result_str": "15 / 311.47",
+      "average_lap": 20.76,
+      "best10": 19.61,
+      "best_lap": 19.06
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "B Final",
+      "position": 4,
+      "car": 2,
+      "driver": "John Howe",
+      "laps": 15,
+      "total_seconds": 317.46,
+      "result_str": "15 / 317.46",
+      "average_lap": 21.16,
+      "best10": 20.15,
+      "best_lap": 19.32
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "B Final",
+      "position": 5,
+      "car": 6,
+      "driver": "Dave Mills",
+      "laps": 13,
+      "total_seconds": 324.0,
+      "result_str": "13 / 324.00",
+      "average_lap": 24.92,
+      "best10": 23.56,
+      "best_lap": 21.63
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "B Final",
+      "position": 6,
+      "car": 7,
+      "driver": "Mark Bennett",
+      "laps": 11,
+      "total_seconds": 286.03,
+      "result_str": "11 / 286.03",
+      "average_lap": 26.0,
+      "best10": 25.41,
+      "best_lap": 21.59
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "B Final",
+      "position": 7,
+      "car": 8,
+      "driver": "Marc Biddiss",
+      "laps": 9,
+      "total_seconds": 220.51,
+      "result_str": "9 / 220.51",
+      "average_lap": 24.5,
+      "best10": null,
+      "best_lap": 21.28
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "B Final",
+      "position": 8,
+      "car": 5,
+      "driver": "Steve Hawkins",
+      "laps": 4,
+      "total_seconds": 83.52,
+      "result_str": "4 / 83.52",
+      "average_lap": 20.88,
+      "best10": null,
+      "best_lap": 19.78
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "A Final",
+      "position": 1,
+      "car": 1,
+      "driver": "Paul Field",
+      "laps": 17,
+      "total_seconds": 309.77,
+      "result_str": "17 / 309.77",
+      "average_lap": 18.22,
+      "best10": 17.82,
+      "best_lap": 17.38
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "A Final",
+      "position": 2,
+      "car": 2,
+      "driver": "Gary Stocks",
+      "laps": 0,
+      "total_seconds": 0.0,
+      "result_str": "16 / 301.02c",
+      "average_lap": 18.81,
+      "best10": 18.59,
+      "best_lap": 18.17
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "A Final",
+      "position": 3,
+      "car": 3,
+      "driver": "Jordan Newbery",
+      "laps": 16,
+      "total_seconds": 306.86,
+      "result_str": "16 / 306.86",
+      "average_lap": 19.17,
+      "best10": 18.16,
+      "best_lap": 17.77
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "A Final",
+      "position": 4,
+      "car": 6,
+      "driver": "Chris Cooke",
+      "laps": 16,
+      "total_seconds": 307.62,
+      "result_str": "16 / 307.62",
+      "average_lap": 19.22,
+      "best10": 18.41,
+      "best_lap": 17.76
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "A Final",
+      "position": 5,
+      "car": 4,
+      "driver": "Dan Harding",
+      "laps": 16,
+      "total_seconds": 312.72,
+      "result_str": "16 / 312.72",
+      "average_lap": 19.54,
+      "best10": 18.32,
+      "best_lap": 17.91
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "A Final",
+      "position": 6,
+      "car": 5,
+      "driver": "Bryan Burrows",
+      "laps": 15,
+      "total_seconds": 300.17,
+      "result_str": "15 / 300.17",
+      "average_lap": 20.01,
+      "best10": 18.66,
+      "best_lap": 17.93
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "A Final",
+      "position": 7,
+      "car": 8,
+      "driver": "Kev Dymond",
+      "laps": 15,
+      "total_seconds": 314.57,
+      "result_str": "15 / 314.57",
+      "average_lap": 20.97,
+      "best10": 19.55,
+      "best_lap": 18.47
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "A Final",
+      "position": 8,
+      "car": 9,
+      "driver": "Darren Banks",
+      "laps": 14,
+      "total_seconds": 296.97,
+      "result_str": "14 / 296.97",
+      "average_lap": 21.21,
+      "best10": 20.1,
+      "best_lap": 19.49
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "final": "A Final",
+      "position": 9,
+      "car": 7,
+      "driver": "Mark Stocks",
+      "laps": 14,
+      "total_seconds": 312.34,
+      "result_str": "14 / 312.34",
+      "average_lap": 22.31,
+      "best10": 20.89,
+      "best_lap": 19.39
+    },
+    {
+      "class": "2WD",
+      "final": "F Final",
+      "position": 1,
+      "car": 2,
+      "driver": "Dave Mills",
+      "laps": 15,
+      "total_seconds": 303.32,
+      "result_str": "15 / 303.32",
+      "average_lap": 20.22,
+      "best10": 19.99,
+      "best_lap": 19.58
+    },
+    {
+      "class": "2WD",
+      "final": "F Final",
+      "position": 2,
+      "car": 3,
+      "driver": "Nigel Julian",
+      "laps": 13,
+      "total_seconds": 316.87,
+      "result_str": "13 / 316.87",
+      "average_lap": 24.37,
+      "best10": 22.9,
+      "best_lap": 21.55
+    },
+    {
+      "class": "2WD",
+      "final": "F Final",
+      "position": 3,
+      "car": 1,
+      "driver": "Carl Rowe",
+      "laps": 0,
+      "total_seconds": 0.0,
+      "result_str": "0 / 0.00",
+      "average_lap": null,
+      "best10": null,
+      "best_lap": null
+    },
+    {
+      "class": "2WD",
+      "final": "E Final",
+      "position": 1,
+      "car": 5,
+      "driver": "Rod Mingo",
+      "laps": 16,
+      "total_seconds": 305.03,
+      "result_str": "16 / 305.03",
+      "average_lap": 19.06,
+      "best10": 18.22,
+      "best_lap": 17.64
+    },
+    {
+      "class": "2WD",
+      "final": "E Final",
+      "position": 2,
+      "car": 4,
+      "driver": "Matt Martin",
+      "laps": 16,
+      "total_seconds": 305.28,
+      "result_str": "16 / 305.28",
+      "average_lap": 19.08,
+      "best10": 18.31,
+      "best_lap": 17.74
+    },
+    {
+      "class": "2WD",
+      "final": "E Final",
+      "position": 3,
+      "car": 2,
+      "driver": "Edward Wenmouth",
+      "laps": 16,
+      "total_seconds": 305.74,
+      "result_str": "16 / 305.74",
+      "average_lap": 19.1,
+      "best10": 18.1,
+      "best_lap": 17.18
+    },
+    {
+      "class": "2WD",
+      "final": "E Final",
+      "position": 4,
+      "car": 6,
+      "driver": "Joe Bristow",
+      "laps": 16,
+      "total_seconds": 311.15,
+      "result_str": "16 / 311.15",
+      "average_lap": 19.44,
+      "best10": 18.62,
+      "best_lap": 18.08
+    },
+    {
+      "class": "2WD",
+      "final": "E Final",
+      "position": 5,
+      "car": 3,
+      "driver": "Alan Paynter",
+      "laps": 15,
+      "total_seconds": 301.16,
+      "result_str": "15 / 301.16",
+      "average_lap": 20.07,
+      "best10": 18.86,
+      "best_lap": 17.92
+    },
+    {
+      "class": "2WD",
+      "final": "E Final",
+      "position": 6,
+      "car": 7,
+      "driver": "Dave Berry",
+      "laps": 15,
+      "total_seconds": 308.76,
+      "result_str": "15 / 308.76",
+      "average_lap": 20.58,
+      "best10": 19.43,
+      "best_lap": 18.01
+    },
+    {
+      "class": "2WD",
+      "final": "E Final",
+      "position": 7,
+      "car": 8,
+      "driver": "Paul Scrase",
+      "laps": 14,
+      "total_seconds": 310.37,
+      "result_str": "14 / 310.37",
+      "average_lap": 22.16,
+      "best10": 19.98,
+      "best_lap": 18.31
+    },
+    {
+      "class": "2WD",
+      "final": "E Final",
+      "position": 8,
+      "car": 1,
+      "driver": "David Attiwell",
+      "laps": 6,
+      "total_seconds": 120.95,
+      "result_str": "6 / 120.95",
+      "average_lap": 20.15,
+      "best10": null,
+      "best_lap": 17.75
+    },
+    {
+      "class": "2WD",
+      "final": "D Final",
+      "position": 1,
+      "car": 3,
+      "driver": "Simon Mills",
+      "laps": 17,
+      "total_seconds": 303.2,
+      "result_str": "17 / 303.20",
+      "average_lap": 17.83,
+      "best10": 17.48,
+      "best_lap": 16.95
+    },
+    {
+      "class": "2WD",
+      "final": "D Final",
+      "position": 2,
+      "car": 8,
+      "driver": "Ashley Parry",
+      "laps": 17,
+      "total_seconds": 312.12,
+      "result_str": "17 / 312.12",
+      "average_lap": 18.36,
+      "best10": 17.61,
+      "best_lap": 17.32
+    },
+    {
+      "class": "2WD",
+      "final": "D Final",
+      "position": 3,
+      "car": 7,
+      "driver": "Keith Jenkins",
+      "laps": 17,
+      "total_seconds": 320.16,
+      "result_str": "17 / 320.16",
+      "average_lap": 18.83,
+      "best10": 17.74,
+      "best_lap": 17.45
+    },
+    {
+      "class": "2WD",
+      "final": "D Final",
+      "position": 4,
+      "car": 2,
+      "driver": "Kev Dymond",
+      "laps": 16,
+      "total_seconds": 305.51,
+      "result_str": "16 / 305.51",
+      "average_lap": 19.09,
+      "best10": 17.86,
+      "best_lap": 17.28
+    },
+    {
+      "class": "2WD",
+      "final": "D Final",
+      "position": 5,
+      "car": 5,
+      "driver": "Mark Stocks",
+      "laps": 16,
+      "total_seconds": 307.77,
+      "result_str": "16 / 307.77",
+      "average_lap": 19.23,
+      "best10": 18.32,
+      "best_lap": 17.71
+    },
+    {
+      "class": "2WD",
+      "final": "D Final",
+      "position": 6,
+      "car": 4,
+      "driver": "Paul Duckmanton",
+      "laps": 16,
+      "total_seconds": 311.41,
+      "result_str": "16 / 311.41",
+      "average_lap": 19.46,
+      "best10": 17.87,
+      "best_lap": 17.4
+    },
+    {
+      "class": "2WD",
+      "final": "D Final",
+      "position": 7,
+      "car": 1,
+      "driver": "Paul Hopkins",
+      "laps": 12,
+      "total_seconds": 219.2,
+      "result_str": "12 / 219.20",
+      "average_lap": 18.26,
+      "best10": 17.69,
+      "best_lap": 17.33
+    },
+    {
+      "class": "2WD",
+      "final": "D Final",
+      "position": 8,
+      "car": 6,
+      "driver": "Iain Pollard",
+      "laps": 5,
+      "total_seconds": 98.33,
+      "result_str": "5 / 98.33",
+      "average_lap": 19.66,
+      "best10": null,
+      "best_lap": 16.66
+    },
+    {
+      "class": "2WD",
+      "final": "C Final",
+      "position": 1,
+      "car": 2,
+      "driver": "Jon Baker",
+      "laps": 18,
+      "total_seconds": 314.13,
+      "result_str": "18 / 314.13",
+      "average_lap": 17.45,
+      "best10": 16.88,
+      "best_lap": 16.53
+    },
+    {
+      "class": "2WD",
+      "final": "C Final",
+      "position": 2,
+      "car": 7,
+      "driver": "Michael Halsey",
+      "laps": 18,
+      "total_seconds": 315.51,
+      "result_str": "18 / 315.51",
+      "average_lap": 17.52,
+      "best10": 16.65,
+      "best_lap": 16.31
+    },
+    {
+      "class": "2WD",
+      "final": "C Final",
+      "position": 3,
+      "car": 1,
+      "driver": "Ricky Newcombe",
+      "laps": 17,
+      "total_seconds": 303.37,
+      "result_str": "17 / 303.37",
+      "average_lap": 17.84,
+      "best10": 17.23,
+      "best_lap": 16.99
+    },
+    {
+      "class": "2WD",
+      "final": "C Final",
+      "position": 4,
+      "car": 3,
+      "driver": "Andy Leach",
+      "laps": 17,
+      "total_seconds": 310.75,
+      "result_str": "17 / 310.75",
+      "average_lap": 18.27,
+      "best10": 17.2,
+      "best_lap": 16.83
+    },
+    {
+      "class": "2WD",
+      "final": "C Final",
+      "position": 5,
+      "car": 6,
+      "driver": "Martial Radford",
+      "laps": 17,
+      "total_seconds": 311.12,
+      "result_str": "17 / 311.12",
+      "average_lap": 18.3,
+      "best10": 17.54,
+      "best_lap": 16.87
+    },
+    {
+      "class": "2WD",
+      "final": "C Final",
+      "position": 6,
+      "car": 4,
+      "driver": "James Westmoreland",
+      "laps": 17,
+      "total_seconds": 312.95,
+      "result_str": "17 / 312.95",
+      "average_lap": 18.4,
+      "best10": 17.44,
+      "best_lap": 17.02
+    },
+    {
+      "class": "2WD",
+      "final": "C Final",
+      "position": 7,
+      "car": 8,
+      "driver": "Michael Julian",
+      "laps": 16,
+      "total_seconds": 301.02,
+      "result_str": "16 / 301.02",
+      "average_lap": 18.81,
+      "best10": 17.72,
+      "best_lap": 17.23
+    },
+    {
+      "class": "2WD",
+      "final": "C Final",
+      "position": 8,
+      "car": 5,
+      "driver": "Lee Bennetts",
+      "laps": 16,
+      "total_seconds": 302.86,
+      "result_str": "16 / 302.86",
+      "average_lap": 18.92,
+      "best10": 17.14,
+      "best_lap": 16.64
+    },
+    {
+      "class": "2WD",
+      "final": "B Final",
+      "position": 1,
+      "car": 1,
+      "driver": "Dan Harding",
+      "laps": 18,
+      "total_seconds": 301.08,
+      "result_str": "18 / 301.08",
+      "average_lap": 16.72,
+      "best10": 16.49,
+      "best_lap": 16.06
+    },
+    {
+      "class": "2WD",
+      "final": "B Final",
+      "position": 2,
+      "car": 2,
+      "driver": "Paul Norris",
+      "laps": 18,
+      "total_seconds": 305.11,
+      "result_str": "18 / 305.11",
+      "average_lap": 16.95,
+      "best10": 16.62,
+      "best_lap": 16.16
+    },
+    {
+      "class": "2WD",
+      "final": "B Final",
+      "position": 3,
+      "car": 7,
+      "driver": "Paul Rose",
+      "laps": 18,
+      "total_seconds": 312.49,
+      "result_str": "18 / 312.49",
+      "average_lap": 17.36,
+      "best10": 17.01,
+      "best_lap": 16.6
+    },
+    {
+      "class": "2WD",
+      "final": "B Final",
+      "position": 4,
+      "car": 3,
+      "driver": "Carl Davis",
+      "laps": 18,
+      "total_seconds": 315.62,
+      "result_str": "18 / 315.62",
+      "average_lap": 17.53,
+      "best10": 16.69,
+      "best_lap": 16.16
+    },
+    {
+      "class": "2WD",
+      "final": "B Final",
+      "position": 5,
+      "car": 5,
+      "driver": "Harry Porter",
+      "laps": 18,
+      "total_seconds": 315.64,
+      "result_str": "18 / 315.64",
+      "average_lap": 17.53,
+      "best10": 16.66,
+      "best_lap": 16.38
+    },
+    {
+      "class": "2WD",
+      "final": "B Final",
+      "position": 6,
+      "car": 8,
+      "driver": "Terry Bates",
+      "laps": 17,
+      "total_seconds": 305.77,
+      "result_str": "17 / 305.77",
+      "average_lap": 17.98,
+      "best10": 17.02,
+      "best_lap": 16.56
+    },
+    {
+      "class": "2WD",
+      "final": "B Final",
+      "position": 7,
+      "car": 6,
+      "driver": "Daniel Hurrell",
+      "laps": 17,
+      "total_seconds": 312.05,
+      "result_str": "17 / 312.05",
+      "average_lap": 18.35,
+      "best10": 17.28,
+      "best_lap": 16.75
+    },
+    {
+      "class": "2WD",
+      "final": "B Final",
+      "position": 8,
+      "car": 4,
+      "driver": "Chris Cooke",
+      "laps": 6,
+      "total_seconds": 116.46,
+      "result_str": "6 / 116.46",
+      "average_lap": 19.41,
+      "best10": null,
+      "best_lap": 17.21
+    },
+    {
+      "class": "2WD",
+      "final": "A Final",
+      "position": 1,
+      "car": 1,
+      "driver": "Jordan Newbery",
+      "laps": 18,
+      "total_seconds": 301.62,
+      "result_str": "18 / 301.62",
+      "average_lap": 16.75,
+      "best10": 16.36,
+      "best_lap": 16.22
+    },
+    {
+      "class": "2WD",
+      "final": "A Final",
+      "position": 2,
+      "car": 5,
+      "driver": "Phil Chapman",
+      "laps": 0,
+      "total_seconds": 0.0,
+      "result_str": "18 / 305.34c",
+      "average_lap": 16.96,
+      "best10": 16.65,
+      "best_lap": 16.18
+    },
+    {
+      "class": "2WD",
+      "final": "A Final",
+      "position": 3,
+      "car": 3,
+      "driver": "Steve Ashton",
+      "laps": 18,
+      "total_seconds": 315.73,
+      "result_str": "18 / 315.73",
+      "average_lap": 17.54,
+      "best10": 16.33,
+      "best_lap": 16.04
+    },
+    {
+      "class": "2WD",
+      "final": "A Final",
+      "position": 4,
+      "car": 7,
+      "driver": "Keith Halsey",
+      "laps": 18,
+      "total_seconds": 319.17,
+      "result_str": "18 / 319.17",
+      "average_lap": 17.73,
+      "best10": 16.54,
+      "best_lap": 16.14
+    },
+    {
+      "class": "2WD",
+      "final": "A Final",
+      "position": 5,
+      "car": 8,
+      "driver": "Sam Brown",
+      "laps": 17,
+      "total_seconds": 303.14,
+      "result_str": "17 / 303.14",
+      "average_lap": 17.83,
+      "best10": 16.69,
+      "best_lap": 16.35
+    },
+    {
+      "class": "2WD",
+      "final": "A Final",
+      "position": 6,
+      "car": 6,
+      "driver": "Gary Stocks",
+      "laps": 17,
+      "total_seconds": 303.52,
+      "result_str": "17 / 303.52",
+      "average_lap": 17.85,
+      "best10": 16.68,
+      "best_lap": 16.24
+    },
+    {
+      "class": "2WD",
+      "final": "A Final",
+      "position": 7,
+      "car": 2,
+      "driver": "Callum Mitchell",
+      "laps": 14,
+      "total_seconds": 242.02,
+      "result_str": "14 / 242.02",
+      "average_lap": 17.28,
+      "best10": 16.47,
+      "best_lap": 15.56
+    },
+    {
+      "class": "2WD",
+      "final": "A Final",
+      "position": 8,
+      "car": 4,
+      "driver": "Ross Everill",
+      "laps": 13,
+      "total_seconds": 251.54,
+      "result_str": "13 / 251.54",
+      "average_lap": 19.34,
+      "best10": 16.65,
+      "best_lap": 16.17
+    }
+  ],
+  "heats": [
+    {
+      "class": "Stadium Trucks",
+      "driver": "Daniel Hurrell",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 17,
+      "total_seconds": 314.48,
+      "best10": 18.07,
+      "best_lap": 17.71
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Keith Halsey",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 17,
+      "total_seconds": 321.09,
+      "best10": 18.21,
+      "best_lap": 17.38
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Jake Coombs",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 306.23,
+      "best10": 18.96,
+      "best_lap": 18.47
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "David Attiwell",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 318.46,
+      "best10": 18.73,
+      "best_lap": 18.3
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Jonathan May",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 308.15,
+      "best10": 19.48,
+      "best_lap": 18.49
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Barry Norris",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 314.18,
+      "best10": 19.65,
+      "best_lap": 18.91
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Luke Coombs",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 318.07,
+      "best10": 20.33,
+      "best_lap": 18.95
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Nathan Jarvis",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 320.56,
+      "best10": 20.13,
+      "best_lap": 18.88
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Chris Cooke",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 308.66,
+      "best10": 19.94,
+      "best_lap": 19.62
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Darren Banks",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 314.75,
+      "best10": 20.38,
+      "best_lap": 20.0
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Martial Radford",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 305.19,
+      "best10": 20.68,
+      "best_lap": 19.76
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Alan Stocks",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 310.55,
+      "best10": 20.4,
+      "best_lap": 19.41
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Steve Hawkins",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 321.07,
+      "best10": 22.07,
+      "best_lap": 20.26
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Dave Mills",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 13,
+      "total_seconds": 314.61,
+      "best10": 23.33,
+      "best_lap": 21.58
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Marc Biddiss",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 12,
+      "total_seconds": 314.62,
+      "best10": 25.57,
+      "best_lap": 23.87
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Mark Bennett",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 12,
+      "total_seconds": 336.88,
+      "best10": 25.82,
+      "best_lap": 22.22
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Paul Field",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 17,
+      "total_seconds": 318.41,
+      "best10": 18.21,
+      "best_lap": 17.84
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Jordan Newbery",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 305.09,
+      "best10": 18.43,
+      "best_lap": 17.49
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Gary Stocks",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 307.1,
+      "best10": 18.71,
+      "best_lap": 18.38
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Mark Stocks",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 309.27,
+      "best10": 19.85,
+      "best_lap": 18.9
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "John Howe",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 316.29,
+      "best10": 20.68,
+      "best_lap": 20.39
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Bryan Burrows",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 317.02,
+      "best10": 19.52,
+      "best_lap": 18.78
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Kev Dymond",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 302.92,
+      "best10": 20.9,
+      "best_lap": 20.1
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Paul Duckmanton",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 304.71,
+      "best10": 20.99,
+      "best_lap": 19.92
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Dan Harding",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 3,
+      "total_seconds": 63.06,
+      "best10": null,
+      "best_lap": 19.39
+    },
+    {
+      "class": "2WD",
+      "driver": "Matt Martin",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 16,
+      "total_seconds": 313.72,
+      "best10": 18.53,
+      "best_lap": 17.64
+    },
+    {
+      "class": "2WD",
+      "driver": "Rod Mingo",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 307.57,
+      "best10": 19.26,
+      "best_lap": 18.69
+    },
+    {
+      "class": "2WD",
+      "driver": "Carl Rowe",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 313.85,
+      "best10": 19.87,
+      "best_lap": 19.31
+    },
+    {
+      "class": "2WD",
+      "driver": "Dave Mills",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 14,
+      "total_seconds": 306.15,
+      "best10": 20.66,
+      "best_lap": 19.77
+    },
+    {
+      "class": "2WD",
+      "driver": "Joe Bristow",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 13,
+      "total_seconds": 261.3,
+      "best10": 19.67,
+      "best_lap": 19.18
+    },
+    {
+      "class": "2WD",
+      "driver": "Nigel Julian",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 11,
+      "total_seconds": 300.51,
+      "best10": 26.59,
+      "best_lap": 23.87
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Scrase",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 0,
+      "total_seconds": 0.0,
+      "best10": null,
+      "best_lap": null
+    },
+    {
+      "class": "2WD",
+      "driver": "Lee Bennetts",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 308.95,
+      "best10": 17.68,
+      "best_lap": 17.4
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Duckmanton",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 303.16,
+      "best10": 18.56,
+      "best_lap": 18.2
+    },
+    {
+      "class": "2WD",
+      "driver": "Ashley Parry",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 303.41,
+      "best10": 17.98,
+      "best_lap": 17.62
+    },
+    {
+      "class": "2WD",
+      "driver": "Keith Jenkins",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 304.42,
+      "best10": 18.34,
+      "best_lap": 17.84
+    },
+    {
+      "class": "2WD",
+      "driver": "Kev Dymond",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 306.17,
+      "best10": 17.78,
+      "best_lap": 16.87
+    },
+    {
+      "class": "2WD",
+      "driver": "Alan Paynter",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 15,
+      "total_seconds": 306.29,
+      "best10": 19.2,
+      "best_lap": 18.17
+    },
+    {
+      "class": "2WD",
+      "driver": "Dave Berry",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 15,
+      "total_seconds": 311.13,
+      "best10": 19.41,
+      "best_lap": 18.87
+    },
+    {
+      "class": "2WD",
+      "driver": "Ricky Newcombe",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 312.33,
+      "best10": 17.84,
+      "best_lap": 17.18
+    },
+    {
+      "class": "2WD",
+      "driver": "David Attiwell",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 16,
+      "total_seconds": 303.61,
+      "best10": 17.98,
+      "best_lap": 17.48
+    },
+    {
+      "class": "2WD",
+      "driver": "Mark Stocks",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 16,
+      "total_seconds": 311.08,
+      "best10": 18.69,
+      "best_lap": 18.4
+    },
+    {
+      "class": "2WD",
+      "driver": "James Westmoreland",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 16,
+      "total_seconds": 312.86,
+      "best10": 18.12,
+      "best_lap": 17.62
+    },
+    {
+      "class": "2WD",
+      "driver": "Edward Wenmouth",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 15,
+      "total_seconds": 308.96,
+      "best10": 18.8,
+      "best_lap": 17.51
+    },
+    {
+      "class": "2WD",
+      "driver": "Simon Mills",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 14,
+      "total_seconds": 304.94,
+      "best10": 19.32,
+      "best_lap": 17.67
+    },
+    {
+      "class": "2WD",
+      "driver": "Chris Cooke",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 9,
+      "total_seconds": 181.43,
+      "best10": null,
+      "best_lap": 16.47
+    },
+    {
+      "class": "2WD",
+      "driver": "Carl Davis",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 301.04,
+      "best10": 17.39,
+      "best_lap": 17.07
+    },
+    {
+      "class": "2WD",
+      "driver": "Terry Bates",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 304.3,
+      "best10": 17.0,
+      "best_lap": 16.82
+    },
+    {
+      "class": "2WD",
+      "driver": "Andy Leach",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 309.35,
+      "best10": 17.47,
+      "best_lap": 17.13
+    },
+    {
+      "class": "2WD",
+      "driver": "Michael Julian",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 313.12,
+      "best10": 17.92,
+      "best_lap": 17.43
+    },
+    {
+      "class": "2WD",
+      "driver": "Martial Radford",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 16,
+      "total_seconds": 301.89,
+      "best10": 18.09,
+      "best_lap": 17.94
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Hopkins",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 16,
+      "total_seconds": 302.19,
+      "best10": 17.74,
+      "best_lap": 17.22
+    },
+    {
+      "class": "2WD",
+      "driver": "Michael Halsey",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 8,
+      "total_seconds": 155.91,
+      "best10": null,
+      "best_lap": 17.11
+    },
+    {
+      "class": "2WD",
+      "driver": "Ross Everill",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 304.35,
+      "best10": 16.56,
+      "best_lap": 16.16
+    },
+    {
+      "class": "2WD",
+      "driver": "Sam Brown",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 306.44,
+      "best10": 16.81,
+      "best_lap": 16.21
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Rose",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 311.78,
+      "best10": 16.69,
+      "best_lap": 16.39
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Norris",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 315.55,
+      "best10": 16.8,
+      "best_lap": 16.62
+    },
+    {
+      "class": "2WD",
+      "driver": "Daniel Hurrell",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 316.7,
+      "best10": 16.78,
+      "best_lap": 16.33
+    },
+    {
+      "class": "2WD",
+      "driver": "Harry Porter",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 17,
+      "total_seconds": 300.55,
+      "best10": 16.77,
+      "best_lap": 16.32
+    },
+    {
+      "class": "2WD",
+      "driver": "Iain Pollard",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 16,
+      "total_seconds": 306.78,
+      "best10": 17.53,
+      "best_lap": 17.06
+    },
+    {
+      "class": "2WD",
+      "driver": "Jordan Newbery",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 302.68,
+      "best10": 16.22,
+      "best_lap": 15.85
+    },
+    {
+      "class": "2WD",
+      "driver": "Gary Stocks",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 305.33,
+      "best10": 16.73,
+      "best_lap": 16.5
+    },
+    {
+      "class": "2WD",
+      "driver": "Callum Mitchell",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 307.97,
+      "best10": 16.37,
+      "best_lap": 15.87
+    },
+    {
+      "class": "2WD",
+      "driver": "Keith Halsey",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 308.98,
+      "best10": 16.58,
+      "best_lap": 16.24
+    },
+    {
+      "class": "2WD",
+      "driver": "Jon Baker",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 17,
+      "total_seconds": 301.57,
+      "best10": 16.92,
+      "best_lap": 16.45
+    },
+    {
+      "class": "2WD",
+      "driver": "Steve Ashton",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 17,
+      "total_seconds": 304.16,
+      "best10": 16.58,
+      "best_lap": 16.04
+    },
+    {
+      "class": "2WD",
+      "driver": "Dan Harding",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 17,
+      "total_seconds": 305.22,
+      "best10": 16.77,
+      "best_lap": 16.45
+    },
+    {
+      "class": "2WD",
+      "driver": "Phil Chapman",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 17,
+      "total_seconds": 306.27,
+      "best10": 16.87,
+      "best_lap": 16.41
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Keith Halsey",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 17,
+      "total_seconds": 310.56,
+      "best10": 17.42,
+      "best_lap": 17.11
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Daniel Hurrell",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 17,
+      "total_seconds": 316.82,
+      "best10": 17.79,
+      "best_lap": 17.27
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "David Attiwell",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 301.82,
+      "best10": 18.3,
+      "best_lap": 17.98
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Jake Coombs",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 308.57,
+      "best10": 18.59,
+      "best_lap": 18.14
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Nathan Jarvis",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 318.34,
+      "best10": 18.73,
+      "best_lap": 18.14
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Jonathan May",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 302.22,
+      "best10": 18.79,
+      "best_lap": 18.26
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Luke Coombs",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 316.94,
+      "best10": 19.91,
+      "best_lap": 19.43
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Barry Norris",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 14,
+      "total_seconds": 311.76,
+      "best10": 20.47,
+      "best_lap": 18.64
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Alan Stocks",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 308.77,
+      "best10": 19.53,
+      "best_lap": 19.13
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Darren Banks",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 310.67,
+      "best10": 20.04,
+      "best_lap": 19.55
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Chris Cooke",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 305.06,
+      "best10": 19.35,
+      "best_lap": 18.56
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Steve Hawkins",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 305.65,
+      "best10": 21.31,
+      "best_lap": 20.12
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Martial Radford",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 307.28,
+      "best10": 20.49,
+      "best_lap": 19.58
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Dave Mills",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 13,
+      "total_seconds": 313.85,
+      "best10": 23.42,
+      "best_lap": 21.42
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Mark Bennett",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 13,
+      "total_seconds": 326.3,
+      "best10": 24.07,
+      "best_lap": 21.52
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Marc Biddiss",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 12,
+      "total_seconds": 306.75,
+      "best10": 24.88,
+      "best_lap": 22.17
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Paul Field",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 17,
+      "total_seconds": 313.65,
+      "best10": 18.12,
+      "best_lap": 17.69
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Jordan Newbery",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 304.18,
+      "best10": 18.31,
+      "best_lap": 17.8
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Gary Stocks",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 306.48,
+      "best10": 18.76,
+      "best_lap": 18.21
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Dan Harding",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 308.37,
+      "best10": 18.89,
+      "best_lap": 18.43
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Bryan Burrows",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 319.79,
+      "best10": 19.54,
+      "best_lap": 19.22
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Mark Stocks",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 301.28,
+      "best10": 19.35,
+      "best_lap": 18.94
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "John Howe",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 311.37,
+      "best10": 20.31,
+      "best_lap": 19.6
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Paul Duckmanton",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 303.24,
+      "best10": 20.19,
+      "best_lap": 19.35
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Kev Dymond",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 7,
+      "total_seconds": 164.4,
+      "best10": null,
+      "best_lap": 20.34
+    },
+    {
+      "class": "2WD",
+      "driver": "Matt Martin",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 283.18,
+      "best10": 18.1,
+      "best_lap": 17.66
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Scrase",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 312.55,
+      "best10": 20.09,
+      "best_lap": 19.28
+    },
+    {
+      "class": "2WD",
+      "driver": "Dave Mills",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 14,
+      "total_seconds": 301.17,
+      "best10": 20.26,
+      "best_lap": 19.0
+    },
+    {
+      "class": "2WD",
+      "driver": "Rod Mingo",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 14,
+      "total_seconds": 311.98,
+      "best10": 19.03,
+      "best_lap": 17.79
+    },
+    {
+      "class": "2WD",
+      "driver": "Carl Rowe",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 14,
+      "total_seconds": 312.31,
+      "best10": 20.97,
+      "best_lap": 19.14
+    },
+    {
+      "class": "2WD",
+      "driver": "Nigel Julian",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 12,
+      "total_seconds": 301.62,
+      "best10": 24.61,
+      "best_lap": 22.45
+    },
+    {
+      "class": "2WD",
+      "driver": "Joe Bristow",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 0,
+      "total_seconds": 0.0,
+      "best10": null,
+      "best_lap": null
+    },
+    {
+      "class": "2WD",
+      "driver": "Lee Bennetts",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 313.81,
+      "best10": 17.45,
+      "best_lap": 16.73
+    },
+    {
+      "class": "2WD",
+      "driver": "Kev Dymond",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 301.55,
+      "best10": 17.79,
+      "best_lap": 16.93
+    },
+    {
+      "class": "2WD",
+      "driver": "Keith Jenkins",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 302.81,
+      "best10": 18.0,
+      "best_lap": 17.39
+    },
+    {
+      "class": "2WD",
+      "driver": "Ashley Parry",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 307.17,
+      "best10": 17.47,
+      "best_lap": 16.8
+    },
+    {
+      "class": "2WD",
+      "driver": "Alan Paynter",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 308.08,
+      "best10": 18.62,
+      "best_lap": 17.59
+    },
+    {
+      "class": "2WD",
+      "driver": "Dave Berry",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 15,
+      "total_seconds": 309.72,
+      "best10": 18.75,
+      "best_lap": 18.2
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Duckmanton",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 0,
+      "total_seconds": 0.0,
+      "best10": null,
+      "best_lap": null
+    },
+    {
+      "class": "2WD",
+      "driver": "Ricky Newcombe",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 303.56,
+      "best10": 17.6,
+      "best_lap": 17.05
+    },
+    {
+      "class": "2WD",
+      "driver": "James Westmoreland",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 312.85,
+      "best10": 17.46,
+      "best_lap": 16.87
+    },
+    {
+      "class": "2WD",
+      "driver": "Mark Stocks",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 314.1,
+      "best10": 17.91,
+      "best_lap": 17.61
+    },
+    {
+      "class": "2WD",
+      "driver": "Simon Mills",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 16,
+      "total_seconds": 301.67,
+      "best10": 17.89,
+      "best_lap": 17.5
+    },
+    {
+      "class": "2WD",
+      "driver": "Edward Wenmouth",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 16,
+      "total_seconds": 305.49,
+      "best10": 17.79,
+      "best_lap": 17.28
+    },
+    {
+      "class": "2WD",
+      "driver": "David Attiwell",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 16,
+      "total_seconds": 311.06,
+      "best10": 17.77,
+      "best_lap": 17.2
+    },
+    {
+      "class": "2WD",
+      "driver": "Chris Cooke",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 13,
+      "total_seconds": 234.45,
+      "best10": 16.73,
+      "best_lap": 16.07
+    },
+    {
+      "class": "2WD",
+      "driver": "Terry Bates",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 18,
+      "total_seconds": 309.75,
+      "best10": 17.0,
+      "best_lap": 16.55
+    },
+    {
+      "class": "2WD",
+      "driver": "Carl Davis",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 18,
+      "total_seconds": 315.15,
+      "best10": 16.79,
+      "best_lap": 16.47
+    },
+    {
+      "class": "2WD",
+      "driver": "Michael Julian",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 305.9,
+      "best10": 17.68,
+      "best_lap": 17.32
+    },
+    {
+      "class": "2WD",
+      "driver": "Andy Leach",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 306.23,
+      "best10": 17.41,
+      "best_lap": 17.07
+    },
+    {
+      "class": "2WD",
+      "driver": "Martial Radford",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 16,
+      "total_seconds": 304.64,
+      "best10": 17.37,
+      "best_lap": 17.07
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Hopkins",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 14,
+      "total_seconds": 273.81,
+      "best10": 18.24,
+      "best_lap": 17.44
+    },
+    {
+      "class": "2WD",
+      "driver": "Michael Halsey",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 8,
+      "total_seconds": 142.72,
+      "best10": null,
+      "best_lap": 17.04
+    },
+    {
+      "class": "2WD",
+      "driver": "Ross Everill",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 306.39,
+      "best10": 16.47,
+      "best_lap": 16.23
+    },
+    {
+      "class": "2WD",
+      "driver": "Sam Brown",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 310.59,
+      "best10": 16.58,
+      "best_lap": 16.22
+    },
+    {
+      "class": "2WD",
+      "driver": "Harry Porter",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 310.93,
+      "best10": 16.9,
+      "best_lap": 16.78
+    },
+    {
+      "class": "2WD",
+      "driver": "Daniel Hurrell",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 313.2,
+      "best10": 16.87,
+      "best_lap": 16.5
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Rose",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 17,
+      "total_seconds": 302.25,
+      "best10": 16.82,
+      "best_lap": 16.58
+    },
+    {
+      "class": "2WD",
+      "driver": "Iain Pollard",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 16,
+      "total_seconds": 300.06,
+      "best10": 17.47,
+      "best_lap": 16.58
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Norris",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 16,
+      "total_seconds": 305.03,
+      "best10": 16.66,
+      "best_lap": 15.96
+    },
+    {
+      "class": "2WD",
+      "driver": "Jordan Newbery",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 19,
+      "total_seconds": 314.6,
+      "best10": 16.23,
+      "best_lap": 16.15
+    },
+    {
+      "class": "2WD",
+      "driver": "Steve Ashton",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 19,
+      "total_seconds": 315.01,
+      "best10": 16.1,
+      "best_lap": 15.78
+    },
+    {
+      "class": "2WD",
+      "driver": "Keith Halsey",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 305.72,
+      "best10": 16.42,
+      "best_lap": 15.97
+    },
+    {
+      "class": "2WD",
+      "driver": "Phil Chapman",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 306.11,
+      "best10": 16.69,
+      "best_lap": 16.38
+    },
+    {
+      "class": "2WD",
+      "driver": "Gary Stocks",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 306.94,
+      "best10": 16.62,
+      "best_lap": 16.46
+    },
+    {
+      "class": "2WD",
+      "driver": "Dan Harding",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 309.19,
+      "best10": 16.67,
+      "best_lap": 16.45
+    },
+    {
+      "class": "2WD",
+      "driver": "Callum Mitchell",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 309.44,
+      "best10": 16.18,
+      "best_lap": 15.92
+    },
+    {
+      "class": "2WD",
+      "driver": "Jon Baker",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 17,
+      "total_seconds": 306.84,
+      "best10": 16.52,
+      "best_lap": 16.12
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Daniel Hurrell",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 17,
+      "total_seconds": 315.3,
+      "best10": 17.5,
+      "best_lap": 17.03
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "David Attiwell",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 313.64,
+      "best10": 18.49,
+      "best_lap": 17.84
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Jake Coombs",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 315.08,
+      "best10": 18.86,
+      "best_lap": 18.24
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Jonathan May",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 320.0,
+      "best10": 18.98,
+      "best_lap": 18.16
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Luke Coombs",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 300.51,
+      "best10": 19.12,
+      "best_lap": 18.15
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Keith Halsey",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 300.73,
+      "best10": 17.62,
+      "best_lap": 17.29
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Nathan Jarvis",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 306.04,
+      "best10": 19.08,
+      "best_lap": 18.27
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Barry Norris",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 311.48,
+      "best10": 19.89,
+      "best_lap": 18.73
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Chris Cooke",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 315.29,
+      "best10": 19.13,
+      "best_lap": 18.76
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Alan Stocks",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 305.46,
+      "best10": 19.34,
+      "best_lap": 18.85
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Martial Radford",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 308.69,
+      "best10": 19.64,
+      "best_lap": 18.96
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Steve Hawkins",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 300.39,
+      "best10": 20.52,
+      "best_lap": 20.05
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Darren Banks",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 319.02,
+      "best10": 20.93,
+      "best_lap": 19.15
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Dave Mills",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 13,
+      "total_seconds": 314.96,
+      "best10": 23.02,
+      "best_lap": 21.38
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Marc Biddiss",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 12,
+      "total_seconds": 315.81,
+      "best10": 25.14,
+      "best_lap": 22.94
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Mark Bennett",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 1,
+      "total_seconds": 20.99,
+      "best10": null,
+      "best_lap": 20.99
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Paul Field",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 17,
+      "total_seconds": 307.39,
+      "best10": 17.86,
+      "best_lap": 17.46
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Jordan Newbery",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 17,
+      "total_seconds": 311.21,
+      "best10": 17.8,
+      "best_lap": 17.58
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Gary Stocks",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 301.3,
+      "best10": 18.35,
+      "best_lap": 18.13
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Dan Harding",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 309.84,
+      "best10": 18.88,
+      "best_lap": 18.43
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Bryan Burrows",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 301.54,
+      "best10": 19.14,
+      "best_lap": 18.49
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Kev Dymond",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 303.17,
+      "best10": 19.54,
+      "best_lap": 18.56
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "John Howe",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 310.25,
+      "best10": 19.89,
+      "best_lap": 19.51
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Paul Duckmanton",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 319.22,
+      "best10": 20.32,
+      "best_lap": 19.4
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Mark Stocks",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 8,
+      "total_seconds": 160.11,
+      "best10": null,
+      "best_lap": 18.87
+    },
+    {
+      "class": "2WD",
+      "driver": "Rod Mingo",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 16,
+      "total_seconds": 308.26,
+      "best10": 18.12,
+      "best_lap": 17.72
+    },
+    {
+      "class": "2WD",
+      "driver": "Joe Bristow",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 16,
+      "total_seconds": 316.88,
+      "best10": 18.91,
+      "best_lap": 18.2
+    },
+    {
+      "class": "2WD",
+      "driver": "Matt Martin",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 303.85,
+      "best10": 17.87,
+      "best_lap": 17.35
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Scrase",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 306.51,
+      "best10": 19.64,
+      "best_lap": 19.06
+    },
+    {
+      "class": "2WD",
+      "driver": "Dave Mills",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 317.84,
+      "best10": 20.46,
+      "best_lap": 19.67
+    },
+    {
+      "class": "2WD",
+      "driver": "Nigel Julian",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 12,
+      "total_seconds": 301.24,
+      "best10": 24.03,
+      "best_lap": 21.9
+    },
+    {
+      "class": "2WD",
+      "driver": "Carl Rowe",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 2,
+      "total_seconds": 58.07,
+      "best10": null,
+      "best_lap": 28.92
+    },
+    {
+      "class": "2WD",
+      "driver": "Lee Bennetts",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 309.09,
+      "best10": 17.38,
+      "best_lap": 16.86
+    },
+    {
+      "class": "2WD",
+      "driver": "Kev Dymond",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 309.2,
+      "best10": 17.76,
+      "best_lap": 17.32
+    },
+    {
+      "class": "2WD",
+      "driver": "Ashley Parry",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 314.55,
+      "best10": 17.46,
+      "best_lap": 17.02
+    },
+    {
+      "class": "2WD",
+      "driver": "Keith Jenkins",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 317.96,
+      "best10": 17.88,
+      "best_lap": 17.54
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Duckmanton",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 307.61,
+      "best10": 18.31,
+      "best_lap": 18.04
+    },
+    {
+      "class": "2WD",
+      "driver": "Dave Berry",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 317.36,
+      "best10": 19.17,
+      "best_lap": 18.68
+    },
+    {
+      "class": "2WD",
+      "driver": "Alan Paynter",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 15,
+      "total_seconds": 305.52,
+      "best10": 18.56,
+      "best_lap": 18.05
+    },
+    {
+      "class": "2WD",
+      "driver": "Chris Cooke",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 18,
+      "total_seconds": 311.69,
+      "best10": 16.67,
+      "best_lap": 16.15
+    },
+    {
+      "class": "2WD",
+      "driver": "Ricky Newcombe",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 18,
+      "total_seconds": 332.49,
+      "best10": 17.29,
+      "best_lap": 16.95
+    },
+    {
+      "class": "2WD",
+      "driver": "James Westmoreland",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 304.11,
+      "best10": 17.38,
+      "best_lap": 16.95
+    },
+    {
+      "class": "2WD",
+      "driver": "Simon Mills",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 314.15,
+      "best10": 17.66,
+      "best_lap": 17.28
+    },
+    {
+      "class": "2WD",
+      "driver": "Edward Wenmouth",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 318.28,
+      "best10": 17.82,
+      "best_lap": 17.19
+    },
+    {
+      "class": "2WD",
+      "driver": "Mark Stocks",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 319.37,
+      "best10": 17.88,
+      "best_lap": 17.49
+    },
+    {
+      "class": "2WD",
+      "driver": "David Attiwell",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 6,
+      "total_seconds": 117.05,
+      "best10": null,
+      "best_lap": 17.2
+    },
+    {
+      "class": "2WD",
+      "driver": "Carl Davis",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 18,
+      "total_seconds": 314.58,
+      "best10": 16.84,
+      "best_lap": 16.35
+    },
+    {
+      "class": "2WD",
+      "driver": "Andy Leach",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 307.44,
+      "best10": 17.26,
+      "best_lap": 16.94
+    },
+    {
+      "class": "2WD",
+      "driver": "Michael Halsey",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 307.9,
+      "best10": 17.25,
+      "best_lap": 17.06
+    },
+    {
+      "class": "2WD",
+      "driver": "Michael Julian",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 309.07,
+      "best10": 17.63,
+      "best_lap": 17.09
+    },
+    {
+      "class": "2WD",
+      "driver": "Martial Radford",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 312.95,
+      "best10": 17.57,
+      "best_lap": 17.17
+    },
+    {
+      "class": "2WD",
+      "driver": "Terry Bates",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 313.31,
+      "best10": 17.32,
+      "best_lap": 16.63
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Hopkins",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 16,
+      "total_seconds": 303.3,
+      "best10": 17.62,
+      "best_lap": 16.86
+    },
+    {
+      "class": "2WD",
+      "driver": "Ross Everill",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 304.61,
+      "best10": 16.65,
+      "best_lap": 16.4
+    },
+    {
+      "class": "2WD",
+      "driver": "Sam Brown",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 304.96,
+      "best10": 16.66,
+      "best_lap": 16.1
+    },
+    {
+      "class": "2WD",
+      "driver": "Harry Porter",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 310.68,
+      "best10": 16.55,
+      "best_lap": 16.23
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Norris",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 17,
+      "total_seconds": 302.1,
+      "best10": 16.73,
+      "best_lap": 16.33
+    },
+    {
+      "class": "2WD",
+      "driver": "Daniel Hurrell",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 17,
+      "total_seconds": 304.15,
+      "best10": 16.85,
+      "best_lap": 16.43
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Rose",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 17,
+      "total_seconds": 305.91,
+      "best10": 16.96,
+      "best_lap": 16.34
+    },
+    {
+      "class": "2WD",
+      "driver": "Iain Pollard",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 16,
+      "total_seconds": 311.68,
+      "best10": 17.5,
+      "best_lap": 16.56
+    },
+    {
+      "class": "2WD",
+      "driver": "Jordan Newbery",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 19,
+      "total_seconds": 312.97,
+      "best10": 16.22,
+      "best_lap": 15.89
+    },
+    {
+      "class": "2WD",
+      "driver": "Callum Mitchell",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 19,
+      "total_seconds": 314.26,
+      "best10": 16.18,
+      "best_lap": 15.87
+    },
+    {
+      "class": "2WD",
+      "driver": "Phil Chapman",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 302.86,
+      "best10": 16.44,
+      "best_lap": 16.3
+    },
+    {
+      "class": "2WD",
+      "driver": "Steve Ashton",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 304.24,
+      "best10": 16.36,
+      "best_lap": 15.96
+    },
+    {
+      "class": "2WD",
+      "driver": "Gary Stocks",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 310.05,
+      "best10": 16.42,
+      "best_lap": 16.17
+    },
+    {
+      "class": "2WD",
+      "driver": "Keith Halsey",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 310.83,
+      "best10": 16.46,
+      "best_lap": 16.12
+    },
+    {
+      "class": "2WD",
+      "driver": "Dan Harding",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 311.84,
+      "best10": 16.54,
+      "best_lap": 16.12
+    },
+    {
+      "class": "2WD",
+      "driver": "Jon Baker",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 17,
+      "total_seconds": 305.14,
+      "best10": 16.85,
+      "best_lap": 16.29
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Keith Halsey",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 18,
+      "total_seconds": 321.38,
+      "best10": 17.39,
+      "best_lap": 17.1
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Daniel Hurrell",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 17,
+      "total_seconds": 321.14,
+      "best10": 17.5,
+      "best_lap": 16.83
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "David Attiwell",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 305.54,
+      "best10": 18.16,
+      "best_lap": 17.46
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Jake Coombs",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 305.94,
+      "best10": 18.42,
+      "best_lap": 17.97
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Nathan Jarvis",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 315.68,
+      "best10": 18.65,
+      "best_lap": 18.0
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Jonathan May",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 16,
+      "total_seconds": 317.89,
+      "best10": 18.92,
+      "best_lap": 18.37
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Luke Coombs",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 15,
+      "total_seconds": 305.65,
+      "best10": 19.53,
+      "best_lap": 18.26
+    },
+    {
+      "class": "Stadium Trucks",
+      "driver": "Barry Norris",
+      "heat_title": "Race 1 - Stadium Trucks",
+      "laps": 14,
+      "total_seconds": 310.58,
+      "best10": 20.64,
+      "best_lap": 15.33
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Chris Cooke",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 305.32,
+      "best10": 19.19,
+      "best_lap": 18.24
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Martial Radford",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 307.04,
+      "best10": 19.72,
+      "best_lap": 18.84
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Alan Stocks",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 313.89,
+      "best10": 19.92,
+      "best_lap": 18.94
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Steve Hawkins",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 320.63,
+      "best10": 20.46,
+      "best_lap": 19.87
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Mark Bennett",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 14,
+      "total_seconds": 325.61,
+      "best10": 21.79,
+      "best_lap": 20.66
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Dave Mills",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 12,
+      "total_seconds": 315.99,
+      "best10": 25.35,
+      "best_lap": 22.33
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Marc Biddiss",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 12,
+      "total_seconds": 316.26,
+      "best10": 25.41,
+      "best_lap": 23.55
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Darren Banks",
+      "heat_title": "Race 2 - Vintage/Rear Motor",
+      "laps": 6,
+      "total_seconds": 128.28,
+      "best10": null,
+      "best_lap": 19.85
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Gary Stocks",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 17,
+      "total_seconds": 319.17,
+      "best10": 18.24,
+      "best_lap": 17.89
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Dan Harding",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 315.4,
+      "best10": 18.94,
+      "best_lap": 18.4
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Bryan Burrows",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 16,
+      "total_seconds": 315.68,
+      "best10": 18.49,
+      "best_lap": 17.76
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Paul Field",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 271.45,
+      "best10": 17.66,
+      "best_lap": 17.25
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Mark Stocks",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 300.31,
+      "best10": 19.4,
+      "best_lap": 18.92
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Kev Dymond",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 303.03,
+      "best10": 19.53,
+      "best_lap": 19.08
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "John Howe",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 308.07,
+      "best10": 19.96,
+      "best_lap": 19.68
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Jordan Newbery",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 308.46,
+      "best10": 18.55,
+      "best_lap": 17.5
+    },
+    {
+      "class": "Vintage/Rear Motor",
+      "driver": "Paul Duckmanton",
+      "heat_title": "Race 3 - Vintage/Rear Motor",
+      "laps": 15,
+      "total_seconds": 321.16,
+      "best10": 19.49,
+      "best_lap": 18.7
+    },
+    {
+      "class": "2WD",
+      "driver": "Rod Mingo",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 16,
+      "total_seconds": 304.02,
+      "best10": 18.25,
+      "best_lap": 17.38
+    },
+    {
+      "class": "2WD",
+      "driver": "Joe Bristow",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 16,
+      "total_seconds": 305.01,
+      "best10": 18.53,
+      "best_lap": 18.33
+    },
+    {
+      "class": "2WD",
+      "driver": "Matt Martin",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 301.07,
+      "best10": 19.21,
+      "best_lap": 17.54
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Scrase",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 302.13,
+      "best10": 19.13,
+      "best_lap": 18.58
+    },
+    {
+      "class": "2WD",
+      "driver": "Carl Rowe",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 308.7,
+      "best10": 19.8,
+      "best_lap": 18.66
+    },
+    {
+      "class": "2WD",
+      "driver": "Dave Mills",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 15,
+      "total_seconds": 310.8,
+      "best10": 19.89,
+      "best_lap": 19.32
+    },
+    {
+      "class": "2WD",
+      "driver": "Nigel Julian",
+      "heat_title": "Race 4 - 2WD",
+      "laps": 12,
+      "total_seconds": 316.63,
+      "best10": 25.07,
+      "best_lap": 22.64
+    },
+    {
+      "class": "2WD",
+      "driver": "Lee Bennetts",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 300.65,
+      "best10": 17.13,
+      "best_lap": 16.83
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Duckmanton",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 310.8,
+      "best10": 17.78,
+      "best_lap": 17.6
+    },
+    {
+      "class": "2WD",
+      "driver": "Keith Jenkins",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 310.82,
+      "best10": 17.86,
+      "best_lap": 17.27
+    },
+    {
+      "class": "2WD",
+      "driver": "Kev Dymond",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 312.14,
+      "best10": 18.04,
+      "best_lap": 17.57
+    },
+    {
+      "class": "2WD",
+      "driver": "Ashley Parry",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 17,
+      "total_seconds": 317.98,
+      "best10": 17.24,
+      "best_lap": 16.83
+    },
+    {
+      "class": "2WD",
+      "driver": "Alan Paynter",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 16,
+      "total_seconds": 303.16,
+      "best10": 18.16,
+      "best_lap": 17.49
+    },
+    {
+      "class": "2WD",
+      "driver": "Dave Berry",
+      "heat_title": "Race 5 - 2WD",
+      "laps": 15,
+      "total_seconds": 312.36,
+      "best10": 19.31,
+      "best_lap": 18.48
+    },
+    {
+      "class": "2WD",
+      "driver": "Chris Cooke",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 18,
+      "total_seconds": 307.94,
+      "best10": 16.7,
+      "best_lap": 16.41
+    },
+    {
+      "class": "2WD",
+      "driver": "Ricky Newcombe",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 305.76,
+      "best10": 17.44,
+      "best_lap": 16.89
+    },
+    {
+      "class": "2WD",
+      "driver": "Simon Mills",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 307.28,
+      "best10": 17.44,
+      "best_lap": 17.09
+    },
+    {
+      "class": "2WD",
+      "driver": "James Westmoreland",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 314.49,
+      "best10": 17.45,
+      "best_lap": 17.03
+    },
+    {
+      "class": "2WD",
+      "driver": "Mark Stocks",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 17,
+      "total_seconds": 316.37,
+      "best10": 17.7,
+      "best_lap": 17.32
+    },
+    {
+      "class": "2WD",
+      "driver": "Edward Wenmouth",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 16,
+      "total_seconds": 317.4,
+      "best10": 18.43,
+      "best_lap": 17.2
+    },
+    {
+      "class": "2WD",
+      "driver": "David Attiwell",
+      "heat_title": "Race 6 - 2WD",
+      "laps": 15,
+      "total_seconds": 315.54,
+      "best10": 19.18,
+      "best_lap": 17.79
+    },
+    {
+      "class": "2WD",
+      "driver": "Carl Davis",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 18,
+      "total_seconds": 304.83,
+      "best10": 16.54,
+      "best_lap": 16.34
+    },
+    {
+      "class": "2WD",
+      "driver": "Terry Bates",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 18,
+      "total_seconds": 314.23,
+      "best10": 17.11,
+      "best_lap": 16.83
+    },
+    {
+      "class": "2WD",
+      "driver": "Andy Leach",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 18,
+      "total_seconds": 314.98,
+      "best10": 17.0,
+      "best_lap": 16.63
+    },
+    {
+      "class": "2WD",
+      "driver": "Martial Radford",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 18,
+      "total_seconds": 316.64,
+      "best10": 17.34,
+      "best_lap": 16.95
+    },
+    {
+      "class": "2WD",
+      "driver": "Michael Halsey",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 300.32,
+      "best10": 16.95,
+      "best_lap": 16.49
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Hopkins",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 17,
+      "total_seconds": 303.39,
+      "best10": 17.25,
+      "best_lap": 16.78
+    },
+    {
+      "class": "2WD",
+      "driver": "Michael Julian",
+      "heat_title": "Race 7 - 2WD",
+      "laps": 16,
+      "total_seconds": 314.97,
+      "best10": 17.86,
+      "best_lap": 17.14
+    },
+    {
+      "class": "2WD",
+      "driver": "Sam Brown",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 304.02,
+      "best10": 16.68,
+      "best_lap": 16.57
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Norris",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 306.67,
+      "best10": 16.78,
+      "best_lap": 16.57
+    },
+    {
+      "class": "2WD",
+      "driver": "Ross Everill",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 309.24,
+      "best10": 16.31,
+      "best_lap": 16.05
+    },
+    {
+      "class": "2WD",
+      "driver": "Daniel Hurrell",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 309.63,
+      "best10": 16.79,
+      "best_lap": 16.5
+    },
+    {
+      "class": "2WD",
+      "driver": "Harry Porter",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 18,
+      "total_seconds": 311.36,
+      "best10": 16.55,
+      "best_lap": 16.11
+    },
+    {
+      "class": "2WD",
+      "driver": "Paul Rose",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 17,
+      "total_seconds": 303.05,
+      "best10": 16.89,
+      "best_lap": 16.41
+    },
+    {
+      "class": "2WD",
+      "driver": "Iain Pollard",
+      "heat_title": "Race 8 - 2WD",
+      "laps": 17,
+      "total_seconds": 316.91,
+      "best10": 16.67,
+      "best_lap": 16.01
+    },
+    {
+      "class": "2WD",
+      "driver": "Jordan Newbery",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 19,
+      "total_seconds": 313.02,
+      "best10": 16.11,
+      "best_lap": 15.7
+    },
+    {
+      "class": "2WD",
+      "driver": "Callum Mitchell",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 19,
+      "total_seconds": 313.64,
+      "best10": 16.06,
+      "best_lap": 15.57
+    },
+    {
+      "class": "2WD",
+      "driver": "Steve Ashton",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 301.87,
+      "best10": 16.21,
+      "best_lap": 15.8
+    },
+    {
+      "class": "2WD",
+      "driver": "Dan Harding",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 302.93,
+      "best10": 16.38,
+      "best_lap": 16.13
+    },
+    {
+      "class": "2WD",
+      "driver": "Keith Halsey",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 18,
+      "total_seconds": 310.0,
+      "best10": 16.23,
+      "best_lap": 16.08
+    },
+    {
+      "class": "2WD",
+      "driver": "Jon Baker",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 17,
+      "total_seconds": 301.43,
+      "best10": 16.8,
+      "best_lap": 16.23
+    },
+    {
+      "class": "2WD",
+      "driver": "Gary Stocks",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 17,
+      "total_seconds": 302.92,
+      "best10": 16.78,
+      "best_lap": 16.4
+    },
+    {
+      "class": "2WD",
+      "driver": "Phil Chapman",
+      "heat_title": "Race 9 - 2WD",
+      "laps": 5,
+      "total_seconds": 87.15,
+      "best10": null,
+      "best_lap": 16.5
+    }
+  ],
+  "championship": {
+    "listing_id": 125468,
+    "title": "26-27 Championship",
+    "rule": "Best 4 Rounds To Count. Tie Break: Best Points",
+    "classes": {
+      "Stadium Trucks": {
+        "class_name": "Stadium Trucks",
+        "round_names": [
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "standings": [
+          {
+            "pos": 1,
+            "driver": "Jake Coombs",
+            "ability": "97%",
+            "total_points": 391,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 197,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 194,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 2,
+            "driver": "Nathan Jarvis",
+            "ability": "96%",
+            "total_points": 385,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 195,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 190,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 3,
+            "driver": "Jonathan May",
+            "ability": "95%",
+            "total_points": 380,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 188,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 192,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 4,
+            "driver": "Barry Norris",
+            "ability": "94%",
+            "total_points": 378,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 192,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 186,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 5,
+            "driver": "Jordan Newbery",
+            "ability": "100%",
+            "total_points": 201,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 201,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 6,
+            "driver": "Keith Halsey",
+            "ability": "100%",
+            "total_points": 200,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 200,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 7,
+            "driver": "David Attiwell",
+            "ability": "99%",
+            "total_points": 198,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 198,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 8,
+            "driver": "Daniel Hurrell",
+            "ability": "98%",
+            "total_points": 197,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 197,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 9,
+            "driver": "Dave McCarthy",
+            "ability": "96%",
+            "total_points": 192,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 192,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=10",
+            "driver": "Simon Freeman",
+            "ability": "94%",
+            "total_points": 188,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 188,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=10",
+            "driver": "Mark Martin",
+            "ability": "94%",
+            "total_points": 188,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 188,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=10",
+            "driver": "Luke Coombs",
+            "ability": "94%",
+            "total_points": 188,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 188,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          }
+        ]
+      },
+      "Vintage/Rear Motor": {
+        "class_name": "Vintage/Rear Motor",
+        "round_names": [
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "standings": [
+          {
+            "pos": 1,
+            "driver": "Paul Field",
+            "ability": "100%",
+            "total_points": 402,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 201,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 201,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 2,
+            "driver": "Gary Stocks",
+            "ability": "99%",
+            "total_points": 396,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 198,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 198,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 3,
+            "driver": "Bryan Burrows",
+            "ability": "96%",
+            "total_points": 387,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 196,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 191,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 4,
+            "driver": "Dan Harding",
+            "ability": "95%",
+            "total_points": 383,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 190,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 193,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 5,
+            "driver": "Kev Dymond",
+            "ability": "94%",
+            "total_points": 379,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 192,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 187,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 6,
+            "driver": "Paul Duckmanton",
+            "ability": "92%",
+            "total_points": 370,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 192,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 178,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 7,
+            "driver": "John Howe",
+            "ability": "91%",
+            "total_points": 367,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 189,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 178,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 8,
+            "driver": "Alan Stocks",
+            "ability": "91%",
+            "total_points": 366,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 184,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 182,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 9,
+            "driver": "Steve Hawkins",
+            "ability": "88%",
+            "total_points": 353,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 182,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 171,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 10,
+            "driver": "Dave Mills",
+            "ability": "88%",
+            "total_points": 353,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 180,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 173,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 11,
+            "driver": "Marc Biddiss",
+            "ability": "86%",
+            "total_points": 347,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 178,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 169,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 12,
+            "driver": "Jordan Newbery",
+            "ability": "98%",
+            "total_points": 196,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 196,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 13,
+            "driver": "Chris Cooke",
+            "ability": "96%",
+            "total_points": 192,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 192,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 14,
+            "driver": "Chris Law",
+            "ability": "93%",
+            "total_points": 187,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 187,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 15,
+            "driver": "Mark Stocks",
+            "ability": "93%",
+            "total_points": 186,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 186,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 16,
+            "driver": "Darren Banks",
+            "ability": "92%",
+            "total_points": 185,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 185,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 17,
+            "driver": "Martial Radford",
+            "ability": "89%",
+            "total_points": 178,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 178,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 18,
+            "driver": "Mark Bennett",
+            "ability": "85%",
+            "total_points": 171,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 171,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          }
+        ]
+      },
+      "4WD": {
+        "class_name": "4WD",
+        "round_names": [
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "standings": [
+          {
+            "pos": 1,
+            "driver": "Keith Halsey",
+            "ability": "100%",
+            "total_points": 201,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 201,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 2,
+            "driver": "Ricky Newcombe",
+            "ability": "99%",
+            "total_points": 198,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 198,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 3,
+            "driver": "Dave Mills",
+            "ability": "98%",
+            "total_points": 196,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 196,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          }
+        ]
+      },
+      "2WD": {
+        "class_name": "2WD",
+        "round_names": [
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "standings": [
+          {
+            "pos": 1,
+            "driver": "Jordan Newbery",
+            "ability": "99%",
+            "total_points": 397,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 196,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 201,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 2,
+            "driver": "Keith Halsey",
+            "ability": "97%",
+            "total_points": 389,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 198,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 191,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 3,
+            "driver": "Steve Ashton",
+            "ability": "97%",
+            "total_points": 388,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 192,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 196,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 4,
+            "driver": "Gary Stocks",
+            "ability": "95%",
+            "total_points": 380,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 190,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 190,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 5,
+            "driver": "Phil Chapman",
+            "ability": "94%",
+            "total_points": 378,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 183,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 195,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 6,
+            "driver": "Dan Harding",
+            "ability": "93%",
+            "total_points": 373,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 189,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 184,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 7,
+            "driver": "Sam Brown",
+            "ability": "91%",
+            "total_points": 367,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 178,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 189,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 8,
+            "driver": "Ross Everill",
+            "ability": "91%",
+            "total_points": 365,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 175,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 190,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 9,
+            "driver": "Paul Norris",
+            "ability": "89%",
+            "total_points": 359,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 177,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 182,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 10,
+            "driver": "Harry Porter",
+            "ability": "88%",
+            "total_points": 355,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 179,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 176,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 11,
+            "driver": "Jon Baker",
+            "ability": "86%",
+            "total_points": 347,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 180,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 167,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 12,
+            "driver": "Daniel Hurrell",
+            "ability": "86%",
+            "total_points": 344,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 171,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 173,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 13,
+            "driver": "Carl Davis",
+            "ability": "85%",
+            "total_points": 342,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 163,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 179,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 14,
+            "driver": "Terry Bates",
+            "ability": "84%",
+            "total_points": 337,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 165,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 172,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 15,
+            "driver": "Paul Rose",
+            "ability": "83%",
+            "total_points": 334,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 158,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 176,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 16,
+            "driver": "Michael Halsey",
+            "ability": "82%",
+            "total_points": 329,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 168,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 161,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 17,
+            "driver": "Chris Cooke",
+            "ability": "82%",
+            "total_points": 328,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 154,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 174,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 18,
+            "driver": "Ricky Newcombe",
+            "ability": "81%",
+            "total_points": 325,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 159,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 166,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 19,
+            "driver": "Andy Leach",
+            "ability": "80%",
+            "total_points": 323,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 160,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 163,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 20,
+            "driver": "Martial Radford",
+            "ability": "80%",
+            "total_points": 320,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 161,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 159,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 21,
+            "driver": "Iain Pollard",
+            "ability": "78%",
+            "total_points": 313,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 173,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 140,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 22,
+            "driver": "James Westmoreland",
+            "ability": "76%",
+            "total_points": 307,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 147,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 160,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 23,
+            "driver": "Lee Bennetts",
+            "ability": "76%",
+            "total_points": 307,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 150,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 157,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 24,
+            "driver": "Paul Hopkins",
+            "ability": "74%",
+            "total_points": 298,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 152,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 146,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 25,
+            "driver": "Kev Dymond",
+            "ability": "73%",
+            "total_points": 292,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 144,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 148,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=26",
+            "driver": "Paul Duckmanton",
+            "ability": "71%",
+            "total_points": 284,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 140,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 144,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=26",
+            "driver": "Ashley Parry",
+            "ability": "71%",
+            "total_points": 284,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 140,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 144,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=26",
+            "driver": "Keith Jenkins",
+            "ability": "71%",
+            "total_points": 284,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 140,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 144,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 29,
+            "driver": "Matt Martin",
+            "ability": "67%",
+            "total_points": 268,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 136,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 132,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 30,
+            "driver": "Carl Rowe",
+            "ability": "62%",
+            "total_points": 249,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 131,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 118,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 31,
+            "driver": "Martin Owen",
+            "ability": "98%",
+            "total_points": 196,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 196,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=32",
+            "driver": "Charlie Anyon",
+            "ability": "96%",
+            "total_points": 193,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 193,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=32",
+            "driver": "Callum Mitchell",
+            "ability": "96%",
+            "total_points": 193,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 193,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 34,
+            "driver": "Stuart Ball",
+            "ability": "95%",
+            "total_points": 191,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 191,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 35,
+            "driver": "Michael Julian",
+            "ability": "77%",
+            "total_points": 155,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 155,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 36,
+            "driver": "Simon Mills",
+            "ability": "75%",
+            "total_points": 150,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 150,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 37,
+            "driver": "Chris Law",
+            "ability": "73%",
+            "total_points": 147,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 147,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 38,
+            "driver": "Mark Stocks",
+            "ability": "72%",
+            "total_points": 144,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 144,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 39,
+            "driver": "Jon Isaac",
+            "ability": "67%",
+            "total_points": 134,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 134,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 40,
+            "driver": "Edward Wenmouth",
+            "ability": "66%",
+            "total_points": 133,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 133,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 41,
+            "driver": "Rod Mingo",
+            "ability": "66%",
+            "total_points": 132,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 132,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 42,
+            "driver": "Matthew Jones",
+            "ability": "65%",
+            "total_points": 131,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 131,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 43,
+            "driver": "Alan Paynter",
+            "ability": "65%",
+            "total_points": 130,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 130,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 44,
+            "driver": "David Attiwell",
+            "ability": "64%",
+            "total_points": 129,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 129,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 45,
+            "driver": "Joe Bristow",
+            "ability": "64%",
+            "total_points": 128,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 128,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=46",
+            "driver": "Mark Capon",
+            "ability": "63%",
+            "total_points": 127,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 127,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": "=46",
+            "driver": "Simon Freeman",
+            "ability": "63%",
+            "total_points": 127,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 127,
+                "dropped": false
+              },
+              {
+                "round": "R2",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 48,
+            "driver": "Dave Berry",
+            "ability": "62%",
+            "total_points": 125,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 125,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 49,
+            "driver": "Paul Scrase",
+            "ability": "61%",
+            "total_points": 123,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 123,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 50,
+            "driver": "Dave Mills",
+            "ability": "59%",
+            "total_points": 119,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 119,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          },
+          {
+            "pos": 51,
+            "driver": "Nigel Julian",
+            "ability": "58%",
+            "total_points": 117,
+            "rounds": [
+              {
+                "round": "R1",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R2",
+                "points": 117,
+                "dropped": false
+              },
+              {
+                "round": "R3",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R4",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R5",
+                "points": 0,
+                "dropped": true
+              },
+              {
+                "round": "R6",
+                "points": 0,
+                "dropped": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "stats": {
+    "total_finals": 68,
+    "total_heat_entries": 272
+  }
+}

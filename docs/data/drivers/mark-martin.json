@@ -5,7 +5,7 @@
     "name": "Mark Martin",
     "slug": "mark-martin",
     "meetings_count": 12,
-    "attendance_pct": 63.2,
+    "attendance_pct": 60.0,
     "total_laps": 1013,
     "a_final_wins": 0,
     "a_final_podiums": 0,
@@ -22,7 +22,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 4,
-        "attendance_pct": 21.1,
+        "attendance_pct": 20.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -33,7 +33,7 @@
       },
       "4WD Buggy": {
         "meetings_count": 5,
-        "attendance_pct": 26.3,
+        "attendance_pct": 25.0,
         "a_final_appearances": 4,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -44,7 +44,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 4,
-        "attendance_pct": 21.1,
+        "attendance_pct": 20.0,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -55,7 +55,7 @@
       },
       "Vintage / Rear Motor": {
         "meetings_count": 1,
-        "attendance_pct": 5.3,
+        "attendance_pct": 5.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,

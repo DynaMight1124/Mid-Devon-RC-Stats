@@ -4,40 +4,40 @@
   "summary": {
     "name": "David Attiwell",
     "slug": "david-attiwell",
-    "meetings_count": 7,
-    "attendance_pct": 36.8,
-    "total_laps": 1220,
-    "a_final_wins": 3,
-    "a_final_podiums": 4,
-    "a_final_appearances": 5,
-    "a_final_rate": 71.4,
-    "a_final_podium_rate": 80.0,
-    "a_final_avg_pos": 2.2,
+    "meetings_count": 8,
+    "attendance_pct": 40.0,
+    "total_laps": 1360,
+    "a_final_wins": 4,
+    "a_final_podiums": 5,
+    "a_final_appearances": 6,
+    "a_final_rate": 75.0,
+    "a_final_podium_rate": 83.3,
+    "a_final_avg_pos": 2.0,
     "a_finals_by_class": {
       "2WD Buggy": 0,
-      "Stadium Trucks": 5
+      "Stadium Trucks": 6
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
+        "meetings_count": 8,
+        "attendance_pct": 40.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 681,
+        "total_laps": 740,
         "tqs": 0
       },
       "Stadium Trucks": {
-        "meetings_count": 6,
-        "attendance_pct": 31.6,
-        "a_final_appearances": 5,
-        "a_final_wins": 3,
-        "a_final_podiums": 4,
-        "a_final_rate": 83.3,
-        "a_final_avg_pos": 2.2,
-        "total_laps": 539,
+        "meetings_count": 7,
+        "attendance_pct": 35.0,
+        "a_final_appearances": 6,
+        "a_final_wins": 4,
+        "a_final_podiums": 5,
+        "a_final_rate": 85.7,
+        "a_final_avg_pos": 2.0,
+        "total_laps": 620,
         "tqs": 2
       }
     },
@@ -47,8 +47,8 @@
       "Stadium Trucks"
     ],
     "best_lap": 12.49,
-    "metronome": 1.54,
-    "badges_count": 4
+    "metronome": 1.56,
+    "badges_count": 5
   },
   "badges": [
     {
@@ -56,6 +56,12 @@
       "label": "Multi-Winner",
       "icon": "trophy",
       "desc": "Won 3+ A-Finals"
+    },
+    {
+      "id": "podium_master",
+      "label": "Podium Regular",
+      "icon": "award",
+      "desc": "5+ A-Final Podiums"
     },
     {
       "id": "pole_king",
@@ -121,6 +127,34 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 1,
+      "laps": 17,
+      "total_seconds": 316.38,
+      "best_lap": 17.67,
+      "average_lap": 18.61,
+      "best10": 18.34
+    },
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "E Final",
+      "position": 8,
+      "laps": 6,
+      "total_seconds": 120.95,
+      "best_lap": 17.75,
+      "average_lap": 20.15,
+      "best10": null
+    },
     {
       "meeting_id": 18332,
       "date": "01-Feb-2026",

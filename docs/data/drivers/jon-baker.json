@@ -4,13 +4,13 @@
   "summary": {
     "name": "Jon Baker",
     "slug": "jon-baker",
-    "meetings_count": 13,
-    "attendance_pct": 68.4,
-    "total_laps": 2122,
+    "meetings_count": 14,
+    "attendance_pct": 70.0,
+    "total_laps": 2208,
     "a_final_wins": 2,
     "a_final_podiums": 7,
     "a_final_appearances": 11,
-    "a_final_rate": 61.5,
+    "a_final_rate": 57.1,
     "a_final_podium_rate": 63.6,
     "a_final_avg_pos": 3.3,
     "a_finals_by_class": {
@@ -21,19 +21,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 13,
-        "attendance_pct": 68.4,
+        "meetings_count": 14,
+        "attendance_pct": 70.0,
         "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 15.4,
+        "a_final_rate": 14.3,
         "a_final_avg_pos": 5.0,
-        "total_laps": 1233,
+        "total_laps": 1319,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 6,
-        "attendance_pct": 31.6,
+        "attendance_pct": 30.0,
         "a_final_appearances": 6,
         "a_final_wins": 1,
         "a_final_podiums": 4,
@@ -44,7 +44,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 2,
-        "attendance_pct": 10.5,
+        "attendance_pct": 10.0,
         "a_final_appearances": 1,
         "a_final_wins": 1,
         "a_final_podiums": 1,
@@ -55,7 +55,7 @@
       },
       "Vintage / Rear Motor": {
         "meetings_count": 2,
-        "attendance_pct": 10.5,
+        "attendance_pct": 10.0,
         "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 2,
@@ -73,8 +73,8 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 11.65,
-    "metronome": 1.64,
-    "badges_count": 4
+    "metronome": 1.61,
+    "badges_count": 5
   },
   "badges": [
     {
@@ -88,6 +88,12 @@
       "label": "Podium Regular",
       "icon": "award",
       "desc": "5+ A-Final Podiums"
+    },
+    {
+      "id": "ironman",
+      "label": "Club Veteran",
+      "icon": "shield",
+      "desc": "Attended 70.0% of meetings"
     },
     {
       "id": "multi_class",
@@ -179,6 +185,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 1,
+      "laps": 18,
+      "total_seconds": 314.13,
+      "best_lap": 16.53,
+      "average_lap": 17.45,
+      "best10": 16.88
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

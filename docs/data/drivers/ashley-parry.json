@@ -4,9 +4,9 @@
   "summary": {
     "name": "Ashley Parry",
     "slug": "ashley-parry",
-    "meetings_count": 13,
-    "attendance_pct": 68.4,
-    "total_laps": 1177,
+    "meetings_count": 14,
+    "attendance_pct": 70.0,
+    "total_laps": 1260,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 13,
-        "attendance_pct": 68.4,
+        "meetings_count": 14,
+        "attendance_pct": 70.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 1177,
+        "total_laps": 1260,
         "tqs": 0
       }
     },
@@ -34,10 +34,17 @@
       "2WD Buggy"
     ],
     "best_lap": 12.23,
-    "metronome": 2.19,
-    "badges_count": 0
+    "metronome": 2.1,
+    "badges_count": 1
   },
-  "badges": [],
+  "badges": [
+    {
+      "id": "ironman",
+      "label": "Club Veteran",
+      "icon": "shield",
+      "desc": "Attended 70.0% of meetings"
+    }
+  ],
   "personal_bests": {
     "best_laps_per_class": {
       "2WD Buggy": 12.23
@@ -67,6 +74,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "D Final",
+      "position": 2,
+      "laps": 17,
+      "total_seconds": 312.12,
+      "best_lap": 17.32,
+      "average_lap": 18.36,
+      "best10": 17.61
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

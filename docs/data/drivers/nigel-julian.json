@@ -4,13 +4,13 @@
   "summary": {
     "name": "Nigel Julian",
     "slug": "nigel-julian",
-    "meetings_count": 9,
-    "attendance_pct": 47.4,
-    "total_laps": 1021,
+    "meetings_count": 10,
+    "attendance_pct": 50.0,
+    "total_laps": 1081,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 6,
-    "a_final_rate": 66.7,
+    "a_final_rate": 60.0,
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 7.2,
     "a_finals_by_class": {
@@ -19,19 +19,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 7,
-        "attendance_pct": 36.8,
+        "meetings_count": 8,
+        "attendance_pct": 40.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 514,
+        "total_laps": 574,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 8,
-        "attendance_pct": 42.1,
+        "attendance_pct": 40.0,
         "a_final_appearances": 6,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -47,7 +47,7 @@
       "4WD Buggy"
     ],
     "best_lap": 11.55,
-    "metronome": 4.02,
+    "metronome": 3.94,
     "badges_count": 1
   },
   "badges": [
@@ -103,6 +103,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "F Final",
+      "position": 2,
+      "laps": 13,
+      "total_seconds": 316.87,
+      "best_lap": 21.55,
+      "average_lap": 24.37,
+      "best10": 22.9
+    },
     {
       "meeting_id": 14766,
       "date": "02-Mar-2025",

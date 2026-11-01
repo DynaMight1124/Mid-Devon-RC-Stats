@@ -4,13 +4,13 @@
   "summary": {
     "name": "Michael Julian",
     "slug": "michael-julian",
-    "meetings_count": 15,
-    "attendance_pct": 78.9,
-    "total_laps": 1447,
+    "meetings_count": 16,
+    "attendance_pct": 80.0,
+    "total_laps": 1530,
     "a_final_wins": 0,
     "a_final_podiums": 3,
     "a_final_appearances": 5,
-    "a_final_rate": 33.3,
+    "a_final_rate": 31.2,
     "a_final_podium_rate": 60.0,
     "a_final_avg_pos": 4.0,
     "a_finals_by_class": {
@@ -19,19 +19,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 11,
-        "attendance_pct": 57.9,
+        "meetings_count": 12,
+        "attendance_pct": 60.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 993,
+        "total_laps": 1076,
         "tqs": 0
       },
       "Stadium Trucks": {
         "meetings_count": 5,
-        "attendance_pct": 26.3,
+        "attendance_pct": 25.0,
         "a_final_appearances": 5,
         "a_final_wins": 0,
         "a_final_podiums": 3,
@@ -61,7 +61,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 78.9% of meetings"
+      "desc": "Attended 80.0% of meetings"
     },
     {
       "id": "multi_class",
@@ -115,6 +115,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 7,
+      "laps": 16,
+      "total_seconds": 301.02,
+      "best_lap": 17.23,
+      "average_lap": 18.81,
+      "best10": 17.72
+    },
     {
       "meeting_id": 18948,
       "date": "01-Mar-2026",

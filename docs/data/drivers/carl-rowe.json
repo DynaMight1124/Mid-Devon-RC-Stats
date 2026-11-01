@@ -4,13 +4,13 @@
   "summary": {
     "name": "Carl Rowe",
     "slug": "carl-rowe",
-    "meetings_count": 15,
-    "attendance_pct": 78.9,
-    "total_laps": 2107,
+    "meetings_count": 16,
+    "attendance_pct": 80.0,
+    "total_laps": 2153,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 7,
-    "a_final_rate": 46.7,
+    "a_final_rate": 43.8,
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 7.3,
     "a_finals_by_class": {
@@ -19,19 +19,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 15,
-        "attendance_pct": 78.9,
+        "meetings_count": 16,
+        "attendance_pct": 80.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 1216,
+        "total_laps": 1262,
         "tqs": 0
       },
       "Vintage / Rear Motor": {
         "meetings_count": 11,
-        "attendance_pct": 57.9,
+        "attendance_pct": 55.0,
         "a_final_appearances": 7,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -55,7 +55,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 78.9% of meetings"
+      "desc": "Attended 80.0% of meetings"
     },
     {
       "id": "multi_class",
@@ -109,6 +109,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "F Final",
+      "position": 3,
+      "laps": 0,
+      "total_seconds": 0.0,
+      "best_lap": null,
+      "average_lap": null,
+      "best10": null
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

@@ -5,7 +5,7 @@
     "name": "Terry Leach",
     "slug": "terry-leach",
     "meetings_count": 15,
-    "attendance_pct": 78.9,
+    "attendance_pct": 75.0,
     "total_laps": 1188,
     "a_final_wins": 0,
     "a_final_podiums": 0,
@@ -20,7 +20,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 11,
-        "attendance_pct": 57.9,
+        "attendance_pct": 55.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -31,7 +31,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 4,
-        "attendance_pct": 21.1,
+        "attendance_pct": 20.0,
         "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -55,7 +55,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 78.9% of meetings"
+      "desc": "Attended 75.0% of meetings"
     },
     {
       "id": "multi_class",

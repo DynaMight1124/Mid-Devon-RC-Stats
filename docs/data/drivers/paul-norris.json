@@ -4,13 +4,13 @@
   "summary": {
     "name": "Paul Norris",
     "slug": "paul-norris",
-    "meetings_count": 5,
-    "attendance_pct": 26.3,
-    "total_laps": 453,
+    "meetings_count": 6,
+    "attendance_pct": 30.0,
+    "total_laps": 540,
     "a_final_wins": 0,
     "a_final_podiums": 1,
     "a_final_appearances": 2,
-    "a_final_rate": 40.0,
+    "a_final_rate": 33.3,
     "a_final_podium_rate": 50.0,
     "a_final_avg_pos": 4.5,
     "a_finals_by_class": {
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 5,
-        "attendance_pct": 26.3,
+        "meetings_count": 6,
+        "attendance_pct": 30.0,
         "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 1,
-        "a_final_rate": 40.0,
+        "a_final_rate": 33.3,
         "a_final_avg_pos": 4.5,
-        "total_laps": 453,
+        "total_laps": 540,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 13.33,
-    "metronome": 2.61,
+    "metronome": 2.25,
     "badges_count": 0
   },
   "badges": [],
@@ -67,6 +67,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 21757,
+      "date": "01-Nov-2026",
+      "title": "26/27 Winter Series Round 2",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "B Final",
+      "position": 2,
+      "laps": 18,
+      "total_seconds": 305.11,
+      "best_lap": 16.16,
+      "average_lap": 16.95,
+      "best10": 16.62
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",
