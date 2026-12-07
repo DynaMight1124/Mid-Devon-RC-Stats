@@ -1,0 +1,135 @@
+{
+  "name": "Barry Elms",
+  "slug": "barry-elms",
+  "summary": {
+    "name": "Barry Elms",
+    "slug": "barry-elms",
+    "meetings_count": 1,
+    "attendance_pct": 4.8,
+    "total_laps": 100,
+    "a_final_wins": 0,
+    "a_final_podiums": 0,
+    "a_final_appearances": 1,
+    "a_final_rate": 100.0,
+    "a_final_podium_rate": 0.0,
+    "a_final_avg_pos": 6.0,
+    "a_finals_by_class": {
+      "Stadium Trucks": 1,
+      "Vintage / Rear Motor": 0
+    },
+    "by_class": {
+      "Stadium Trucks": {
+        "meetings_count": 1,
+        "attendance_pct": 4.8,
+        "a_final_appearances": 1,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 100.0,
+        "a_final_avg_pos": 6.0,
+        "total_laps": 51,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 4.8,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 49,
+        "tqs": 0
+      }
+    },
+    "tqs": 0,
+    "classes": [
+      "Stadium Trucks",
+      "Vintage / Rear Motor"
+    ],
+    "best_lap": 24.06,
+    "metronome": 3.6,
+    "badges_count": 1
+  },
+  "badges": [
+    {
+      "id": "multi_class",
+      "label": "Multi-Class",
+      "icon": "shuffle",
+      "desc": "Competes in multiple classes"
+    }
+  ],
+  "personal_bests": {
+    "best_laps_per_class": {
+      "Stadium Trucks": 24.06,
+      "Vintage / Rear Motor": 24.69
+    },
+    "best_runs_per_class": {
+      "Stadium Trucks": {
+        "laps": 10,
+        "seconds": 307.32,
+        "result_str": "10 / 307.32",
+        "meeting_date": "06-Dec-2026"
+      },
+      "Vintage / Rear Motor": {
+        "laps": 10,
+        "seconds": 318.29,
+        "result_str": "10 / 318.29",
+        "meeting_date": "06-Dec-2026"
+      }
+    },
+    "highest_finishes_per_class": {
+      "Stadium Trucks": {
+        "final": "A Final",
+        "position": 6,
+        "rank": 6,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
+      },
+      "Vintage / Rear Motor": {
+        "final": "B Final",
+        "position": 5,
+        "rank": 15,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
+      }
+    },
+    "highest_quals_per_class": {
+      "Stadium Trucks": 9,
+      "Vintage / Rear Motor": 16
+    },
+    "best10_per_class": {
+      "Stadium Trucks": 27.04,
+      "Vintage / Rear Motor": 30.8
+    }
+  },
+  "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 6,
+      "laps": 10,
+      "total_seconds": 307.32,
+      "best_lap": 25.74,
+      "average_lap": 30.73,
+      "best10": 30.73
+    },
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 5,
+      "laps": 10,
+      "total_seconds": 318.29,
+      "best_lap": 29.62,
+      "average_lap": 31.82,
+      "best10": 31.82
+    }
+  ]
+}

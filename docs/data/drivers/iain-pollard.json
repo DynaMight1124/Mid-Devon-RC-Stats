@@ -4,9 +4,9 @@
   "summary": {
     "name": "Iain Pollard",
     "slug": "iain-pollard",
-    "meetings_count": 2,
-    "attendance_pct": 10.0,
-    "total_laps": 153,
+    "meetings_count": 3,
+    "attendance_pct": 14.3,
+    "total_laps": 217,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 2,
-        "attendance_pct": 10.0,
+        "meetings_count": 3,
+        "attendance_pct": 14.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 153,
+        "total_laps": 217,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 15.74,
-    "metronome": 2.47,
+    "metronome": 2.25,
     "badges_count": 0
   },
   "badges": [],
@@ -44,10 +44,10 @@
     },
     "best_runs_per_class": {
       "2WD Buggy": {
-        "laps": 8,
-        "seconds": 142.8,
-        "result_str": "8 / 142.80",
-        "meeting_date": "04-Oct-2026"
+        "laps": 16,
+        "seconds": 302.04,
+        "result_str": "16 / 302.04",
+        "meeting_date": "06-Dec-2026"
       }
     },
     "highest_finishes_per_class": {
@@ -67,6 +67,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 1,
+      "laps": 16,
+      "total_seconds": 302.04,
+      "best_lap": 17.07,
+      "average_lap": 18.87,
+      "best10": 17.73
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

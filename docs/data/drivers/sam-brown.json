@@ -4,34 +4,34 @@
   "summary": {
     "name": "Sam Brown",
     "slug": "sam-brown",
-    "meetings_count": 17,
-    "attendance_pct": 85.0,
-    "total_laps": 1979,
+    "meetings_count": 18,
+    "attendance_pct": 85.7,
+    "total_laps": 2055,
     "a_final_wins": 0,
     "a_final_podiums": 2,
-    "a_final_appearances": 8,
-    "a_final_rate": 41.2,
-    "a_final_podium_rate": 25.0,
-    "a_final_avg_pos": 4.9,
+    "a_final_appearances": 9,
+    "a_final_rate": 44.4,
+    "a_final_podium_rate": 22.2,
+    "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
-      "2WD Buggy": 4,
+      "2WD Buggy": 5,
       "4WD Buggy": 4
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 17,
-        "attendance_pct": 85.0,
-        "a_final_appearances": 4,
+        "meetings_count": 18,
+        "attendance_pct": 85.7,
+        "a_final_appearances": 5,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 23.5,
-        "a_final_avg_pos": 6.5,
-        "total_laps": 1629,
+        "a_final_rate": 27.8,
+        "a_final_avg_pos": 6.8,
+        "total_laps": 1705,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 4,
-        "attendance_pct": 20.0,
+        "attendance_pct": 19.0,
         "a_final_appearances": 4,
         "a_final_wins": 0,
         "a_final_podiums": 2,
@@ -47,7 +47,7 @@
       "4WD Buggy"
     ],
     "best_lap": 11.7,
-    "metronome": 1.3,
+    "metronome": 1.41,
     "badges_count": 2
   },
   "badges": [
@@ -55,7 +55,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 85.0% of meetings"
+      "desc": "Attended 85.7% of meetings"
     },
     {
       "id": "multi_class",
@@ -109,6 +109,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 8,
+      "laps": 15,
+      "total_seconds": 304.67,
+      "best_lap": 16.63,
+      "average_lap": 20.31,
+      "best10": 17.94
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

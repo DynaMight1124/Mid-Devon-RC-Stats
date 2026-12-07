@@ -1,7 +1,7 @@
 {
   "2WD Buggy": {
     "name": "2WD Buggy",
-    "entries_count": 823,
+    "entries_count": 858,
     "lap_record": {
       "lap_time": 11.17,
       "driver": "Liam Galvin",
@@ -94,16 +94,16 @@
     ],
     "leaderboard_wins": [
       {
+        "driver": "Jordan Newbery",
+        "wins": 4
+      },
+      {
         "driver": "Martin Owen",
         "wins": 4
       },
       {
         "driver": "Maxim Cook",
         "wins": 4
-      },
-      {
-        "driver": "Jordan Newbery",
-        "wins": 3
       },
       {
         "driver": "Josh Graham",
@@ -133,7 +133,7 @@
     "leaderboard_podiums": [
       {
         "driver": "Jordan Newbery",
-        "podiums": 9
+        "podiums": 10
       },
       {
         "driver": "Martin Owen",
@@ -172,6 +172,10 @@
         "podiums": 3
       },
       {
+        "driver": "Gary Stocks",
+        "podiums": 2
+      },
+      {
         "driver": "Ollie Davies",
         "podiums": 2
       },
@@ -184,7 +188,7 @@
         "podiums": 2
       },
       {
-        "driver": "Gary Stocks",
+        "driver": "Daniel Hurrell",
         "podiums": 1
       },
       {
@@ -211,7 +215,7 @@
       },
       {
         "driver": "Jordan Newbery",
-        "tqs": 3
+        "tqs": 4
       },
       {
         "driver": "Martin Owen",
@@ -245,19 +249,19 @@
       },
       {
         "driver": "Jordan Newbery",
-        "a_finals": 14
+        "a_finals": 15
       },
       {
         "driver": "Paul Rose",
         "a_finals": 14
       },
       {
-        "driver": "Maxim Cook",
+        "driver": "Gary Stocks",
         "a_finals": 13
       },
       {
-        "driver": "Gary Stocks",
-        "a_finals": 12
+        "driver": "Maxim Cook",
+        "a_finals": 13
       },
       {
         "driver": "Martin Owen",
@@ -281,6 +285,10 @@
       },
       {
         "driver": "Steve Ashton",
+        "a_finals": 6
+      },
+      {
+        "driver": "Sam Brown",
         "a_finals": 5
       },
       {
@@ -288,7 +296,7 @@
         "a_finals": 4
       },
       {
-        "driver": "Sam Brown",
+        "driver": "Phil Chapman",
         "a_finals": 4
       },
       {
@@ -312,12 +320,16 @@
         "a_finals": 3
       },
       {
-        "driver": "Phil Chapman",
+        "driver": "Terry Bates",
         "a_finals": 3
       },
       {
-        "driver": "Terry Bates",
-        "a_finals": 3
+        "driver": "Charlie Anyon",
+        "a_finals": 2
+      },
+      {
+        "driver": "Daniel Hurrell",
+        "a_finals": 2
       },
       {
         "driver": "Jon Baker",
@@ -332,19 +344,15 @@
         "a_finals": 1
       },
       {
-        "driver": "Charlie Anyon",
-        "a_finals": 1
-      },
-      {
-        "driver": "Daniel Hurrell",
-        "a_finals": 1
-      },
-      {
         "driver": "Gavin Knight",
         "a_finals": 1
       },
       {
         "driver": "Harry Mears",
+        "a_finals": 1
+      },
+      {
+        "driver": "Harry Porter",
         "a_finals": 1
       },
       {
@@ -733,7 +741,7 @@
   },
   "Stadium Trucks": {
     "name": "Stadium Trucks",
-    "entries_count": 179,
+    "entries_count": 188,
     "lap_record": {
       "lap_time": 11.18,
       "driver": "Andrew Stone-Wright",
@@ -842,6 +850,10 @@
         "wins": 3
       },
       {
+        "driver": "Jon Baker",
+        "wins": 2
+      },
+      {
         "driver": "Daniel Hurrell",
         "wins": 1
       },
@@ -851,10 +863,6 @@
       },
       {
         "driver": "Harry Porter",
-        "wins": 1
-      },
-      {
-        "driver": "Jon Baker",
         "wins": 1
       },
       {
@@ -876,12 +884,12 @@
         "podiums": 10
       },
       {
-        "driver": "Keith Halsey",
+        "driver": "David Attiwell",
         "podiums": 6
       },
       {
-        "driver": "David Attiwell",
-        "podiums": 5
+        "driver": "Keith Halsey",
+        "podiums": 6
       },
       {
         "driver": "Michael Halsey",
@@ -890,6 +898,10 @@
       {
         "driver": "Simon Mills",
         "podiums": 4
+      },
+      {
+        "driver": "Daniel Hurrell",
+        "podiums": 3
       },
       {
         "driver": "Harry Porter",
@@ -908,7 +920,7 @@
         "podiums": 2
       },
       {
-        "driver": "Daniel Hurrell",
+        "driver": "Jon Baker",
         "podiums": 2
       },
       {
@@ -921,10 +933,6 @@
       },
       {
         "driver": "Gavin Knight",
-        "podiums": 1
-      },
-      {
-        "driver": "Jon Baker",
         "podiums": 1
       },
       {
@@ -950,6 +958,10 @@
         "tqs": 3
       },
       {
+        "driver": "Daniel Hurrell",
+        "tqs": 2
+      },
+      {
         "driver": "David Attiwell",
         "tqs": 2
       },
@@ -960,10 +972,6 @@
       {
         "driver": "Michael Julian",
         "tqs": 2
-      },
-      {
-        "driver": "Daniel Hurrell",
-        "tqs": 1
       },
       {
         "driver": "Gavin Knight",
@@ -981,31 +989,31 @@
     "leaderboard_afinals": [
       {
         "driver": "Jake Coombs",
-        "a_finals": 18
+        "a_finals": 19
       },
       {
         "driver": "Nathan Jarvis",
-        "a_finals": 16
+        "a_finals": 17
       },
       {
         "driver": "Barry Norris",
         "a_finals": 15
       },
       {
+        "driver": "Luke Coombs",
+        "a_finals": 9
+      },
+      {
         "driver": "Andrew Stone-Wright",
         "a_finals": 8
       },
       {
-        "driver": "Luke Coombs",
-        "a_finals": 8
+        "driver": "David Attiwell",
+        "a_finals": 7
       },
       {
         "driver": "Simon Mills",
         "a_finals": 7
-      },
-      {
-        "driver": "David Attiwell",
-        "a_finals": 6
       },
       {
         "driver": "Keith Halsey",
@@ -1030,6 +1038,10 @@
       {
         "driver": "Sean Buller",
         "a_finals": 5
+      },
+      {
+        "driver": "Daniel Hurrell",
+        "a_finals": 3
       },
       {
         "driver": "Edward Wenmouth",
@@ -1060,7 +1072,7 @@
         "a_finals": 2
       },
       {
-        "driver": "Daniel Hurrell",
+        "driver": "Dave McCarthy",
         "a_finals": 2
       },
       {
@@ -1068,7 +1080,15 @@
         "a_finals": 2
       },
       {
+        "driver": "Jon Baker",
+        "a_finals": 2
+      },
+      {
         "driver": "Jonathan May",
+        "a_finals": 2
+      },
+      {
+        "driver": "Mark Martin",
         "a_finals": 2
       },
       {
@@ -1076,15 +1096,11 @@
         "a_finals": 2
       },
       {
-        "driver": "Dave McCarthy",
+        "driver": "Barry Elms",
         "a_finals": 1
       },
       {
         "driver": "Gavin Knight",
-        "a_finals": 1
-      },
-      {
-        "driver": "Jon Baker",
         "a_finals": 1
       },
       {
@@ -1093,10 +1109,6 @@
       },
       {
         "driver": "Luke Goodfellow",
-        "a_finals": 1
-      },
-      {
-        "driver": "Mark Martin",
         "a_finals": 1
       },
       {
@@ -1115,7 +1127,7 @@
   },
   "Vintage / Rear Motor": {
     "name": "Vintage / Rear Motor",
-    "entries_count": 233,
+    "entries_count": 249,
     "lap_record": {
       "lap_time": 11.68,
       "driver": "Mark Skinner",
@@ -1217,7 +1229,7 @@
       },
       {
         "driver": "Paul Field",
-        "wins": 2
+        "wins": 3
       },
       {
         "driver": "Alan Stocks",
@@ -1246,11 +1258,11 @@
     ],
     "leaderboard_podiums": [
       {
-        "driver": "Gavin Knight",
-        "podiums": 9
+        "driver": "Jordan Newbery",
+        "podiums": 10
       },
       {
-        "driver": "Jordan Newbery",
+        "driver": "Gavin Knight",
         "podiums": 9
       },
       {
@@ -1258,11 +1270,11 @@
         "podiums": 7
       },
       {
-        "driver": "Bryan Burrows",
-        "podiums": 5
+        "driver": "Gary Stocks",
+        "podiums": 6
       },
       {
-        "driver": "Gary Stocks",
+        "driver": "Bryan Burrows",
         "podiums": 5
       },
       {
@@ -1278,11 +1290,11 @@
         "podiums": 3
       },
       {
-        "driver": "Jon Baker",
-        "podiums": 2
+        "driver": "Paul Field",
+        "podiums": 3
       },
       {
-        "driver": "Paul Field",
+        "driver": "Jon Baker",
         "podiums": 2
       },
       {
@@ -1340,11 +1352,11 @@
         "tqs": 3
       },
       {
-        "driver": "Gavin Knight",
-        "tqs": 2
+        "driver": "Paul Field",
+        "tqs": 3
       },
       {
-        "driver": "Paul Field",
+        "driver": "Gavin Knight",
         "tqs": 2
       },
       {
@@ -1359,6 +1371,10 @@
     "leaderboard_afinals": [
       {
         "driver": "Alan Stocks",
+        "a_finals": 11
+      },
+      {
+        "driver": "Jordan Newbery",
         "a_finals": 11
       },
       {
@@ -1378,19 +1394,15 @@
         "a_finals": 10
       },
       {
-        "driver": "Jordan Newbery",
-        "a_finals": 10
-      },
-      {
         "driver": "Dan Harding",
         "a_finals": 9
       },
       {
-        "driver": "Bryan Burrows",
-        "a_finals": 8
+        "driver": "Gary Stocks",
+        "a_finals": 9
       },
       {
-        "driver": "Gary Stocks",
+        "driver": "Bryan Burrows",
         "a_finals": 8
       },
       {
@@ -1402,16 +1414,16 @@
         "a_finals": 7
       },
       {
-        "driver": "Marc Biddiss",
-        "a_finals": 6
-      },
-      {
         "driver": "Mark Stocks",
-        "a_finals": 6
+        "a_finals": 7
       },
       {
         "driver": "Chris Cooke",
-        "a_finals": 5
+        "a_finals": 6
+      },
+      {
+        "driver": "Marc Biddiss",
+        "a_finals": 6
       },
       {
         "driver": "Mark Skinner",
@@ -1423,6 +1435,10 @@
       },
       {
         "driver": "Harry Davis",
+        "a_finals": 3
+      },
+      {
+        "driver": "Paul Field",
         "a_finals": 3
       },
       {
@@ -1446,7 +1462,7 @@
         "a_finals": 2
       },
       {
-        "driver": "Paul Field",
+        "driver": "Martial Radford",
         "a_finals": 2
       },
       {
@@ -1482,11 +1498,15 @@
         "a_finals": 1
       },
       {
+        "driver": "Mark Field",
+        "a_finals": 1
+      },
+      {
         "driver": "Mark Hicks",
         "a_finals": 1
       },
       {
-        "driver": "Martial Radford",
+        "driver": "Paul Hopkins",
         "a_finals": 1
       },
       {

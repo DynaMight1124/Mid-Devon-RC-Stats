@@ -4,51 +4,51 @@
   "summary": {
     "name": "Daniel Hurrell",
     "slug": "daniel-hurrell",
-    "meetings_count": 15,
-    "attendance_pct": 75.0,
-    "total_laps": 1627,
+    "meetings_count": 16,
+    "attendance_pct": 76.2,
+    "total_laps": 1788,
     "a_final_wins": 1,
-    "a_final_podiums": 2,
-    "a_final_appearances": 3,
-    "a_final_rate": 20.0,
-    "a_final_podium_rate": 66.7,
-    "a_final_avg_pos": 3.3,
+    "a_final_podiums": 4,
+    "a_final_appearances": 5,
+    "a_final_rate": 25.0,
+    "a_final_podium_rate": 80.0,
+    "a_final_avg_pos": 3.2,
     "a_finals_by_class": {
-      "2WD Buggy": 1,
-      "Stadium Trucks": 2
+      "2WD Buggy": 2,
+      "Stadium Trucks": 3
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 15,
-        "attendance_pct": 75.0,
-        "a_final_appearances": 1,
+        "meetings_count": 16,
+        "attendance_pct": 76.2,
+        "a_final_appearances": 2,
         "a_final_wins": 0,
-        "a_final_podiums": 0,
-        "a_final_rate": 6.7,
-        "a_final_avg_pos": 6.0,
-        "total_laps": 1451,
+        "a_final_podiums": 1,
+        "a_final_rate": 12.5,
+        "a_final_avg_pos": 4.5,
+        "total_laps": 1537,
         "tqs": 0
       },
       "Stadium Trucks": {
-        "meetings_count": 2,
-        "attendance_pct": 10.0,
-        "a_final_appearances": 2,
+        "meetings_count": 3,
+        "attendance_pct": 14.3,
+        "a_final_appearances": 3,
         "a_final_wins": 1,
-        "a_final_podiums": 2,
+        "a_final_podiums": 3,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 2.0,
-        "total_laps": 176,
-        "tqs": 1
+        "a_final_avg_pos": 2.3,
+        "total_laps": 251,
+        "tqs": 2
       }
     },
-    "tqs": 1,
+    "tqs": 2,
     "classes": [
       "2WD Buggy",
       "Stadium Trucks"
     ],
     "best_lap": 12.19,
-    "metronome": 1.6,
-    "badges_count": 4
+    "metronome": 1.64,
+    "badges_count": 5
   },
   "badges": [
     {
@@ -58,10 +58,16 @@
       "desc": "Won an A-Final"
     },
     {
+      "id": "pole_king",
+      "label": "Pole King",
+      "icon": "target",
+      "desc": "2+ Top Qualifiers (TQ)"
+    },
+    {
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 75.0% of meetings"
+      "desc": "Attended 76.2% of meetings"
     },
     {
       "id": "multi_class",
@@ -98,10 +104,10 @@
     "highest_finishes_per_class": {
       "2WD Buggy": {
         "final": "A Final",
-        "position": 6,
-        "rank": 6,
-        "meeting_date": "03-Dec-2023",
-        "meeting_title": "23/24 Winter Series Round 3"
+        "position": 3,
+        "rank": 3,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
       },
       "Stadium Trucks": {
         "final": "A Final",
@@ -112,7 +118,7 @@
       }
     },
     "highest_quals_per_class": {
-      "2WD Buggy": 8,
+      "2WD Buggy": 4,
       "Stadium Trucks": 1
     },
     "best10_per_class": {
@@ -121,6 +127,34 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 3,
+      "laps": 14,
+      "total_seconds": 300.27,
+      "best_lap": 18.5,
+      "average_lap": 21.44,
+      "best10": 19.84
+    },
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 3,
+      "laps": 17,
+      "total_seconds": 301.14,
+      "best_lap": 16.78,
+      "average_lap": 17.71,
+      "best10": 17.1
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

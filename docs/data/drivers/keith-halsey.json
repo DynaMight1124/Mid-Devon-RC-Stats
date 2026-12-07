@@ -5,7 +5,7 @@
     "name": "Keith Halsey",
     "slug": "keith-halsey",
     "meetings_count": 19,
-    "attendance_pct": 95.0,
+    "attendance_pct": 90.5,
     "total_laps": 3209,
     "a_final_wins": 11,
     "a_final_podiums": 18,
@@ -22,7 +22,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 19,
-        "attendance_pct": 95.0,
+        "attendance_pct": 90.5,
         "a_final_appearances": 18,
         "a_final_wins": 1,
         "a_final_podiums": 5,
@@ -33,7 +33,7 @@
       },
       "4WD Buggy": {
         "meetings_count": 7,
-        "attendance_pct": 35.0,
+        "attendance_pct": 33.3,
         "a_final_appearances": 7,
         "a_final_wins": 5,
         "a_final_podiums": 6,
@@ -44,7 +44,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 7,
-        "attendance_pct": 35.0,
+        "attendance_pct": 33.3,
         "a_final_appearances": 6,
         "a_final_wins": 4,
         "a_final_podiums": 6,
@@ -55,7 +55,7 @@
       },
       "Vintage / Rear Motor": {
         "meetings_count": 1,
-        "attendance_pct": 5.0,
+        "attendance_pct": 4.8,
         "a_final_appearances": 1,
         "a_final_wins": 1,
         "a_final_podiums": 1,
@@ -99,7 +99,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 95.0% of meetings"
+      "desc": "Attended 90.5% of meetings"
     },
     {
       "id": "multi_class",

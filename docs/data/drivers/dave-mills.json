@@ -4,13 +4,13 @@
   "summary": {
     "name": "Dave Mills",
     "slug": "dave-mills",
-    "meetings_count": 7,
-    "attendance_pct": 35.0,
-    "total_laps": 1047,
+    "meetings_count": 8,
+    "attendance_pct": 38.1,
+    "total_laps": 1181,
     "a_final_wins": 0,
     "a_final_podiums": 1,
     "a_final_appearances": 4,
-    "a_final_rate": 57.1,
+    "a_final_rate": 50.0,
     "a_final_podium_rate": 25.0,
     "a_final_avg_pos": 4.5,
     "a_finals_by_class": {
@@ -21,19 +21,19 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 6,
-        "attendance_pct": 30.0,
+        "meetings_count": 7,
+        "attendance_pct": 33.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 457,
+        "total_laps": 526,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 4,
-        "attendance_pct": 20.0,
+        "attendance_pct": 19.0,
         "a_final_appearances": 4,
         "a_final_wins": 0,
         "a_final_podiums": 1,
@@ -44,7 +44,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 1,
-        "attendance_pct": 5.0,
+        "attendance_pct": 4.8,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -54,14 +54,14 @@
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 4,
-        "attendance_pct": 20.0,
+        "meetings_count": 5,
+        "attendance_pct": 23.8,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 266,
+        "total_laps": 331,
         "tqs": 0
       }
     },
@@ -73,7 +73,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 14.85,
-    "metronome": 2.66,
+    "metronome": 2.58,
     "badges_count": 1
   },
   "badges": [
@@ -148,6 +148,34 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 3,
+      "laps": 13,
+      "total_seconds": 307.12,
+      "best_lap": 21.49,
+      "average_lap": 23.62,
+      "best10": 23.09
+    },
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "E Final",
+      "position": 1,
+      "laps": 14,
+      "total_seconds": 307.95,
+      "best_lap": 20.05,
+      "average_lap": 21.99,
+      "best10": 21.06
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

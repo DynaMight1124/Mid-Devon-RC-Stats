@@ -4,28 +4,28 @@
   "summary": {
     "name": "Steve Ashton",
     "slug": "steve-ashton",
-    "meetings_count": 5,
-    "attendance_pct": 25.0,
-    "total_laps": 451,
+    "meetings_count": 6,
+    "attendance_pct": 28.6,
+    "total_laps": 538,
     "a_final_wins": 1,
     "a_final_podiums": 3,
-    "a_final_appearances": 5,
+    "a_final_appearances": 6,
     "a_final_rate": 100.0,
-    "a_final_podium_rate": 60.0,
-    "a_final_avg_pos": 4.0,
+    "a_final_podium_rate": 50.0,
+    "a_final_avg_pos": 4.2,
     "a_finals_by_class": {
-      "2WD Buggy": 5
+      "2WD Buggy": 6
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 5,
-        "attendance_pct": 25.0,
-        "a_final_appearances": 5,
+        "meetings_count": 6,
+        "attendance_pct": 28.6,
+        "a_final_appearances": 6,
         "a_final_wins": 1,
         "a_final_podiums": 3,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 4.0,
-        "total_laps": 451,
+        "a_final_avg_pos": 4.2,
+        "total_laps": 538,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 12.43,
-    "metronome": 0.97,
+    "metronome": 1.09,
     "badges_count": 1
   },
   "badges": [
@@ -67,13 +67,27 @@
       }
     },
     "highest_quals_per_class": {
-      "2WD Buggy": 3
+      "2WD Buggy": 2
     },
     "best10_per_class": {
       "2WD Buggy": 12.71
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 5,
+      "laps": 17,
+      "total_seconds": 303.22,
+      "best_lap": 16.11,
+      "average_lap": 17.83,
+      "best10": 16.65
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

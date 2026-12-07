@@ -5,7 +5,7 @@
     "name": "Michael Julian",
     "slug": "michael-julian",
     "meetings_count": 16,
-    "attendance_pct": 80.0,
+    "attendance_pct": 76.2,
     "total_laps": 1530,
     "a_final_wins": 0,
     "a_final_podiums": 3,
@@ -20,7 +20,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 12,
-        "attendance_pct": 60.0,
+        "attendance_pct": 57.1,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -31,7 +31,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 5,
-        "attendance_pct": 25.0,
+        "attendance_pct": 23.8,
         "a_final_appearances": 5,
         "a_final_wins": 0,
         "a_final_podiums": 3,
@@ -61,7 +61,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 80.0% of meetings"
+      "desc": "Attended 76.2% of meetings"
     },
     {
       "id": "multi_class",

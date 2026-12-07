@@ -5,7 +5,7 @@
     "name": "Paul Norris",
     "slug": "paul-norris",
     "meetings_count": 6,
-    "attendance_pct": 30.0,
+    "attendance_pct": 28.6,
     "total_laps": 540,
     "a_final_wins": 0,
     "a_final_podiums": 1,
@@ -19,7 +19,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 6,
-        "attendance_pct": 30.0,
+        "attendance_pct": 28.6,
         "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 1,

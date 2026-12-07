@@ -4,13 +4,13 @@
   "summary": {
     "name": "Callum Mitchell",
     "slug": "callum-mitchell",
-    "meetings_count": 9,
-    "attendance_pct": 45.0,
-    "total_laps": 857,
+    "meetings_count": 10,
+    "attendance_pct": 47.6,
+    "total_laps": 892,
     "a_final_wins": 1,
     "a_final_podiums": 3,
     "a_final_appearances": 9,
-    "a_final_rate": 100.0,
+    "a_final_rate": 90.0,
     "a_final_podium_rate": 33.3,
     "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 9,
-        "attendance_pct": 45.0,
+        "meetings_count": 10,
+        "attendance_pct": 47.6,
         "a_final_appearances": 9,
         "a_final_wins": 1,
         "a_final_podiums": 3,
-        "a_final_rate": 100.0,
+        "a_final_rate": 90.0,
         "a_final_avg_pos": 5.2,
-        "total_laps": 857,
+        "total_laps": 892,
         "tqs": 2
       }
     },

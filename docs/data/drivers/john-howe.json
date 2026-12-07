@@ -4,13 +4,13 @@
   "summary": {
     "name": "John Howe",
     "slug": "john-howe",
-    "meetings_count": 20,
+    "meetings_count": 21,
     "attendance_pct": 100.0,
-    "total_laps": 1775,
+    "total_laps": 1845,
     "a_final_wins": 0,
     "a_final_podiums": 3,
     "a_final_appearances": 10,
-    "a_final_rate": 50.0,
+    "a_final_rate": 47.6,
     "a_final_podium_rate": 30.0,
     "a_final_avg_pos": 5.2,
     "a_finals_by_class": {
@@ -20,7 +20,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 7,
-        "attendance_pct": 35.0,
+        "attendance_pct": 33.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -30,14 +30,14 @@
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 13,
-        "attendance_pct": 65.0,
+        "meetings_count": 14,
+        "attendance_pct": 66.7,
         "a_final_appearances": 10,
         "a_final_wins": 0,
         "a_final_podiums": 3,
-        "a_final_rate": 76.9,
+        "a_final_rate": 71.4,
         "a_final_avg_pos": 5.2,
-        "total_laps": 1081,
+        "total_laps": 1151,
         "tqs": 0
       }
     },
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 12.45,
-    "metronome": 1.5,
+    "metronome": 1.47,
     "badges_count": 2
   },
   "badges": [
@@ -109,6 +109,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 1,
+      "laps": 15,
+      "total_seconds": 320.44,
+      "best_lap": 20.6,
+      "average_lap": 21.36,
+      "best10": 21.06
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

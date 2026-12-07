@@ -4,28 +4,28 @@
   "summary": {
     "name": "Charlie Anyon",
     "slug": "charlie-anyon",
-    "meetings_count": 3,
-    "attendance_pct": 15.0,
-    "total_laps": 301,
+    "meetings_count": 4,
+    "attendance_pct": 19.0,
+    "total_laps": 386,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 1,
-    "a_final_rate": 33.3,
+    "a_final_appearances": 2,
+    "a_final_rate": 50.0,
     "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 7.0,
+    "a_final_avg_pos": 6.5,
     "a_finals_by_class": {
-      "2WD Buggy": 1
+      "2WD Buggy": 2
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 3,
-        "attendance_pct": 15.0,
-        "a_final_appearances": 1,
+        "meetings_count": 4,
+        "attendance_pct": 19.0,
+        "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 33.3,
-        "a_final_avg_pos": 7.0,
-        "total_laps": 301,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 6.5,
+        "total_laps": 386,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 12.46,
-    "metronome": 1.16,
+    "metronome": 1.13,
     "badges_count": 0
   },
   "badges": [],
@@ -53,10 +53,10 @@
     "highest_finishes_per_class": {
       "2WD Buggy": {
         "final": "A Final",
-        "position": 7,
-        "rank": 7,
-        "meeting_date": "04-Oct-2026",
-        "meeting_title": "26/27 Winter Series Round 1"
+        "position": 6,
+        "rank": 6,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
       }
     },
     "highest_quals_per_class": {
@@ -67,6 +67,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 6,
+      "laps": 17,
+      "total_seconds": 303.87,
+      "best_lap": 16.83,
+      "average_lap": 17.87,
+      "best10": 17.17
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

@@ -5,7 +5,7 @@
     "name": "Ricky Newcombe",
     "slug": "ricky-newcombe",
     "meetings_count": 12,
-    "attendance_pct": 60.0,
+    "attendance_pct": 57.1,
     "total_laps": 2139,
     "a_final_wins": 1,
     "a_final_podiums": 5,
@@ -21,7 +21,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 12,
-        "attendance_pct": 60.0,
+        "attendance_pct": 57.1,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -32,7 +32,7 @@
       },
       "4WD Buggy": {
         "meetings_count": 10,
-        "attendance_pct": 50.0,
+        "attendance_pct": 47.6,
         "a_final_appearances": 9,
         "a_final_wins": 1,
         "a_final_podiums": 5,
@@ -43,7 +43,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 2,
-        "attendance_pct": 10.0,
+        "attendance_pct": 9.5,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,

@@ -4,22 +4,34 @@
   "summary": {
     "name": "Jonathan May",
     "slug": "jonathan-may",
-    "meetings_count": 2,
-    "attendance_pct": 10.0,
-    "total_laps": 122,
+    "meetings_count": 3,
+    "attendance_pct": 14.3,
+    "total_laps": 201,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 2,
-    "a_final_rate": 100.0,
+    "a_final_rate": 66.7,
     "a_final_podium_rate": 0.0,
     "a_final_avg_pos": 5.0,
     "a_finals_by_class": {
+      "2WD Buggy": 0,
       "Stadium Trucks": 2
     },
     "by_class": {
+      "2WD Buggy": {
+        "meetings_count": 1,
+        "attendance_pct": 4.8,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 79,
+        "tqs": 0
+      },
       "Stadium Trucks": {
         "meetings_count": 2,
-        "attendance_pct": 10.0,
+        "attendance_pct": 9.5,
         "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -31,18 +43,33 @@
     },
     "tqs": 0,
     "classes": [
+      "2WD Buggy",
       "Stadium Trucks"
     ],
     "best_lap": 17.02,
-    "metronome": 1.69,
-    "badges_count": 0
+    "metronome": 1.58,
+    "badges_count": 1
   },
-  "badges": [],
+  "badges": [
+    {
+      "id": "multi_class",
+      "label": "Multi-Class",
+      "icon": "shuffle",
+      "desc": "Competes in multiple classes"
+    }
+  ],
   "personal_bests": {
     "best_laps_per_class": {
+      "2WD Buggy": 17.7,
       "Stadium Trucks": 17.02
     },
     "best_runs_per_class": {
+      "2WD Buggy": {
+        "laps": 16,
+        "seconds": 310.95,
+        "result_str": "16 / 310.95",
+        "meeting_date": "06-Dec-2026"
+      },
       "Stadium Trucks": {
         "laps": 16,
         "seconds": 305.11,
@@ -51,6 +78,13 @@
       }
     },
     "highest_finishes_per_class": {
+      "2WD Buggy": {
+        "final": "C Final",
+        "position": 5,
+        "rank": 25,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
+      },
       "Stadium Trucks": {
         "final": "A Final",
         "position": 5,
@@ -60,13 +94,29 @@
       }
     },
     "highest_quals_per_class": {
+      "2WD Buggy": 24,
       "Stadium Trucks": 5
     },
     "best10_per_class": {
+      "2WD Buggy": 18.38,
       "Stadium Trucks": 17.84
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 5,
+      "laps": 16,
+      "total_seconds": 310.95,
+      "best_lap": 18.08,
+      "average_lap": 19.43,
+      "best10": 18.57
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

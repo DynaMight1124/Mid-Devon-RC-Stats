@@ -4,23 +4,23 @@
   "summary": {
     "name": "Dave McCarthy",
     "slug": "dave-mccarthy",
-    "meetings_count": 5,
-    "attendance_pct": 25.0,
-    "total_laps": 441,
+    "meetings_count": 6,
+    "attendance_pct": 28.6,
+    "total_laps": 485,
     "a_final_wins": 0,
     "a_final_podiums": 0,
-    "a_final_appearances": 1,
-    "a_final_rate": 20.0,
+    "a_final_appearances": 2,
+    "a_final_rate": 33.3,
     "a_final_podium_rate": 0.0,
-    "a_final_avg_pos": 8.0,
+    "a_final_avg_pos": 8.5,
     "a_finals_by_class": {
       "2WD Buggy": 0,
-      "Stadium Trucks": 1
+      "Stadium Trucks": 2
     },
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 4,
-        "attendance_pct": 20.0,
+        "attendance_pct": 19.0,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -30,14 +30,14 @@
         "tqs": 0
       },
       "Stadium Trucks": {
-        "meetings_count": 1,
-        "attendance_pct": 5.0,
-        "a_final_appearances": 1,
+        "meetings_count": 2,
+        "attendance_pct": 9.5,
+        "a_final_appearances": 2,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 8.0,
-        "total_laps": 79,
+        "a_final_avg_pos": 8.5,
+        "total_laps": 123,
         "tqs": 0
       }
     },
@@ -103,6 +103,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Stadium Trucks",
+      "final": "A Final",
+      "position": 9,
+      "laps": 0,
+      "total_seconds": 0.0,
+      "best_lap": null,
+      "average_lap": null,
+      "best10": null
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

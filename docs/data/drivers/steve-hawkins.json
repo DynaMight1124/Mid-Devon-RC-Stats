@@ -5,7 +5,7 @@
     "name": "Steve Hawkins",
     "slug": "steve-hawkins",
     "meetings_count": 7,
-    "attendance_pct": 35.0,
+    "attendance_pct": 33.3,
     "total_laps": 570,
     "a_final_wins": 0,
     "a_final_podiums": 0,
@@ -19,7 +19,7 @@
     "by_class": {
       "Vintage / Rear Motor": {
         "meetings_count": 7,
-        "attendance_pct": 35.0,
+        "attendance_pct": 33.3,
         "a_final_appearances": 4,
         "a_final_wins": 0,
         "a_final_podiums": 0,

@@ -4,24 +4,24 @@
   "summary": {
     "name": "Paul Hopkins",
     "slug": "paul-hopkins",
-    "meetings_count": 17,
-    "attendance_pct": 85.0,
-    "total_laps": 1802,
+    "meetings_count": 18,
+    "attendance_pct": 85.7,
+    "total_laps": 1872,
     "a_final_wins": 0,
     "a_final_podiums": 5,
-    "a_final_appearances": 7,
-    "a_final_rate": 35.3,
-    "a_final_podium_rate": 71.4,
+    "a_final_appearances": 8,
+    "a_final_rate": 38.9,
+    "a_final_podium_rate": 62.5,
     "a_final_avg_pos": 3.6,
     "a_finals_by_class": {
       "2WD Buggy": 1,
       "4WD Buggy": 6,
-      "Vintage / Rear Motor": 0
+      "Vintage / Rear Motor": 1
     },
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 12,
-        "attendance_pct": 60.0,
+        "attendance_pct": 57.1,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -32,7 +32,7 @@
       },
       "4WD Buggy": {
         "meetings_count": 7,
-        "attendance_pct": 35.0,
+        "attendance_pct": 33.3,
         "a_final_appearances": 6,
         "a_final_wins": 0,
         "a_final_podiums": 5,
@@ -42,14 +42,14 @@
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 1,
-        "attendance_pct": 5.0,
-        "a_final_appearances": 0,
+        "meetings_count": 2,
+        "attendance_pct": 9.5,
+        "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 35,
+        "a_final_rate": 50.0,
+        "a_final_avg_pos": 4.0,
+        "total_laps": 105,
         "tqs": 0
       }
     },
@@ -74,7 +74,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 85.0% of meetings"
+      "desc": "Attended 85.7% of meetings"
     },
     {
       "id": "multi_class",
@@ -101,6 +101,12 @@
         "seconds": 308.38,
         "result_str": "24 / 308.38",
         "meeting_date": "02-Feb-2025"
+      },
+      "Vintage / Rear Motor": {
+        "laps": 15,
+        "seconds": 300.62,
+        "result_str": "15 / 300.62",
+        "meeting_date": "06-Dec-2026"
       }
     },
     "highest_finishes_per_class": {
@@ -117,6 +123,13 @@
         "rank": 2,
         "meeting_date": "01-Dec-2024",
         "meeting_title": "24/25 Winter Series Round 4"
+      },
+      "Vintage / Rear Motor": {
+        "final": "A Final",
+        "position": 4,
+        "rank": 4,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
       }
     },
     "highest_quals_per_class": {
@@ -131,6 +144,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 4,
+      "laps": 15,
+      "total_seconds": 300.62,
+      "best_lap": 18.98,
+      "average_lap": 20.04,
+      "best10": 19.49
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

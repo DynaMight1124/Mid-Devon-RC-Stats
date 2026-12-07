@@ -4,36 +4,36 @@
   "summary": {
     "name": "Jordan Newbery",
     "slug": "jordan-newbery",
-    "meetings_count": 14,
-    "attendance_pct": 70.0,
-    "total_laps": 2811,
-    "a_final_wins": 14,
-    "a_final_podiums": 22,
-    "a_final_appearances": 28,
+    "meetings_count": 15,
+    "attendance_pct": 71.4,
+    "total_laps": 2961,
+    "a_final_wins": 15,
+    "a_final_podiums": 24,
+    "a_final_appearances": 30,
     "a_final_rate": 100.0,
-    "a_final_podium_rate": 78.6,
-    "a_final_avg_pos": 2.6,
+    "a_final_podium_rate": 80.0,
+    "a_final_avg_pos": 2.5,
     "a_finals_by_class": {
-      "2WD Buggy": 14,
+      "2WD Buggy": 15,
       "4WD Buggy": 3,
       "Stadium Trucks": 1,
-      "Vintage / Rear Motor": 10
+      "Vintage / Rear Motor": 11
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 14,
-        "attendance_pct": 70.0,
-        "a_final_appearances": 14,
-        "a_final_wins": 3,
-        "a_final_podiums": 9,
+        "meetings_count": 15,
+        "attendance_pct": 71.4,
+        "a_final_appearances": 15,
+        "a_final_wins": 4,
+        "a_final_podiums": 10,
         "a_final_rate": 100.0,
-        "a_final_avg_pos": 3.6,
-        "total_laps": 1431,
-        "tqs": 3
+        "a_final_avg_pos": 3.4,
+        "total_laps": 1520,
+        "tqs": 4
       },
       "4WD Buggy": {
         "meetings_count": 3,
-        "attendance_pct": 15.0,
+        "attendance_pct": 14.3,
         "a_final_appearances": 3,
         "a_final_wins": 3,
         "a_final_podiums": 3,
@@ -44,7 +44,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 1,
-        "attendance_pct": 5.0,
+        "attendance_pct": 4.8,
         "a_final_appearances": 1,
         "a_final_wins": 1,
         "a_final_podiums": 1,
@@ -54,18 +54,18 @@
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 10,
-        "attendance_pct": 50.0,
-        "a_final_appearances": 10,
+        "meetings_count": 11,
+        "attendance_pct": 52.4,
+        "a_final_appearances": 11,
         "a_final_wins": 7,
-        "a_final_podiums": 9,
+        "a_final_podiums": 10,
         "a_final_rate": 100.0,
         "a_final_avg_pos": 1.8,
-        "total_laps": 973,
+        "total_laps": 1034,
         "tqs": 7
       }
     },
-    "tqs": 13,
+    "tqs": 14,
     "classes": [
       "2WD Buggy",
       "4WD Buggy",
@@ -73,7 +73,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 11.13,
-    "metronome": 1.02,
+    "metronome": 1.0,
     "badges_count": 7
   },
   "badges": [
@@ -99,7 +99,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 70.0% of meetings"
+      "desc": "Attended 71.4% of meetings"
     },
     {
       "id": "multi_class",
@@ -197,6 +197,34 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 2,
+      "laps": 0,
+      "total_seconds": 0.0,
+      "best_lap": 18.12,
+      "average_lap": 19.19,
+      "best10": 18.65
+    },
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 1,
+      "laps": 18,
+      "total_seconds": 308.43,
+      "best_lap": 16.72,
+      "average_lap": 17.13,
+      "best10": 16.96
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

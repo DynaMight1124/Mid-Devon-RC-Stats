@@ -4,23 +4,23 @@
   "summary": {
     "name": "Paul Field",
     "slug": "paul-field",
-    "meetings_count": 5,
-    "attendance_pct": 25.0,
-    "total_laps": 485,
-    "a_final_wins": 2,
-    "a_final_podiums": 4,
-    "a_final_appearances": 5,
+    "meetings_count": 6,
+    "attendance_pct": 28.6,
+    "total_laps": 567,
+    "a_final_wins": 3,
+    "a_final_podiums": 5,
+    "a_final_appearances": 6,
     "a_final_rate": 100.0,
-    "a_final_podium_rate": 80.0,
-    "a_final_avg_pos": 2.6,
+    "a_final_podium_rate": 83.3,
+    "a_final_avg_pos": 2.3,
     "a_finals_by_class": {
       "2WD Buggy": 3,
-      "Vintage / Rear Motor": 2
+      "Vintage / Rear Motor": 3
     },
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 3,
-        "attendance_pct": 15.0,
+        "attendance_pct": 14.3,
         "a_final_appearances": 3,
         "a_final_wins": 0,
         "a_final_podiums": 2,
@@ -30,32 +30,38 @@
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 2,
-        "attendance_pct": 10.0,
-        "a_final_appearances": 2,
-        "a_final_wins": 2,
-        "a_final_podiums": 2,
+        "meetings_count": 3,
+        "attendance_pct": 14.3,
+        "a_final_appearances": 3,
+        "a_final_wins": 3,
+        "a_final_podiums": 3,
         "a_final_rate": 100.0,
         "a_final_avg_pos": 1.0,
-        "total_laps": 172,
-        "tqs": 2
+        "total_laps": 254,
+        "tqs": 3
       }
     },
-    "tqs": 2,
+    "tqs": 3,
     "classes": [
       "2WD Buggy",
       "Vintage / Rear Motor"
     ],
     "best_lap": 13.06,
-    "metronome": 0.84,
-    "badges_count": 4
+    "metronome": 0.79,
+    "badges_count": 5
   },
   "badges": [
     {
-      "id": "winner",
-      "label": "Race Winner",
-      "icon": "medal",
-      "desc": "Won an A-Final"
+      "id": "champion",
+      "label": "Multi-Winner",
+      "icon": "trophy",
+      "desc": "Won 3+ A-Finals"
+    },
+    {
+      "id": "podium_master",
+      "label": "Podium Regular",
+      "icon": "award",
+      "desc": "5+ A-Final Podiums"
     },
     {
       "id": "pole_king",
@@ -121,6 +127,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "A Final",
+      "position": 1,
+      "laps": 16,
+      "total_seconds": 302.35,
+      "best_lap": 18.35,
+      "average_lap": 18.89,
+      "best10": 18.59
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

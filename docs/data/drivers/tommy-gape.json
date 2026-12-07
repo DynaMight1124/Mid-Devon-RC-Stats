@@ -5,7 +5,7 @@
     "name": "Tommy Gape",
     "slug": "tommy-gape",
     "meetings_count": 6,
-    "attendance_pct": 30.0,
+    "attendance_pct": 28.6,
     "total_laps": 481,
     "a_final_wins": 0,
     "a_final_podiums": 0,
@@ -20,7 +20,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 3,
-        "attendance_pct": 15.0,
+        "attendance_pct": 14.3,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -31,7 +31,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 3,
-        "attendance_pct": 15.0,
+        "attendance_pct": 14.3,
         "a_final_appearances": 3,
         "a_final_wins": 0,
         "a_final_podiums": 0,

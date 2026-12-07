@@ -1,5 +1,44 @@
 [
   {
+    "id": 22152,
+    "date": "06-Dec-2026",
+    "title": "26/27 Winter Series Round 3",
+    "season": "26/27",
+    "drivers_count": 49,
+    "total_laps": 4331,
+    "races_count": 308,
+    "winners": {
+      "2WD Buggy": {
+        "driver": "Jordan Newbery",
+        "laps": 18,
+        "seconds": 308.43,
+        "result": "18 / 308.43"
+      },
+      "Stadium Trucks": {
+        "driver": "Jon Baker",
+        "laps": 16,
+        "seconds": 312.9,
+        "result": "16 / 312.90"
+      },
+      "Vintage / Rear Motor": {
+        "driver": "Paul Field",
+        "laps": 16,
+        "seconds": 302.35,
+        "result": "16 / 302.35"
+      }
+    },
+    "tqs": {
+      "2WD Buggy": "Jordan Newbery",
+      "Stadium Trucks": "Daniel Hurrell",
+      "Vintage / Rear Motor": "Paul Field"
+    },
+    "fastest_lap": {
+      "time": 16.11,
+      "driver": "Steve Ashton",
+      "class": "2WD Buggy"
+    }
+  },
+  {
     "id": 21757,
     "date": "01-Nov-2026",
     "title": "26/27 Winter Series Round 2",

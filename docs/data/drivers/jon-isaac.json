@@ -4,9 +4,9 @@
   "summary": {
     "name": "Jon Isaac",
     "slug": "jon-isaac",
-    "meetings_count": 1,
-    "attendance_pct": 5.0,
-    "total_laps": 83,
+    "meetings_count": 2,
+    "attendance_pct": 9.5,
+    "total_laps": 138,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.0,
+        "meetings_count": 2,
+        "attendance_pct": 9.5,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 83,
+        "total_laps": 138,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 16.36,
-    "metronome": 1.34,
+    "metronome": 1.98,
     "badges_count": 0
   },
   "badges": [],
@@ -52,21 +52,35 @@
     },
     "highest_finishes_per_class": {
       "2WD Buggy": {
-        "final": "E Final",
-        "position": 2,
-        "rank": 42,
-        "meeting_date": "04-Oct-2026",
-        "meeting_title": "26/27 Winter Series Round 1"
+        "final": "D Final",
+        "position": 8,
+        "rank": 38,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
       }
     },
     "highest_quals_per_class": {
-      "2WD Buggy": 34
+      "2WD Buggy": 31
     },
     "best10_per_class": {
       "2WD Buggy": 17.11
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "D Final",
+      "position": 8,
+      "laps": 6,
+      "total_seconds": 132.88,
+      "best_lap": 19.51,
+      "average_lap": 22.14,
+      "best10": null
+    },
     {
       "meeting_id": 21418,
       "date": "04-Oct-2026",

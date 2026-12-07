@@ -4,35 +4,35 @@
   "summary": {
     "name": "Harry Porter",
     "slug": "harry-porter",
-    "meetings_count": 15,
-    "attendance_pct": 75.0,
-    "total_laps": 1685,
+    "meetings_count": 16,
+    "attendance_pct": 76.2,
+    "total_laps": 1765,
     "a_final_wins": 1,
     "a_final_podiums": 4,
-    "a_final_appearances": 4,
-    "a_final_rate": 20.0,
-    "a_final_podium_rate": 100.0,
-    "a_final_avg_pos": 2.2,
+    "a_final_appearances": 5,
+    "a_final_rate": 25.0,
+    "a_final_podium_rate": 80.0,
+    "a_final_avg_pos": 3.2,
     "a_finals_by_class": {
-      "2WD Buggy": 0,
+      "2WD Buggy": 1,
       "4WD Buggy": 1,
       "Stadium Trucks": 3
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 15,
-        "attendance_pct": 75.0,
-        "a_final_appearances": 0,
+        "meetings_count": 16,
+        "attendance_pct": 76.2,
+        "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 0,
-        "a_final_rate": 0.0,
-        "a_final_avg_pos": null,
-        "total_laps": 1283,
+        "a_final_rate": 6.2,
+        "a_final_avg_pos": 7.0,
+        "total_laps": 1363,
         "tqs": 0
       },
       "4WD Buggy": {
         "meetings_count": 1,
-        "attendance_pct": 5.0,
+        "attendance_pct": 4.8,
         "a_final_appearances": 1,
         "a_final_wins": 0,
         "a_final_podiums": 1,
@@ -43,7 +43,7 @@
       },
       "Stadium Trucks": {
         "meetings_count": 3,
-        "attendance_pct": 15.0,
+        "attendance_pct": 14.3,
         "a_final_appearances": 3,
         "a_final_wins": 1,
         "a_final_podiums": 3,
@@ -60,7 +60,7 @@
       "Stadium Trucks"
     ],
     "best_lap": 12.65,
-    "metronome": 1.66,
+    "metronome": 1.65,
     "badges_count": 3
   },
   "badges": [
@@ -74,7 +74,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 75.0% of meetings"
+      "desc": "Attended 76.2% of meetings"
     },
     {
       "id": "multi_class",
@@ -111,11 +111,11 @@
     },
     "highest_finishes_per_class": {
       "2WD Buggy": {
-        "final": "B Final",
-        "position": 2,
-        "rank": 12,
-        "meeting_date": "04-Oct-2026",
-        "meeting_title": "26/27 Winter Series Round 1"
+        "final": "A Final",
+        "position": 7,
+        "rank": 7,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
       },
       "4WD Buggy": {
         "final": "A Final",
@@ -133,7 +133,7 @@
       }
     },
     "highest_quals_per_class": {
-      "2WD Buggy": 13,
+      "2WD Buggy": 3,
       "4WD Buggy": 2,
       "Stadium Trucks": 2
     },
@@ -144,6 +144,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "A Final",
+      "position": 7,
+      "laps": 17,
+      "total_seconds": 309.0,
+      "best_lap": 16.72,
+      "average_lap": 18.17,
+      "best10": 16.99
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

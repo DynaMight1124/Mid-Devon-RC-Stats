@@ -5,7 +5,7 @@
     "name": "Dan Harding",
     "slug": "dan-harding",
     "meetings_count": 14,
-    "attendance_pct": 70.0,
+    "attendance_pct": 66.7,
     "total_laps": 1546,
     "a_final_wins": 6,
     "a_final_podiums": 10,
@@ -20,7 +20,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 7,
-        "attendance_pct": 35.0,
+        "attendance_pct": 33.3,
         "a_final_appearances": 6,
         "a_final_wins": 1,
         "a_final_podiums": 3,
@@ -31,7 +31,7 @@
       },
       "Vintage / Rear Motor": {
         "meetings_count": 9,
-        "attendance_pct": 45.0,
+        "attendance_pct": 42.9,
         "a_final_appearances": 9,
         "a_final_wins": 5,
         "a_final_podiums": 7,
@@ -48,7 +48,7 @@
     ],
     "best_lap": 11.81,
     "metronome": 0.94,
-    "badges_count": 6
+    "badges_count": 5
   },
   "badges": [
     {
@@ -68,12 +68,6 @@
       "label": "Pole King",
       "icon": "target",
       "desc": "2+ Top Qualifiers (TQ)"
-    },
-    {
-      "id": "ironman",
-      "label": "Club Veteran",
-      "icon": "shield",
-      "desc": "Attended 70.0% of meetings"
     },
     {
       "id": "multi_class",

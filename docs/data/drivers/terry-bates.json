@@ -4,13 +4,13 @@
   "summary": {
     "name": "Terry Bates",
     "slug": "terry-bates",
-    "meetings_count": 14,
-    "attendance_pct": 70.0,
-    "total_laps": 1410,
+    "meetings_count": 15,
+    "attendance_pct": 71.4,
+    "total_laps": 1491,
     "a_final_wins": 0,
     "a_final_podiums": 1,
     "a_final_appearances": 3,
-    "a_final_rate": 21.4,
+    "a_final_rate": 20.0,
     "a_final_podium_rate": 33.3,
     "a_final_avg_pos": 5.0,
     "a_finals_by_class": {
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 14,
-        "attendance_pct": 70.0,
+        "meetings_count": 15,
+        "attendance_pct": 71.4,
         "a_final_appearances": 3,
         "a_final_wins": 0,
         "a_final_podiums": 1,
-        "a_final_rate": 21.4,
+        "a_final_rate": 20.0,
         "a_final_avg_pos": 5.0,
-        "total_laps": 1410,
+        "total_laps": 1491,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 12.05,
-    "metronome": 1.19,
+    "metronome": 1.24,
     "badges_count": 1
   },
   "badges": [
@@ -42,7 +42,7 @@
       "id": "ironman",
       "label": "Club Veteran",
       "icon": "shield",
-      "desc": "Attended 70.0% of meetings"
+      "desc": "Attended 71.4% of meetings"
     }
   ],
   "personal_bests": {
@@ -74,6 +74,20 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "B Final",
+      "position": 7,
+      "laps": 16,
+      "total_seconds": 309.76,
+      "best_lap": 17.42,
+      "average_lap": 19.36,
+      "best10": 18.33
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

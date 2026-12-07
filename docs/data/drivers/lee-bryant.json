@@ -4,9 +4,9 @@
   "summary": {
     "name": "Lee Bryant",
     "slug": "lee-bryant",
-    "meetings_count": 1,
-    "attendance_pct": 5.0,
-    "total_laps": 96,
+    "meetings_count": 2,
+    "attendance_pct": 9.5,
+    "total_laps": 169,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 1,
-        "attendance_pct": 5.0,
+        "meetings_count": 2,
+        "attendance_pct": 9.5,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 96,
+        "total_laps": 169,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 13.3,
-    "metronome": 1.76,
+    "metronome": 1.59,
     "badges_count": 0
   },
   "badges": [],
@@ -53,20 +53,34 @@
     "highest_finishes_per_class": {
       "2WD Buggy": {
         "final": "D Final",
-        "position": 7,
-        "rank": 37,
-        "meeting_date": "01-Feb-2026",
-        "meeting_title": "25/26 Winter Series Round 4"
+        "position": 2,
+        "rank": 32,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
       }
     },
     "highest_quals_per_class": {
-      "2WD Buggy": 32
+      "2WD Buggy": 26
     },
     "best10_per_class": {
       "2WD Buggy": 13.83
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "D Final",
+      "position": 2,
+      "laps": 16,
+      "total_seconds": 314.6,
+      "best_lap": 18.24,
+      "average_lap": 19.66,
+      "best10": 18.78
+    },
     {
       "meeting_id": 18332,
       "date": "01-Feb-2026",

@@ -4,13 +4,13 @@
   "summary": {
     "name": "Paul Duckmanton",
     "slug": "paul-duckmanton",
-    "meetings_count": 12,
-    "attendance_pct": 60.0,
-    "total_laps": 2136,
+    "meetings_count": 13,
+    "attendance_pct": 61.9,
+    "total_laps": 2284,
     "a_final_wins": 0,
     "a_final_podiums": 1,
     "a_final_appearances": 11,
-    "a_final_rate": 91.7,
+    "a_final_rate": 84.6,
     "a_final_podium_rate": 9.1,
     "a_final_avg_pos": 5.1,
     "a_finals_by_class": {
@@ -19,25 +19,25 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 12,
-        "attendance_pct": 60.0,
+        "meetings_count": 13,
+        "attendance_pct": 61.9,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 1066,
+        "total_laps": 1145,
         "tqs": 0
       },
       "Vintage / Rear Motor": {
-        "meetings_count": 12,
-        "attendance_pct": 60.0,
+        "meetings_count": 13,
+        "attendance_pct": 61.9,
         "a_final_appearances": 11,
         "a_final_wins": 0,
         "a_final_podiums": 1,
-        "a_final_rate": 91.7,
+        "a_final_rate": 84.6,
         "a_final_avg_pos": 5.1,
-        "total_laps": 1070,
+        "total_laps": 1139,
         "tqs": 0
       }
     },
@@ -47,7 +47,7 @@
       "Vintage / Rear Motor"
     ],
     "best_lap": 13.19,
-    "metronome": 1.54,
+    "metronome": 1.53,
     "badges_count": 1
   },
   "badges": [
@@ -94,7 +94,7 @@
       }
     },
     "highest_quals_per_class": {
-      "2WD Buggy": 23,
+      "2WD Buggy": 18,
       "Vintage / Rear Motor": 2
     },
     "best10_per_class": {
@@ -103,6 +103,34 @@
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 2,
+      "laps": 14,
+      "total_seconds": 305.08,
+      "best_lap": 20.72,
+      "average_lap": 21.79,
+      "best10": 21.22
+    },
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "C Final",
+      "position": 7,
+      "laps": 16,
+      "total_seconds": 318.1,
+      "best_lap": 18.24,
+      "average_lap": 19.88,
+      "best10": 18.66
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

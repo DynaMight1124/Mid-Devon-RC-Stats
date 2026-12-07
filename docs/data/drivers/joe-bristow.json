@@ -4,9 +4,9 @@
   "summary": {
     "name": "Joe Bristow",
     "slug": "joe-bristow",
-    "meetings_count": 8,
-    "attendance_pct": 40.0,
-    "total_laps": 563,
+    "meetings_count": 9,
+    "attendance_pct": 42.9,
+    "total_laps": 637,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -18,14 +18,14 @@
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 8,
-        "attendance_pct": 40.0,
+        "meetings_count": 9,
+        "attendance_pct": 42.9,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 563,
+        "total_laps": 637,
         "tqs": 0
       }
     },
@@ -34,7 +34,7 @@
       "2WD Buggy"
     ],
     "best_lap": 13.83,
-    "metronome": 3.59,
+    "metronome": 3.32,
     "badges_count": 0
   },
   "badges": [],
@@ -53,20 +53,34 @@
     "highest_finishes_per_class": {
       "2WD Buggy": {
         "final": "D Final",
-        "position": 7,
-        "rank": 37,
-        "meeting_date": "01-Mar-2026",
-        "meeting_title": "25/26 Winter Series Round 5"
+        "position": 4,
+        "rank": 34,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
       }
     },
     "highest_quals_per_class": {
-      "2WD Buggy": 32
+      "2WD Buggy": 29
     },
     "best10_per_class": {
       "2WD Buggy": 14.41
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "D Final",
+      "position": 4,
+      "laps": 15,
+      "total_seconds": 309.58,
+      "best_lap": 19.46,
+      "average_lap": 20.63,
+      "best10": 19.71
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

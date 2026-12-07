@@ -4,9 +4,9 @@
   "summary": {
     "name": "Paul Scrase",
     "slug": "paul-scrase",
-    "meetings_count": 8,
-    "attendance_pct": 40.0,
-    "total_laps": 697,
+    "meetings_count": 9,
+    "attendance_pct": 42.9,
+    "total_laps": 788,
     "a_final_wins": 0,
     "a_final_podiums": 0,
     "a_final_appearances": 0,
@@ -14,33 +14,54 @@
     "a_final_podium_rate": 0,
     "a_final_avg_pos": null,
     "a_finals_by_class": {
-      "2WD Buggy": 0
+      "2WD Buggy": 0,
+      "Vintage / Rear Motor": 0
     },
     "by_class": {
       "2WD Buggy": {
-        "meetings_count": 8,
-        "attendance_pct": 40.0,
+        "meetings_count": 9,
+        "attendance_pct": 42.9,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
         "a_final_rate": 0.0,
         "a_final_avg_pos": null,
-        "total_laps": 697,
+        "total_laps": 764,
+        "tqs": 0
+      },
+      "Vintage / Rear Motor": {
+        "meetings_count": 1,
+        "attendance_pct": 4.8,
+        "a_final_appearances": 0,
+        "a_final_wins": 0,
+        "a_final_podiums": 0,
+        "a_final_rate": 0.0,
+        "a_final_avg_pos": null,
+        "total_laps": 24,
         "tqs": 0
       }
     },
     "tqs": 0,
     "classes": [
-      "2WD Buggy"
+      "2WD Buggy",
+      "Vintage / Rear Motor"
     ],
     "best_lap": 13.26,
-    "metronome": 2.5,
-    "badges_count": 0
+    "metronome": 2.45,
+    "badges_count": 1
   },
-  "badges": [],
+  "badges": [
+    {
+      "id": "multi_class",
+      "label": "Multi-Class",
+      "icon": "shuffle",
+      "desc": "Competes in multiple classes"
+    }
+  ],
   "personal_bests": {
     "best_laps_per_class": {
-      "2WD Buggy": 13.26
+      "2WD Buggy": 13.26,
+      "Vintage / Rear Motor": 23.4
     },
     "best_runs_per_class": {
       "2WD Buggy": {
@@ -57,16 +78,53 @@
         "rank": 35,
         "meeting_date": "05-Oct-2025",
         "meeting_title": "25/26 Winter Series Round 1"
+      },
+      "Vintage / Rear Motor": {
+        "final": "B Final",
+        "position": 8,
+        "rank": 18,
+        "meeting_date": "06-Dec-2026",
+        "meeting_title": "26/27 Winter Series Round 3"
       }
     },
     "highest_quals_per_class": {
-      "2WD Buggy": 31
+      "2WD Buggy": 31,
+      "Vintage / Rear Motor": 15
     },
     "best10_per_class": {
-      "2WD Buggy": 13.99
+      "2WD Buggy": 13.99,
+      "Vintage / Rear Motor": 24.84
     }
   },
   "timeline": [
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "Vintage / Rear Motor",
+      "final": "B Final",
+      "position": 8,
+      "laps": 0,
+      "total_seconds": 0.0,
+      "best_lap": null,
+      "average_lap": null,
+      "best10": null
+    },
+    {
+      "meeting_id": 22152,
+      "date": "06-Dec-2026",
+      "title": "26/27 Winter Series Round 3",
+      "season": "26/27",
+      "class": "2WD Buggy",
+      "final": "E Final",
+      "position": 2,
+      "laps": 14,
+      "total_seconds": 309.61,
+      "best_lap": 20.03,
+      "average_lap": 22.11,
+      "best10": 21.12
+    },
     {
       "meeting_id": 21757,
       "date": "01-Nov-2026",

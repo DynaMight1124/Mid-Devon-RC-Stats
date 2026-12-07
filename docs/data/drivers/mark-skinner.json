@@ -5,7 +5,7 @@
     "name": "Mark Skinner",
     "slug": "mark-skinner",
     "meetings_count": 5,
-    "attendance_pct": 25.0,
+    "attendance_pct": 23.8,
     "total_laps": 905,
     "a_final_wins": 0,
     "a_final_podiums": 3,
@@ -20,7 +20,7 @@
     "by_class": {
       "2WD Buggy": {
         "meetings_count": 5,
-        "attendance_pct": 25.0,
+        "attendance_pct": 23.8,
         "a_final_appearances": 0,
         "a_final_wins": 0,
         "a_final_podiums": 0,
@@ -31,7 +31,7 @@
       },
       "Vintage / Rear Motor": {
         "meetings_count": 5,
-        "attendance_pct": 25.0,
+        "attendance_pct": 23.8,
         "a_final_appearances": 5,
         "a_final_wins": 0,
         "a_final_podiums": 3,
