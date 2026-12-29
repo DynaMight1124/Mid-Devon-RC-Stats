@@ -101,21 +101,13 @@ class RCResultsScraper:
         self.session = requests.Session()
         self.session.headers.update(HEADERS)
 
-    def get_venue_meetings_page(self, page: int = 1) -> List[Dict[str, Any]]:
-        """Fetch list of meetings from a given venue page."""
-        url = f"{BASE_URL}/Viewer/Main/VenueMeetings?venueId={self.venue_id}&page={page}"
-        print(f"[Scraper] Fetching meeting catalog page {page}...")
-        resp = self.session.get(url, timeout=20)
-        if resp.status_code != 200:
-            print(f"[Scraper] HTTP error {resp.status_code} for {url}")
-            return []
-        
-        html = resp.text
+    def _parse_meetings_from_html(self, html: str) -> List[Dict[str, Any]]:
+        """Extract meeting rows from a VenueMeetings or VenueYearMeetings HTML page."""
         # Matches: <a href="/Viewer/Main/MeetingSummary?meetingId=18948">01-Mar-2026</a>
         # and:     <a href="/Viewer/Main/MeetingSummary?meetingId=18948">25/26 Winter Series Round 5</a>
         pattern = r'href="\/Viewer\/Main\/MeetingSummary\?meetingId=(\d+)">([^<]+)<\/a><\/td>\s*<td><a[^>]+>([^<]+)<\/a>'
         matches = re.findall(pattern, html)
-        
+
         meetings = []
         for mid, date, title in matches:
             meetings.append({
@@ -125,22 +117,66 @@ class RCResultsScraper:
             })
         return meetings
 
+    def _fetch_catalog_page(self, url: str, label: str) -> tuple:
+        """Fetch a meeting catalog page and return (meetings, html)."""
+        print(f"[Scraper] Fetching {label}...")
+        resp = self.session.get(url, timeout=20)
+        if resp.status_code != 200:
+            print(f"[Scraper] HTTP error {resp.status_code} for {url}")
+            return [], ""
+        html = resp.text
+        return self._parse_meetings_from_html(html), html
+
+    def get_venue_meetings_page(self, page: int = 1) -> List[Dict[str, Any]]:
+        """Fetch list of meetings from a given venue page."""
+        url = f"{BASE_URL}/Viewer/Main/VenueMeetings?venueId={self.venue_id}&page={page}"
+        meetings, _ = self._fetch_catalog_page(url, f"meeting catalog page {page}")
+        return meetings
+
     def get_all_venue_meetings(self) -> List[Dict[str, Any]]:
-        """Fetch all historical meetings across all pages."""
+        """Fetch all historical meetings across recent pages and Previous Years archives."""
         all_meetings = []
+        seen_ids = set()
+        archived_years = []
+
+        # 1. Crawl recent meetings on VenueMeetings
         page = 1
         while True:
-            meetings = self.get_venue_meetings_page(page)
+            url = f"{BASE_URL}/Viewer/Main/VenueMeetings?venueId={self.venue_id}&page={page}"
+            meetings, html = self._fetch_catalog_page(url, f"meeting catalog page {page}")
+            if page == 1 and html:
+                years = re.findall(r'VenueYearMeetings\?venueId=\d+(?:&amp;|&)year=(\d{4})', html)
+                for y in years:
+                    if y not in archived_years:
+                        archived_years.append(y)
             if not meetings:
                 break
-            all_meetings.extend(meetings)
-            # Check if there is another page
-            url = f"{BASE_URL}/Viewer/Main/VenueMeetings?venueId={self.venue_id}&page={page}"
-            resp = self.session.get(url, timeout=20)
-            if f"page={page + 1}" not in resp.text:
+            for m in meetings:
+                if m["meetingId"] not in seen_ids:
+                    seen_ids.add(m["meetingId"])
+                    all_meetings.append(m)
+            if f"page={page + 1}" not in html:
                 break
             page += 1
             time.sleep(0.2)
+
+        # 2. Crawl archived Previous Years pages (VenueYearMeetings)
+        for year in archived_years:
+            page = 1
+            while True:
+                url = f"{BASE_URL}/Viewer/Main/VenueYearMeetings?venueId={self.venue_id}&year={year}&page={page}"
+                meetings, html = self._fetch_catalog_page(url, f"archived {year} catalog page {page}")
+                if not meetings:
+                    break
+                for m in meetings:
+                    if m["meetingId"] not in seen_ids:
+                        seen_ids.add(m["meetingId"])
+                        all_meetings.append(m)
+                if f"page={page + 1}" not in html:
+                    break
+                page += 1
+                time.sleep(0.2)
+
         return all_meetings
 
     def scrape_meeting(self, meeting_id: int, date: str, title: str) -> Dict[str, Any]:
